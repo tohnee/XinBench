@@ -1,0 +1,13 @@
+﻿id,mode,status,official,engineering_answer_only,ignore_total_token_cap,subtract_cached,public,issues,total,cached,uncached_plus_output,output,attempts,first,any_joint_pass,final_score
+XB3-PVT-EQ,closed,complete,True,True,True,True,True,,30138,0,30138,15558,0,,,100
+XB3-PVT-EQ,agent,complete,True,True,True,True,True,,84984,62231,22753,4122,4,True,True,100
+XB3-PVT-SA,closed,complete,True,True,True,True,True,,20734,0,20734,5948,0,,,100
+XB3-PVT-SA,agent,complete,True,True,True,True,True,,126189,100141,26048,5621,6,True,True,100
+XB3-LOT-BEAT,closed,complete,True,True,True,True,True,,38297,0,38297,24307,0,,,83.673469
+XB3-LOT-BEAT,agent,complete,True,True,True,True,True,,92003,36505,55498,32739,2,False,True,83.673469
+XB3-LOT-GRID,closed,complete,True,True,True,True,True,,51463,0,51463,37289,0,,,81.619938
+XB3-LOT-GRID,agent,complete,True,True,True,True,True,,117131,70963,46168,15794,4,False,True,81.619938
+XB3-ECO-FOLD,closed,complete,True,True,True,True,True,,18486,0,18486,4389,0,,,100.0
+XB3-ECO-FOLD,agent,complete,True,True,True,True,True,,48666,29635,19031,2303,2,False,True,100.0
+XB3-ECO-REPAIR,closed,complete,True,True,True,True,True,,15053,0,15053,825,0,,,100.0
+XB3-ECO-REPAIR,agent,complete,True,True,True,True,True,,30900,14370,16530,1099,1,True,True,100.0

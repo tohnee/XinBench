@@ -1,0 +1,225 @@
+{
+  "cases": {
+    "BIRA": {
+      "exact": {
+        "hidden_limit": 2695,
+        "hidden_min": 2407,
+        "joint_pass": 210,
+        "joint_rate": 3.3330642375985242e-09,
+        "legal": 63005086320,
+        "public_limit": 637,
+        "public_min": 619,
+        "public_pass": 540,
+        "public_rate": 8.570736610967634e-09
+      },
+      "sample": {
+        "joint_pass": 0,
+        "joint_rate": 0.0,
+        "joint_score": {
+          "best": 11.619322,
+          "median": 2.5444635,
+          "p90": 3.834242,
+          "p99": 5.984145
+        },
+        "n": 4096,
+        "public_pass": 0,
+        "public_rate": 0.0,
+        "public_score": {
+          "best": 11.619322,
+          "median": 2.5444635,
+          "p90": 3.834242,
+          "p99": 5.984145
+        },
+        "rank_policy_loss_sha256": "0f69a05ef3c8606f55e532771b62544790203287a6941cd3eb8f9ae7bac93662",
+        "unique": 4096
+      }
+    },
+    "CODE": {
+      "exact": {
+        "hidden_limit": 11829,
+        "hidden_min": 11485,
+        "joint_pass": 3,
+        "joint_rate": 1.5399920536410031e-06,
+        "legal": 1948062,
+        "public_limit": 14579,
+        "public_min": 14435,
+        "public_pass": 3,
+        "public_rate": 1.5399920536410031e-06
+      },
+      "sample": {
+        "joint_pass": 0,
+        "joint_rate": 0.0,
+        "joint_score": {
+          "best": 28.692109,
+          "median": 2.4647935,
+          "p90": 5.017205,
+          "p99": 10.781641
+        },
+        "n": 4096,
+        "public_pass": 0,
+        "public_rate": 0.0,
+        "public_score": {
+          "best": 28.692109,
+          "median": 2.4647935,
+          "p90": 5.017205,
+          "p99": 10.781641
+        },
+        "rank_policy_loss_sha256": "56e6cd9810ae9aa1800814e62b23f08a560fb539b4775b9c1484d1caaf3ef62e",
+        "unique": 4091
+      }
+    },
+    "PAIR": {
+      "exact": {
+        "hidden_limit": 5233,
+        "hidden_min": 4801,
+        "joint_pass": 1285,
+        "joint_rate": 8.712422001787775e-06,
+        "legal": 147490560,
+        "public_limit": 1102,
+        "public_min": 1081,
+        "public_pass": 1412,
+        "public_rate": 9.573494059552014e-06
+      },
+      "sample": {
+        "joint_pass": 0,
+        "joint_rate": 0.0,
+        "joint_score": {
+          "best": 68.91935,
+          "median": 22.610333,
+          "p90": 31.054295,
+          "p99": 41.283177
+        },
+        "n": 4096,
+        "public_pass": 0,
+        "public_rate": 0.0,
+        "public_score": {
+          "best": 68.91935,
+          "median": 22.610333,
+          "p90": 31.054295,
+          "p99": 41.283177
+        },
+        "rank_policy_loss_sha256": "5e3d2c43eb7c6f252b25acb646d4c8360c625269ad2cd1dc309098fbced457a9",
+        "unique": 4096
+      }
+    },
+    "RAIL": {
+      "exact": {
+        "hidden_limit": 1954,
+        "hidden_min": 1810,
+        "joint_pass": 6,
+        "joint_rate": 2.712673611111111e-05,
+        "joint_score": {
+          "best": 100.0,
+          "median": 2.8186495,
+          "p90": 5.598002,
+          "p99": 10.874545
+        },
+        "legal": 221184,
+        "public_limit": 3401,
+        "public_min": 3302,
+        "public_pass": 18,
+        "public_rate": 8.138020833333333e-05
+      },
+      "sample": {
+        "joint_pass": 1,
+        "joint_rate": 0.000244140625,
+        "joint_score": {
+          "best": 93.238892,
+          "median": 2.8278135,
+          "p90": 5.697819,
+          "p99": 10.505695
+        },
+        "n": 4096,
+        "public_pass": 1,
+        "public_rate": 0.000244140625,
+        "public_score": {
+          "best": 100.0,
+          "median": 2.836721,
+          "p90": 5.905885,
+          "p99": 11.869728
+        },
+        "rank_policy_loss_sha256": "16e6c2470fd25b1299a4775cc30fb8c4235a460538673212efa94d9c535c42fc",
+        "unique": 4071
+      }
+    },
+    "SPARE": {
+      "exact": {
+        "hidden_limit": 99,
+        "hidden_min": 90,
+        "joint_pass": 6,
+        "joint_rate": 9.1552734375e-05,
+        "joint_score": {
+          "best": 88.888889,
+          "median": 2.424242,
+          "p90": 4.878049,
+          "p99": 17.777778
+        },
+        "legal": 65536,
+        "public_limit": 102,
+        "public_min": 100,
+        "public_pass": 6,
+        "public_rate": 9.1552734375e-05
+      },
+      "sample": {
+        "joint_pass": 2,
+        "joint_rate": 0.00048828125,
+        "joint_score": {
+          "best": 87.804878,
+          "median": 2.431611,
+          "p90": 4.819277,
+          "p99": 16.666667
+        },
+        "n": 4096,
+        "public_pass": 2,
+        "public_rate": 0.00048828125,
+        "public_score": {
+          "best": 88.888889,
+          "median": 2.431611,
+          "p90": 4.819277,
+          "p99": 16.666667
+        },
+        "rank_policy_loss_sha256": "ab85740d764af56add2af7269d8b8ddbaec6b18e20bf1843cce7f4ad362def84",
+        "unique": 3972
+      }
+    },
+    "TRIM": {
+      "exact": {
+        "hidden_limit": 3787,
+        "hidden_min": 3322,
+        "joint_pass": 157,
+        "joint_rate": 1.2827779905527894e-06,
+        "legal": 122390625,
+        "public_limit": 6109,
+        "public_min": 5990,
+        "public_pass": 181,
+        "public_rate": 1.4788714413379293e-06
+      },
+      "sample": {
+        "joint_pass": 0,
+        "joint_rate": 0.0,
+        "joint_score": {
+          "best": 52.880159,
+          "median": 7.867733,
+          "p90": 18.629967,
+          "p99": 32.113658
+        },
+        "n": 4096,
+        "public_pass": 0,
+        "public_rate": 0.0,
+        "public_score": {
+          "best": 52.880159,
+          "median": 7.867733,
+          "p90": 18.629967,
+          "p99": 32.113658
+        },
+        "rank_policy_loss_sha256": "a033256a90e28c00106ad5746ecb070a5043b09ab16e712a6981ca0d39825a29",
+        "unique": 4096
+      }
+    }
+  },
+  "draws_per_task": 4096,
+  "frozen_manifest_sha256": "ccd81cd89fc8916a9ba1161684ea40deabed1e290c91d07cb6accb43e672bc5d",
+  "scheme": "uniform legal policies with replacement via integer suffix counts and SHA-256 rejection",
+  "seed": "XinBench3/FAB-uniform/20261230/v1",
+  "summary": "median = middle-pair mean, p90/p99 = nearest rank, best = maximum in sample or exact enumeration"
+}

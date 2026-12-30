@@ -1,0 +1,1 @@
+{"ack":"qualified & sv & !cancel & !sf","denied":"idle & req & !cancel & wp","expire":"!idle & !cancel & limit & !(qualified & sv)","fail":"(!idle & cancel) | ((expire | (qualified & sv & !cancel & sf)) & (wp | lasttry))","launch":"idle & req & !cancel & !wp","qualified":"rb & (statuswait | (highwait & hi1))","retry":"(expire | (qualified & sv & !cancel & sf)) & !(wp | lasttry)"}

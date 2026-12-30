@@ -1,0 +1,3837 @@
+{
+  "model_requests": 0,
+  "plan_sha256": "27f4323f9b6e2035e3f3c04050a6b5e42a8bb3df66fb386eeebc19b2d3473ec7",
+  "tasks": [
+    {
+      "gold_final": {
+        "metrics": {
+          "cycles": 2671,
+          "cycles_match": 2671,
+          "episodes": 18,
+          "flip_flops": 19,
+          "generic_cells": 187,
+          "latches": 0,
+          "max_cells": 210,
+          "operations": 51,
+          "operations_limit": 68,
+          "public_cycles": 142,
+          "rtl_sha256": "8b25eb8ded23e9c0554d393f088a13c40510721c5067e9100883a1925afd8e4b",
+          "synthesis_run": true,
+          "useful_events": 690,
+          "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "gold_public": {
+        "metrics": {
+          "cycles": 142,
+          "cycles_match": 142,
+          "episodes": 2,
+          "flip_flops": 19,
+          "generic_cells": 187,
+          "latches": 0,
+          "max_cells": 210,
+          "operations": 51,
+          "operations_limit": 68,
+          "public_cycles": 142,
+          "rtl_sha256": "8b25eb8ded23e9c0554d393f088a13c40510721c5067e9100883a1925afd8e4b",
+          "synthesis_run": true,
+          "useful_events": 48,
+          "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "id": "XB3-RTL-DRAM",
+      "variants": [
+        {
+          "edit": {
+            "field": "safe0",
+            "kind": "operator",
+            "new": "|",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 107,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "3804a860aaadbd3b403e9ecd99c75cf1dc3f7761a8e413b892eb81f2fadd9763",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2564
+            },
+            "passed": false,
+            "score": 3.2048
+          },
+          "hidden_wrong": 2430,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 8,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "3804a860aaadbd3b403e9ecd99c75cf1dc3f7761a8e413b892eb81f2fadd9763",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 134
+            },
+            "passed": false,
+            "score": 4.507
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-01"
+        },
+        {
+          "edit": {
+            "field": "safe1",
+            "kind": "operator",
+            "new": "&",
+            "offset": 44,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 343,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "b4c3993d6bad353c94b79a1ff6eecd8d8cebb719a22e6b348d400a27bba6846a",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2328
+            },
+            "passed": false,
+            "score": 10.2733
+          },
+          "hidden_wrong": 2227,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 41,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "b4c3993d6bad353c94b79a1ff6eecd8d8cebb719a22e6b348d400a27bba6846a",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 101
+            },
+            "passed": false,
+            "score": 23.0986
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-02"
+        },
+        {
+          "edit": {
+            "field": "pick1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 18,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1970,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "452702679858f3d82821bd70dc99b7521a301e8f8041bcc403f27b3ce4399148",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 701
+            },
+            "passed": false,
+            "score": 59.0041
+          },
+          "hidden_wrong": 655,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 96,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "452702679858f3d82821bd70dc99b7521a301e8f8041bcc403f27b3ce4399148",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 46
+            },
+            "passed": false,
+            "score": 54.0845
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-03"
+        },
+        {
+          "edit": {
+            "field": "service",
+            "kind": "operator",
+            "new": "|",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 279,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "dbb166497347dc58894795c2c1639ebaf72b78e189c33728756419a9090cc9e3",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2392
+            },
+            "passed": false,
+            "score": 8.3564
+          },
+          "hidden_wrong": 2266,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 16,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "dbb166497347dc58894795c2c1639ebaf72b78e189c33728756419a9090cc9e3",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 126
+            },
+            "passed": false,
+            "score": 9.0141
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-04"
+        },
+        {
+          "edit": {
+            "field": "safe0",
+            "kind": "operator",
+            "new": "^",
+            "offset": 29,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1097,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "e6dd3e0ea3020f382ed62f2466162091ca9419ede134b9d1208a4da8e26483f9",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 1574
+            },
+            "passed": false,
+            "score": 32.8566
+          },
+          "hidden_wrong": 1507,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 75,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "e6dd3e0ea3020f382ed62f2466162091ca9419ede134b9d1208a4da8e26483f9",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 67
+            },
+            "passed": false,
+            "score": 42.2535
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-05"
+        },
+        {
+          "edit": {
+            "field": "safe1",
+            "kind": "operator",
+            "new": "^",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 87,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "8b24192806369dbecec7512c2235f5f981e16d334f831df94cdb289814d95187",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2584
+            },
+            "passed": false,
+            "score": 2.6058
+          },
+          "hidden_wrong": 2452,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 10,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "8b24192806369dbecec7512c2235f5f981e16d334f831df94cdb289814d95187",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 132
+            },
+            "passed": false,
+            "score": 5.6338
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-06"
+        },
+        {
+          "edit": {
+            "field": "pick1",
+            "kind": "operator",
+            "new": "&",
+            "offset": 62,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1658,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "57e21e550bf664d2e02c9c63da3fede373668c3acec89d37cd5842f67fee9c5b",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 1013
+            },
+            "passed": false,
+            "score": 49.6593
+          },
+          "hidden_wrong": 1003,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 132,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "57e21e550bf664d2e02c9c63da3fede373668c3acec89d37cd5842f67fee9c5b",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 10
+            },
+            "passed": false,
+            "score": 74.3662
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-07"
+        },
+        {
+          "edit": {
+            "field": "service",
+            "kind": "operator",
+            "new": "^",
+            "offset": 10,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 307,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "7c599d8a72899d237855896d64d6a25c30b017dac3048311eae9ac1b48a8374b",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2364
+            },
+            "passed": false,
+            "score": 9.1951
+          },
+          "hidden_wrong": 2237,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 15,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "7c599d8a72899d237855896d64d6a25c30b017dac3048311eae9ac1b48a8374b",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 127
+            },
+            "passed": false,
+            "score": 8.4507
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-08"
+        },
+        {
+          "edit": {
+            "field": "safe0",
+            "kind": "operator",
+            "new": "^",
+            "offset": 44,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1689,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "41aee2b6be920b19438f1281b4e9b6228985442cdebb0ff0675dbb085277b397",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 982
+            },
+            "passed": false,
+            "score": 50.5878
+          },
+          "hidden_wrong": 920,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 80,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "41aee2b6be920b19438f1281b4e9b6228985442cdebb0ff0675dbb085277b397",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 62
+            },
+            "passed": false,
+            "score": 45.0704
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-09"
+        },
+        {
+          "edit": {
+            "field": "safe1",
+            "kind": "operator",
+            "new": "^",
+            "offset": 44,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2249,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "a5476588eda84eeaa74a7ded2389fd250010ddf0ee641d51ea81651d3880970e",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 422
+            },
+            "passed": false,
+            "score": 67.3605
+          },
+          "hidden_wrong": 415,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 135,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "a5476588eda84eeaa74a7ded2389fd250010ddf0ee641d51ea81651d3880970e",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 7
+            },
+            "passed": false,
+            "score": 76.0563
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-10"
+        },
+        {
+          "edit": {
+            "field": "pick1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 3,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1978,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "1e2702922c075a9633bc016d7ade0a5fb635fffca2e3d7bf572077a1b00c4bc0",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 693
+            },
+            "passed": false,
+            "score": 59.2437
+          },
+          "hidden_wrong": 663,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 112,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "1e2702922c075a9633bc016d7ade0a5fb635fffca2e3d7bf572077a1b00c4bc0",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 30
+            },
+            "passed": false,
+            "score": 63.0986
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-11"
+        },
+        {
+          "edit": {
+            "field": "service",
+            "kind": "operator",
+            "new": "^",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 271,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "ca56cd2b725d53dd2a49b9a2e7ac89f8d28ddd86afa8d556fbf0fc510acd128b",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2400
+            },
+            "passed": false,
+            "score": 8.1168
+          },
+          "hidden_wrong": 2274,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 16,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "ca56cd2b725d53dd2a49b9a2e7ac89f8d28ddd86afa8d556fbf0fc510acd128b",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 126
+            },
+            "passed": false,
+            "score": 9.0141
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-12"
+        },
+        {
+          "edit": {
+            "field": "safe0",
+            "kind": "operator",
+            "new": "^",
+            "offset": 33,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1011,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "a8ec7dcc6f6d88a931b09fb536721c72ee934f28f9d3a8a36b4166683dfcee8f",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 1660
+            },
+            "passed": false,
+            "score": 30.2808
+          },
+          "hidden_wrong": 1583,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 65,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "a8ec7dcc6f6d88a931b09fb536721c72ee934f28f9d3a8a36b4166683dfcee8f",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 77
+            },
+            "passed": false,
+            "score": 36.6197
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-13"
+        },
+        {
+          "edit": {
+            "field": "safe1",
+            "kind": "operator",
+            "new": "",
+            "offset": 10,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 588,
+              "episodes": 18,
+              "operations": 50,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "ee50e1acc93f684df90b15a19bb10b5cf62547db632b703c8724ee6a3d760b2c",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2083
+            },
+            "passed": false,
+            "score": 17.6114
+          },
+          "hidden_wrong": 2020,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 79,
+              "episodes": 2,
+              "operations": 50,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "ee50e1acc93f684df90b15a19bb10b5cf62547db632b703c8724ee6a3d760b2c",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 63
+            },
+            "passed": false,
+            "score": 44.507
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-14"
+        },
+        {
+          "edit": {
+            "field": "pick1",
+            "kind": "operator",
+            "new": "&",
+            "offset": 8,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1295,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "7b1a6c5f5629de6f5454547e5825676f804ca51642b9c5e12ed65d994bfd0b3f",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 1376
+            },
+            "passed": false,
+            "score": 38.787
+          },
+          "hidden_wrong": 1305,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 71,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "7b1a6c5f5629de6f5454547e5825676f804ca51642b9c5e12ed65d994bfd0b3f",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 71
+            },
+            "passed": false,
+            "score": 40.0
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-15"
+        },
+        {
+          "edit": {
+            "field": "service",
+            "kind": "operator",
+            "new": "|",
+            "offset": 16,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 19,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "74d5cbe59a8d80ffbddbfd1ba032fa097fb48cb3ccb81183376c2380dd238682",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 2652
+            },
+            "passed": false,
+            "score": 0.5691
+          },
+          "hidden_wrong": 2511,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 1,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "74d5cbe59a8d80ffbddbfd1ba032fa097fb48cb3ccb81183376c2380dd238682",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 141
+            },
+            "passed": false,
+            "score": 0.5634
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-16"
+        },
+        {
+          "edit": {
+            "condition": "hit0&!same0&ge3&!ge4",
+            "field": "safe0",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2473,
+              "episodes": 18,
+              "operations": 58,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "84a01e6d9860d37bd29950e94031b8a66b7420edf20128a53e1fd9504c5b7159",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 198
+            },
+            "passed": false,
+            "score": 74.0696
+          },
+          "hidden_wrong": 198,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 142,
+              "episodes": 2,
+              "flip_flops": 19,
+              "generic_cells": 193,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 58,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "84a01e6d9860d37bd29950e94031b8a66b7420edf20128a53e1fd9504c5b7159",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-17"
+        },
+        {
+          "edit": {
+            "condition": "u0&u1&hit0&hit1&w0",
+            "field": "safe1",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2598,
+              "episodes": 18,
+              "operations": 57,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "b17bd67fecb70685790ec7452d25a867c22943877585a2e8d7d5b5ff593361e7",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 73
+            },
+            "passed": false,
+            "score": 77.8136
+          },
+          "hidden_wrong": 73,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 142,
+              "episodes": 2,
+              "flip_flops": 19,
+              "generic_cells": 193,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 57,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "b17bd67fecb70685790ec7452d25a867c22943877585a2e8d7d5b5ff593361e7",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-18"
+        },
+        {
+          "edit": {
+            "condition": "u0&u1&hit1&hit0&!same1",
+            "field": "pick1",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2610,
+              "episodes": 18,
+              "operations": 58,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "cf92cf68269127c083d686bc9fc5094cd2f0521e808ff9ed64f3ff85776d4695",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 61
+            },
+            "passed": false,
+            "score": 78.173
+          },
+          "hidden_wrong": 61,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 142,
+              "episodes": 2,
+              "flip_flops": 19,
+              "generic_cells": 193,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 58,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "cf92cf68269127c083d686bc9fc5094cd2f0521e808ff9ed64f3ff85776d4695",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-19"
+        },
+        {
+          "edit": {
+            "condition": "ge2&!ge3&!v0&!v1",
+            "field": "service",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2605,
+              "episodes": 18,
+              "operations": 59,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "6d97edc83a5f593fdff77a894acd48896f1fa9f4ef2a9a764c3a28a230d17b3c",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 66
+            },
+            "passed": false,
+            "score": 78.0232
+          },
+          "hidden_wrong": 14,
+          "public": {
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 90,
+              "episodes": 2,
+              "operations": 59,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "6d97edc83a5f593fdff77a894acd48896f1fa9f4ef2a9a764c3a28a230d17b3c",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 52
+            },
+            "passed": false,
+            "score": 50.7042
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-DRAM-20"
+        }
+      ]
+    },
+    {
+      "gold_final": {
+        "metrics": {
+          "cycles": 2625,
+          "cycles_match": 2625,
+          "episodes": 83,
+          "flip_flops": 77,
+          "generic_cells": 333,
+          "latches": 0,
+          "max_cells": 350,
+          "operations": 26,
+          "operations_limit": 40,
+          "public_cycles": 105,
+          "rtl_sha256": "f2d053430b03ce3f621b4046e616239e0c0a22434ca4ea1d965e3d5a2c1d12a6",
+          "synthesis_run": true,
+          "useful_events": 1313,
+          "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "gold_public": {
+        "metrics": {
+          "cycles": 105,
+          "cycles_match": 105,
+          "episodes": 2,
+          "flip_flops": 77,
+          "generic_cells": 333,
+          "latches": 0,
+          "max_cells": 350,
+          "operations": 26,
+          "operations_limit": 40,
+          "public_cycles": 105,
+          "rtl_sha256": "f2d053430b03ce3f621b4046e616239e0c0a22434ca4ea1d965e3d5a2c1d12a6",
+          "synthesis_run": true,
+          "useful_events": 63,
+          "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "id": "XB3-RTL-FIFO",
+      "variants": [
+        {
+          "edit": {
+            "field": "room1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 12,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1263,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "3f0ce187b0f145dbea5a78092ca3cb0ab62dec71c561e4ef665899a7326a0acd",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1362
+            },
+            "passed": false,
+            "score": 38.4914
+          },
+          "hidden_wrong": 1307,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 50,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "3f0ce187b0f145dbea5a78092ca3cb0ab62dec71c561e4ef665899a7326a0acd",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 55
+            },
+            "passed": false,
+            "score": 38.0952
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-01"
+        },
+        {
+          "edit": {
+            "field": "room2",
+            "kind": "operator",
+            "new": "^",
+            "offset": 11,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1256,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "1373975705ab06667e1612c7b6e09fac050a3b7c5d43582692c15bddfabd6431",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1369
+            },
+            "passed": false,
+            "score": 38.2781
+          },
+          "hidden_wrong": 1270,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 6,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "1373975705ab06667e1612c7b6e09fac050a3b7c5d43582692c15bddfabd6431",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 99
+            },
+            "passed": false,
+            "score": 4.5714
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-02"
+        },
+        {
+          "edit": {
+            "field": "lead1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2128,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "5e8585bc39fb2884a64b410de739e0954811632e43aa8896963ff563d666dc78",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 497
+            },
+            "passed": false,
+            "score": 64.8533
+          },
+          "hidden_wrong": 447,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 55,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "5e8585bc39fb2884a64b410de739e0954811632e43aa8896963ff563d666dc78",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 50
+            },
+            "passed": false,
+            "score": 41.9048
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-03"
+        },
+        {
+          "edit": {
+            "field": "a0",
+            "kind": "operator",
+            "new": "&",
+            "offset": 16,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1449,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "33866a39c0e43fe249977208d89da10a921734e10fe78bda9810adba205c280b",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1176
+            },
+            "passed": false,
+            "score": 44.16
+          },
+          "hidden_wrong": 1106,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 35,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "33866a39c0e43fe249977208d89da10a921734e10fe78bda9810adba205c280b",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 70
+            },
+            "passed": false,
+            "score": 26.6667
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-04"
+        },
+        {
+          "edit": {
+            "field": "a1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 8,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 118,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "81c564445a0a03cb5d63df1418a97c6340ac7e428c75e6870791503cf9132e14",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 2507
+            },
+            "passed": false,
+            "score": 3.5962
+          },
+          "hidden_wrong": 2416,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 14,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "81c564445a0a03cb5d63df1418a97c6340ac7e428c75e6870791503cf9132e14",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 91
+            },
+            "passed": false,
+            "score": 10.6667
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-05"
+        },
+        {
+          "edit": {
+            "field": "take",
+            "kind": "operator",
+            "new": "&",
+            "offset": 11,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 443,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "30faaeba0309fe6f407807d9327f9fba227dbd0d5ec8cf23035b7f8dadbc0411",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 2182
+            },
+            "passed": false,
+            "score": 13.501
+          },
+          "hidden_wrong": 2095,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 18,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "30faaeba0309fe6f407807d9327f9fba227dbd0d5ec8cf23035b7f8dadbc0411",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 87
+            },
+            "passed": false,
+            "score": 13.7143
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-06"
+        },
+        {
+          "edit": {
+            "field": "bypass",
+            "kind": "operator",
+            "new": "|",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 931,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "9940ef9865c4f51af3414e27b71655bfd22a9508f4388071dc84b3ad0b991e6a",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1694
+            },
+            "passed": false,
+            "score": 28.3733
+          },
+          "hidden_wrong": 1626,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 37,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "9940ef9865c4f51af3414e27b71655bfd22a9508f4388071dc84b3ad0b991e6a",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 68
+            },
+            "passed": false,
+            "score": 28.1905
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-07"
+        },
+        {
+          "edit": {
+            "field": "room1",
+            "kind": "operator",
+            "new": "^",
+            "offset": 5,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1146,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "21276b7fbed15eddb858bf07a8fbb350c7f7b851661bf426ac69e309ecc1ed27",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1479
+            },
+            "passed": false,
+            "score": 34.9257
+          },
+          "hidden_wrong": 1464,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 90,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "21276b7fbed15eddb858bf07a8fbb350c7f7b851661bf426ac69e309ecc1ed27",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 15
+            },
+            "passed": false,
+            "score": 68.5714
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-08"
+        },
+        {
+          "edit": {
+            "field": "room2",
+            "kind": "operator",
+            "new": "",
+            "offset": 13,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1409,
+              "episodes": 83,
+              "operations": 25,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c0ea49d02141107cadbaf76833e5a7bb36dff3e462241f647b7a634ad953294b",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1216
+            },
+            "passed": false,
+            "score": 42.941
+          },
+          "hidden_wrong": 1133,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 22,
+              "episodes": 2,
+              "operations": 25,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c0ea49d02141107cadbaf76833e5a7bb36dff3e462241f647b7a634ad953294b",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 83
+            },
+            "passed": false,
+            "score": 16.7619
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-09"
+        },
+        {
+          "edit": {
+            "field": "lead1",
+            "kind": "operator",
+            "new": "",
+            "offset": 4,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1418,
+              "episodes": 83,
+              "operations": 25,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "83d127fcff47a494a143e589e28cb97d117875165a0b464b63769a32ad3db281",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1207
+            },
+            "passed": false,
+            "score": 43.2152
+          },
+          "hidden_wrong": 1128,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 26,
+              "episodes": 2,
+              "operations": 25,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "83d127fcff47a494a143e589e28cb97d117875165a0b464b63769a32ad3db281",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 79
+            },
+            "passed": false,
+            "score": 19.8095
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-10"
+        },
+        {
+          "edit": {
+            "field": "a0",
+            "kind": "operator",
+            "new": "^",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 0,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c5d8dcdf2b03722ddcd2b79576904fdbc7a1df4c75986c20ffba7530d270c404",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 2625
+            },
+            "passed": false,
+            "score": 0.0
+          },
+          "hidden_wrong": 2520,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 0,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c5d8dcdf2b03722ddcd2b79576904fdbc7a1df4c75986c20ffba7530d270c404",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 105
+            },
+            "passed": false,
+            "score": 0.0
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-11"
+        },
+        {
+          "edit": {
+            "field": "a1",
+            "kind": "operator",
+            "new": "^",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 11,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c98d0a61e7a532c00c3680fb2dea5e48467b1249641052522fdd4093361fb557",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 2614
+            },
+            "passed": false,
+            "score": 0.3352
+          },
+          "hidden_wrong": 2509,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 0,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "c98d0a61e7a532c00c3680fb2dea5e48467b1249641052522fdd4093361fb557",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 105
+            },
+            "passed": false,
+            "score": 0.0
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-12"
+        },
+        {
+          "edit": {
+            "field": "take",
+            "kind": "operator",
+            "new": "|",
+            "offset": 3,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 44,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "416b8f7160c84fbae33be988449148efe1919c74fa940504087761853ca01e16",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 2581
+            },
+            "passed": false,
+            "score": 1.341
+          },
+          "hidden_wrong": 2481,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 5,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "416b8f7160c84fbae33be988449148efe1919c74fa940504087761853ca01e16",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 100
+            },
+            "passed": false,
+            "score": 3.8095
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-13"
+        },
+        {
+          "edit": {
+            "field": "bypass",
+            "kind": "operator",
+            "new": "^",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 855,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "f12e9513bfa7a3ff440445532c71187d01f9dc670f0402df912131091de7b8de",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1770
+            },
+            "passed": false,
+            "score": 26.0571
+          },
+          "hidden_wrong": 1703,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 38,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "f12e9513bfa7a3ff440445532c71187d01f9dc670f0402df912131091de7b8de",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 67
+            },
+            "passed": false,
+            "score": 28.9524
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-14"
+        },
+        {
+          "edit": {
+            "field": "room1",
+            "kind": "operator",
+            "new": "&",
+            "offset": 5,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 699,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "780ee19716ac127a7193a143d04f8606290e2539d2b6b1e791e31e9c888e0875",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1926
+            },
+            "passed": false,
+            "score": 21.3029
+          },
+          "hidden_wrong": 1836,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 15,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "780ee19716ac127a7193a143d04f8606290e2539d2b6b1e791e31e9c888e0875",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 90
+            },
+            "passed": false,
+            "score": 11.4286
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-15"
+        },
+        {
+          "edit": {
+            "field": "room2",
+            "kind": "operator",
+            "new": "^",
+            "offset": 5,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1256,
+              "episodes": 83,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "20c84cf693c886a5ca0594586a8c64b757344dd2142a23d8026b7340f016e604",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1369
+            },
+            "passed": false,
+            "score": 38.2781
+          },
+          "hidden_wrong": 1270,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 6,
+              "episodes": 2,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "20c84cf693c886a5ca0594586a8c64b757344dd2142a23d8026b7340f016e604",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 99
+            },
+            "passed": false,
+            "score": 4.5714
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-16"
+        },
+        {
+          "edit": {
+            "condition": "last&pop&v1&!rr",
+            "field": "a0",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2490,
+              "episodes": 83,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "9a928e28fb8b735ad8554d915978d2b337910e613d16faab02c7681fd1a82d2b",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 135
+            },
+            "passed": false,
+            "score": 75.8857
+          },
+          "hidden_wrong": 119,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 89,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "9a928e28fb8b735ad8554d915978d2b337910e613d16faab02c7681fd1a82d2b",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 16
+            },
+            "passed": false,
+            "score": 67.8095
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-17"
+        },
+        {
+          "edit": {
+            "condition": "last&pop&!v0&!rr",
+            "field": "a1",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2607,
+              "episodes": 83,
+              "operations": 33,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "d446464f38d01cdffe6c3e8e5aff399fd10aafb605f88cdd08213ca6656475a5",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 18
+            },
+            "passed": false,
+            "score": 79.4514
+          },
+          "hidden_wrong": 8,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 95,
+              "episodes": 2,
+              "operations": 33,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "d446464f38d01cdffe6c3e8e5aff399fd10aafb605f88cdd08213ca6656475a5",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 10
+            },
+            "passed": false,
+            "score": 72.381
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-18"
+        },
+        {
+          "edit": {
+            "condition": "empty&rr&!v0&v1",
+            "field": "take",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2564,
+              "episodes": 83,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "988d4c3978139845a97ce11b4841a724caeaa8ecf7a93d6daeda475377fb3c89",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 61
+            },
+            "passed": false,
+            "score": 78.141
+          },
+          "hidden_wrong": 61,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 105,
+              "episodes": 2,
+              "flip_flops": 77,
+              "generic_cells": 338,
+              "latches": 0,
+              "max_cells": 350,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "988d4c3978139845a97ce11b4841a724caeaa8ecf7a93d6daeda475377fb3c89",
+              "synthesis_run": true,
+              "useful_events": 63,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-19"
+        },
+        {
+          "edit": {
+            "condition": "empty&pop&v0&v1&rr",
+            "field": "lead1",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2587,
+              "episodes": 83,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "1973cc9570b3a00509c5c17685786de606fc40bff6dfaa340ad05b58f03a58d1",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 38
+            },
+            "passed": false,
+            "score": 78.8419
+          },
+          "hidden_wrong": 38,
+          "public": {
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 105,
+              "episodes": 2,
+              "flip_flops": 77,
+              "generic_cells": 339,
+              "latches": 0,
+              "max_cells": 350,
+              "operations": 32,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "1973cc9570b3a00509c5c17685786de606fc40bff6dfaa340ad05b58f03a58d1",
+              "synthesis_run": true,
+              "useful_events": 63,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-FIFO-20"
+        }
+      ]
+    },
+    {
+      "gold_final": {
+        "metrics": {
+          "cycles": 2062,
+          "cycles_match": 2062,
+          "episodes": 104,
+          "flip_flops": 52,
+          "generic_cells": 316,
+          "latches": 0,
+          "max_cells": 332,
+          "operations": 32,
+          "operations_limit": 48,
+          "public_cycles": 90,
+          "rtl_sha256": "7a7a7a2cbb84031512ad17fd248595a7b1ea03280a453c66b67ea7cb0265a521",
+          "synthesis_run": true,
+          "useful_events": 851,
+          "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "gold_public": {
+        "metrics": {
+          "cycles": 90,
+          "cycles_match": 90,
+          "episodes": 2,
+          "flip_flops": 52,
+          "generic_cells": 316,
+          "latches": 0,
+          "max_cells": 332,
+          "operations": 32,
+          "operations_limit": 48,
+          "public_cycles": 90,
+          "rtl_sha256": "7a7a7a2cbb84031512ad17fd248595a7b1ea03280a453c66b67ea7cb0265a521",
+          "synthesis_run": true,
+          "useful_events": 29,
+          "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "id": "XB3-RTL-ECC",
+      "variants": [
+        {
+          "edit": {
+            "field": "fix",
+            "kind": "operator",
+            "new": "",
+            "offset": 4,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1318,
+              "episodes": 104,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "86b6bb70132c0182ade51e602ee39707fbf87eaf31e5ec3f078a11588743a1c5",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 744
+            },
+            "passed": false,
+            "score": 51.1348
+          },
+          "hidden_wrong": 696,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 42,
+              "episodes": 2,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "86b6bb70132c0182ade51e602ee39707fbf87eaf31e5ec3f078a11588743a1c5",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 48
+            },
+            "passed": false,
+            "score": 37.3333
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-01"
+        },
+        {
+          "edit": {
+            "field": "badword",
+            "kind": "operator",
+            "new": "|",
+            "offset": 3,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 621,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "bca81ba518986b4cb28b019bec71d9dec2a9905bc8fbc4e8271bcab7d1f26e2e",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1441
+            },
+            "passed": false,
+            "score": 24.0931
+          },
+          "hidden_wrong": 1360,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 9,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "bca81ba518986b4cb28b019bec71d9dec2a9905bc8fbc4e8271bcab7d1f26e2e",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 81
+            },
+            "passed": false,
+            "score": 8.0
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-02"
+        },
+        {
+          "edit": {
+            "field": "commit",
+            "kind": "operator",
+            "new": "|",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 835,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "70e49df1c439606c690cda4e4085c585491943698a2c8a97841599fa1ee0487f",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1227
+            },
+            "passed": false,
+            "score": 32.3957
+          },
+          "hidden_wrong": 1159,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 22,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "70e49df1c439606c690cda4e4085c585491943698a2c8a97841599fa1ee0487f",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 68
+            },
+            "passed": false,
+            "score": 19.5556
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-03"
+        },
+        {
+          "edit": {
+            "field": "scrub",
+            "kind": "operator",
+            "new": "|",
+            "offset": 15,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 605,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "3da113136e67416029eb5a5a824627b3e35b27b1f27700b07a058992d6154fce",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1457
+            },
+            "passed": false,
+            "score": 23.4724
+          },
+          "hidden_wrong": 1386,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 19,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "3da113136e67416029eb5a5a824627b3e35b27b1f27700b07a058992d6154fce",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 71
+            },
+            "passed": false,
+            "score": 16.8889
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-04"
+        },
+        {
+          "edit": {
+            "field": "poison",
+            "kind": "operator",
+            "new": "",
+            "offset": 11,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1516,
+              "episodes": 104,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "a1d6f12a995c8a6595c115002a8520775d5043c01c3c9a6eaf53681deae922ff",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 546
+            },
+            "passed": false,
+            "score": 58.8167
+          },
+          "hidden_wrong": 533,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 77,
+              "episodes": 2,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "a1d6f12a995c8a6595c115002a8520775d5043c01c3c9a6eaf53681deae922ff",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 13
+            },
+            "passed": false,
+            "score": 68.4444
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-05"
+        },
+        {
+          "edit": {
+            "field": "p1",
+            "kind": "operator",
+            "new": "|",
+            "offset": 8,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1361,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "d2633e0030027e51e9051424868980c66f5a7715fb644db93531680f97ce04a0",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 701
+            },
+            "passed": false,
+            "score": 52.8031
+          },
+          "hidden_wrong": 675,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 64,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "d2633e0030027e51e9051424868980c66f5a7715fb644db93531680f97ce04a0",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 26
+            },
+            "passed": false,
+            "score": 56.8889
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-06"
+        },
+        {
+          "edit": {
+            "field": "p2",
+            "kind": "operator",
+            "new": "|",
+            "offset": 11,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1495,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "79ee0eeb753b575c5dc184d88559de354aac1fcd7327ca724d0dd0e12107a819",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 567
+            },
+            "passed": false,
+            "score": 58.0019
+          },
+          "hidden_wrong": 526,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 49,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "79ee0eeb753b575c5dc184d88559de354aac1fcd7327ca724d0dd0e12107a819",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 41
+            },
+            "passed": false,
+            "score": 43.5556
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-07"
+        },
+        {
+          "edit": {
+            "field": "p4",
+            "kind": "operator",
+            "new": "&",
+            "offset": 8,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 403,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "491ab71ebad2e87ca5005d049a424f8b9aa5cf93352ae60094d362a8843b6fe0",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1659
+            },
+            "passed": false,
+            "score": 15.6353
+          },
+          "hidden_wrong": 1584,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 15,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "491ab71ebad2e87ca5005d049a424f8b9aa5cf93352ae60094d362a8843b6fe0",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 75
+            },
+            "passed": false,
+            "score": 13.3333
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-08"
+        },
+        {
+          "edit": {
+            "field": "p8",
+            "kind": "operator",
+            "new": "&",
+            "offset": 2,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 548,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "a8f1c759efc373321ca72afcf0efad14fbbdd475d257b21e4ec888e7c7ca68bc",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1514
+            },
+            "passed": false,
+            "score": 21.2609
+          },
+          "hidden_wrong": 1440,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 16,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "a8f1c759efc373321ca72afcf0efad14fbbdd475d257b21e4ec888e7c7ca68bc",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 74
+            },
+            "passed": false,
+            "score": 14.2222
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-09"
+        },
+        {
+          "edit": {
+            "field": "fix",
+            "kind": "operator",
+            "new": "|",
+            "offset": 3,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 550,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "71c026f3aa45b491a690dcc35e0bb697e23e46433cc376b817b43bce621b6f1d",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1512
+            },
+            "passed": false,
+            "score": 21.3385
+          },
+          "hidden_wrong": 1444,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 22,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "71c026f3aa45b491a690dcc35e0bb697e23e46433cc376b817b43bce621b6f1d",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 68
+            },
+            "passed": false,
+            "score": 19.5556
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-10"
+        },
+        {
+          "edit": {
+            "field": "badword",
+            "kind": "operator",
+            "new": "&",
+            "offset": 9,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1323,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "1d4c08f4931c411891777c0e1ad222f0e7511183db516ba1608623949dc75d6b",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 739
+            },
+            "passed": false,
+            "score": 51.3288
+          },
+          "hidden_wrong": 713,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 64,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "1d4c08f4931c411891777c0e1ad222f0e7511183db516ba1608623949dc75d6b",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 26
+            },
+            "passed": false,
+            "score": 56.8889
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-11"
+        },
+        {
+          "edit": {
+            "field": "commit",
+            "kind": "operator",
+            "new": "",
+            "offset": 20,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1000,
+              "episodes": 104,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "696755783082735c08887ca40dc93a0ce09c3e23a3caa4cf151f8c3e518cc21d",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1062
+            },
+            "passed": false,
+            "score": 38.7973
+          },
+          "hidden_wrong": 996,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 24,
+              "episodes": 2,
+              "operations": 31,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "696755783082735c08887ca40dc93a0ce09c3e23a3caa4cf151f8c3e518cc21d",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 66
+            },
+            "passed": false,
+            "score": 21.3333
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-12"
+        },
+        {
+          "edit": {
+            "field": "scrub",
+            "kind": "operator",
+            "new": "|",
+            "offset": 6,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1004,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2f765fbfc531d47b965404c71c116e8814409c6a5c23fd945fe0b230bc32bf78",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1058
+            },
+            "passed": false,
+            "score": 38.9525
+          },
+          "hidden_wrong": 1010,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 42,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2f765fbfc531d47b965404c71c116e8814409c6a5c23fd945fe0b230bc32bf78",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 48
+            },
+            "passed": false,
+            "score": 37.3333
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-13"
+        },
+        {
+          "edit": {
+            "field": "poison",
+            "kind": "operator",
+            "new": "|",
+            "offset": 10,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1193,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "9d6e369f5942426481e1195efdd84eeb4a4426e0282f074147f4cc8b631413b5",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 869
+            },
+            "passed": false,
+            "score": 46.2852
+          },
+          "hidden_wrong": 817,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 38,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "9d6e369f5942426481e1195efdd84eeb4a4426e0282f074147f4cc8b631413b5",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 52
+            },
+            "passed": false,
+            "score": 33.7778
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-14"
+        },
+        {
+          "edit": {
+            "field": "p1",
+            "kind": "operator",
+            "new": "&",
+            "offset": 5,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 442,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2e1c95f8f26127ceec54a3684a697f439cac1f1a5297ba7cf1e0024e513405df",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 1620
+            },
+            "passed": false,
+            "score": 17.1484
+          },
+          "hidden_wrong": 1546,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 16,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2e1c95f8f26127ceec54a3684a697f439cac1f1a5297ba7cf1e0024e513405df",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 74
+            },
+            "passed": false,
+            "score": 14.2222
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-15"
+        },
+        {
+          "edit": {
+            "field": "p2",
+            "kind": "operator",
+            "new": "|",
+            "offset": 5,
+            "old": "^"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1406,
+              "episodes": 104,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "8f7224218d269072095f4f4c3fd3ddfe7e3d6294ccaf17e5e898d9f61d5a3ec4",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 656
+            },
+            "passed": false,
+            "score": 54.549
+          },
+          "hidden_wrong": 621,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 55,
+              "episodes": 2,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "8f7224218d269072095f4f4c3fd3ddfe7e3d6294ccaf17e5e898d9f61d5a3ec4",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 35
+            },
+            "passed": false,
+            "score": 48.8889
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-16"
+        },
+        {
+          "edit": {
+            "condition": "!nz&odd&rd&protect&anyw",
+            "field": "fix",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 2055,
+              "episodes": 104,
+              "operations": 39,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2cdf60a3c81baaec83c30640e65b59420e64d951ec4ac63bae9403a7a042b88d",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 7
+            },
+            "passed": false,
+            "score": 79.7284
+          },
+          "hidden_wrong": 7,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 323,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 39,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2cdf60a3c81baaec83c30640e65b59420e64d951ec4ac63bae9403a7a042b88d",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-17"
+        },
+        {
+          "edit": {
+            "condition": "badword&full&high&!rd",
+            "field": "commit",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1997,
+              "episodes": 104,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "04cd3cd1d84c54dfb31bbac00387d22d612527ac128eec79735e5b98e0ac6428",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 65
+            },
+            "passed": false,
+            "score": 77.4782
+          },
+          "hidden_wrong": 65,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 322,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "04cd3cd1d84c54dfb31bbac00387d22d612527ac128eec79735e5b98e0ac6428",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-18"
+        },
+        {
+          "edit": {
+            "condition": "!anyw&!nz&odd",
+            "field": "scrub",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 2022,
+              "episodes": 104,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2714384e619378068becc1c63852cb4ace1f51faf5153d422e667f8680d7c46b",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 40
+            },
+            "passed": false,
+            "score": 78.4481
+          },
+          "hidden_wrong": 40,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 322,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "2714384e619378068becc1c63852cb4ace1f51faf5153d422e667f8680d7c46b",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-19"
+        },
+        {
+          "edit": {
+            "condition": "high&odd&protect&!anyw",
+            "field": "poison",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 2057,
+              "episodes": 104,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "16dc94d13e4676223130f6e2ebebea3972866e29fa33e1d5e9d99f7a4330cd9c",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 5
+            },
+            "passed": false,
+            "score": 79.806
+          },
+          "hidden_wrong": 5,
+          "public": {
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 322,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 38,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "16dc94d13e4676223130f6e2ebebea3972866e29fa33e1d5e9d99f7a4330cd9c",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-ECC-20"
+        }
+      ]
+    },
+    {
+      "gold_final": {
+        "metrics": {
+          "cycles": 5503,
+          "cycles_match": 5503,
+          "episodes": 525,
+          "flip_flops": 9,
+          "generic_cells": 84,
+          "latches": 0,
+          "max_cells": 100,
+          "operations": 41,
+          "operations_limit": 50,
+          "public_cycles": 115,
+          "rtl_sha256": "a457cf88eedef26f1f90ce2e11b3918bb9f4e7c86304e196c21916b68b2820b2",
+          "synthesis_run": true,
+          "useful_events": 48,
+          "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "gold_public": {
+        "metrics": {
+          "cycles": 115,
+          "cycles_match": 115,
+          "episodes": 2,
+          "flip_flops": 9,
+          "generic_cells": 84,
+          "latches": 0,
+          "max_cells": 100,
+          "operations": 41,
+          "operations_limit": 50,
+          "public_cycles": 115,
+          "rtl_sha256": "a457cf88eedef26f1f90ce2e11b3918bb9f4e7c86304e196c21916b68b2820b2",
+          "synthesis_run": true,
+          "useful_events": 4,
+          "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+          "wrong": 0
+        },
+        "passed": true,
+        "score": 100
+      },
+      "id": "XB3-RTL-NAND",
+      "variants": [
+        {
+          "edit": {
+            "field": "launch",
+            "kind": "operator",
+            "new": "",
+            "offset": 9,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 521,
+              "episodes": 525,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "88dbb1cbe187765d28c0edf5bc115cd39e6302e3abfa90716fd88ff0bdeeec74",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 4982
+            },
+            "passed": false,
+            "score": 7.5741
+          },
+          "hidden_wrong": 4873,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 6,
+              "episodes": 2,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "88dbb1cbe187765d28c0edf5bc115cd39e6302e3abfa90716fd88ff0bdeeec74",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 109
+            },
+            "passed": false,
+            "score": 4.1739
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-01"
+        },
+        {
+          "edit": {
+            "field": "denied",
+            "kind": "operator",
+            "new": "",
+            "offset": 12,
+            "old": "!"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5480,
+              "episodes": 525,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "10ddb25b46701428d2bca8aac0efb802be2ce780c5bd4a4f1f84e35d4e9551f8",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 23
+            },
+            "passed": false,
+            "score": 79.6656
+          },
+          "hidden_wrong": 21,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 113,
+              "episodes": 2,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "10ddb25b46701428d2bca8aac0efb802be2ce780c5bd4a4f1f84e35d4e9551f8",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 2
+            },
+            "passed": false,
+            "score": 78.6087
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-02"
+        },
+        {
+          "edit": {
+            "field": "qualified",
+            "kind": "operator",
+            "new": "^",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 1517,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "d33fb9a7d7681f6a8188afed1bb7a87b12ef848cb7962435c8b7c8db38870eb8",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 3986
+            },
+            "passed": false,
+            "score": 22.0534
+          },
+          "hidden_wrong": 3883,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 12,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "d33fb9a7d7681f6a8188afed1bb7a87b12ef848cb7962435c8b7c8db38870eb8",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 103
+            },
+            "passed": false,
+            "score": 8.3478
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-03"
+        },
+        {
+          "edit": {
+            "field": "ack",
+            "kind": "operator",
+            "new": "^",
+            "offset": 9,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 4161,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "3e242ebe8ecc9b123396e467691eaa83114662143598a6decefc21cd75b449d4",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 1342
+            },
+            "passed": false,
+            "score": 60.4906
+          },
+          "hidden_wrong": 1261,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 34,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "3e242ebe8ecc9b123396e467691eaa83114662143598a6decefc21cd75b449d4",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 81
+            },
+            "passed": false,
+            "score": 23.6522
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-04"
+        },
+        {
+          "edit": {
+            "field": "expire",
+            "kind": "operator",
+            "new": "|",
+            "offset": 27,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 43,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a59eca25c6092e3fd520251de14b3238149cd3c97435ff04da2bed2ad29d577e",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5460
+            },
+            "passed": false,
+            "score": 0.6251
+          },
+          "hidden_wrong": 5345,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 0,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a59eca25c6092e3fd520251de14b3238149cd3c97435ff04da2bed2ad29d577e",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 115
+            },
+            "passed": false,
+            "score": 0.0
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-05"
+        },
+        {
+          "edit": {
+            "field": "retry",
+            "kind": "operator",
+            "new": "&",
+            "offset": 28,
+            "old": "|"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 3420,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "55cfd977790ae1d95f20874ff4216c76ba3cf3cb597ae849112a4da41bdf2635",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 2083
+            },
+            "passed": false,
+            "score": 49.7183
+          },
+          "hidden_wrong": 2041,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 73,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "55cfd977790ae1d95f20874ff4216c76ba3cf3cb597ae849112a4da41bdf2635",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 42
+            },
+            "passed": false,
+            "score": 50.7826
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-06"
+        },
+        {
+          "edit": {
+            "field": "fail",
+            "kind": "operator",
+            "new": "^",
+            "offset": 22,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 40,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "25cc07d4c47b4ad46093efe974cc19bbb0049eab1d8077ec064f15bcec8a8d5b",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5463
+            },
+            "passed": false,
+            "score": 0.5815
+          },
+          "hidden_wrong": 5349,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 1,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "25cc07d4c47b4ad46093efe974cc19bbb0049eab1d8077ec064f15bcec8a8d5b",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 114
+            },
+            "passed": false,
+            "score": 0.6957
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-07"
+        },
+        {
+          "edit": {
+            "field": "launch",
+            "kind": "operator",
+            "new": "^",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 98,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "370ddb065cd5a95ec056ee1d1145bdf49d72184747cc0de5184fbe2a1a3d6e4c",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5405
+            },
+            "passed": false,
+            "score": 1.4247
+          },
+          "hidden_wrong": 5322,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 32,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "370ddb065cd5a95ec056ee1d1145bdf49d72184747cc0de5184fbe2a1a3d6e4c",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 83
+            },
+            "passed": false,
+            "score": 22.2609
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-08"
+        },
+        {
+          "edit": {
+            "field": "denied",
+            "kind": "operator",
+            "new": "|",
+            "offset": 11,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 329,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "23555fb28a09fc986db009f305da5c2a88472fd63c1eac9194c2e0184b9554a7",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5174
+            },
+            "passed": false,
+            "score": 4.7828
+          },
+          "hidden_wrong": 5064,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 5,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "23555fb28a09fc986db009f305da5c2a88472fd63c1eac9194c2e0184b9554a7",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 110
+            },
+            "passed": false,
+            "score": 3.4783
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-09"
+        },
+        {
+          "edit": {
+            "field": "qualified",
+            "kind": "operator",
+            "new": "|",
+            "offset": 2,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 1737,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "b6d359f02dcccd0e062166cf6ca23ebd67c0d14ab61459352c43f4922e8f5f97",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 3766
+            },
+            "passed": false,
+            "score": 25.2517
+          },
+          "hidden_wrong": 3665,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 14,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "b6d359f02dcccd0e062166cf6ca23ebd67c0d14ab61459352c43f4922e8f5f97",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 101
+            },
+            "passed": false,
+            "score": 9.7391
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-10"
+        },
+        {
+          "edit": {
+            "field": "ack",
+            "kind": "operator",
+            "new": "^",
+            "offset": 16,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 86,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "c9e3af1dcc0f391d2d8119fd72d48d0780b9c2c6c3d7c3728c3d006e43106227",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5417
+            },
+            "passed": false,
+            "score": 1.2502
+          },
+          "hidden_wrong": 5303,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 1,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "c9e3af1dcc0f391d2d8119fd72d48d0780b9c2c6c3d7c3728c3d006e43106227",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 114
+            },
+            "passed": false,
+            "score": 0.6957
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-11"
+        },
+        {
+          "edit": {
+            "field": "expire",
+            "kind": "operator",
+            "new": "^",
+            "offset": 5,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 1117,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "6586bcacf21920e6672c8370af07a51a6390722a5d15d34a8057a3d3db98eabc",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 4386
+            },
+            "passed": false,
+            "score": 16.2384
+          },
+          "hidden_wrong": 4291,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 20,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "6586bcacf21920e6672c8370af07a51a6390722a5d15d34a8057a3d3db98eabc",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 95
+            },
+            "passed": false,
+            "score": 13.913
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-12"
+        },
+        {
+          "edit": {
+            "field": "retry",
+            "kind": "operator",
+            "new": "|",
+            "offset": 20,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 77,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "2fce1c37f080d33521476ddb7797369526c0811489874fd6e666625dba9b4448",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5426
+            },
+            "passed": false,
+            "score": 1.1194
+          },
+          "hidden_wrong": 5313,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 2,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "2fce1c37f080d33521476ddb7797369526c0811489874fd6e666625dba9b4448",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 113
+            },
+            "passed": false,
+            "score": 1.3913
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-13"
+        },
+        {
+          "edit": {
+            "field": "fail",
+            "kind": "operator",
+            "new": "|",
+            "offset": 6,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 1082,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "505507ab149a57396de1a4270361f7776f3d60343ba40cdea4d89ffffb1138fc",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 4421
+            },
+            "passed": false,
+            "score": 15.7296
+          },
+          "hidden_wrong": 4327,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 21,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "505507ab149a57396de1a4270361f7776f3d60343ba40cdea4d89ffffb1138fc",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 94
+            },
+            "passed": false,
+            "score": 14.6087
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-14"
+        },
+        {
+          "edit": {
+            "field": "launch",
+            "kind": "operator",
+            "new": "^",
+            "offset": 12,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 33,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a17f92a9d553085b0c3441f48cb210fea56fa0f73613340b134405d7a8ea076a",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 5470
+            },
+            "passed": false,
+            "score": 0.4797
+          },
+          "hidden_wrong": 5356,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 1,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a17f92a9d553085b0c3441f48cb210fea56fa0f73613340b134405d7a8ea076a",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 114
+            },
+            "passed": false,
+            "score": 0.6957
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-15"
+        },
+        {
+          "edit": {
+            "field": "denied",
+            "kind": "operator",
+            "new": "^",
+            "offset": 4,
+            "old": "&"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 4291,
+              "episodes": 525,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "0a72f18c45050a710d3eb4aa20978726723547c1370933b34cf4ff54742364b3",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 1212
+            },
+            "passed": false,
+            "score": 62.3805
+          },
+          "hidden_wrong": 1188,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 91,
+              "episodes": 2,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "0a72f18c45050a710d3eb4aa20978726723547c1370933b34cf4ff54742364b3",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 24
+            },
+            "passed": false,
+            "score": 63.3043
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-16"
+        },
+        {
+          "edit": {
+            "condition": "limit&wp&hi1&sv",
+            "field": "ack",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5497,
+              "episodes": 525,
+              "operations": 46,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "2e0eba00a9ce2128313c04b4efc4ee26177e751655b8b1ffbe0bac5d22d1ef70",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 6
+            },
+            "passed": false,
+            "score": 79.9128
+          },
+          "hidden_wrong": 6,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 115,
+              "episodes": 2,
+              "flip_flops": 9,
+              "generic_cells": 89,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 46,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "2e0eba00a9ce2128313c04b4efc4ee26177e751655b8b1ffbe0bac5d22d1ef70",
+              "synthesis_run": true,
+              "useful_events": 4,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-17"
+        },
+        {
+          "edit": {
+            "condition": "lasttry&rb&sv&!wp",
+            "field": "expire",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5495,
+              "episodes": 525,
+              "operations": 47,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "b4aa0346e406bcbbae825038364e207dc2c7d5cb49ebc958ce7c11d7abca4b1a",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 8
+            },
+            "passed": false,
+            "score": 79.8837
+          },
+          "hidden_wrong": 8,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 115,
+              "episodes": 2,
+              "flip_flops": 9,
+              "generic_cells": 90,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 47,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "b4aa0346e406bcbbae825038364e207dc2c7d5cb49ebc958ce7c11d7abca4b1a",
+              "synthesis_run": true,
+              "useful_events": 4,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-18"
+        },
+        {
+          "edit": {
+            "condition": "req&rb&sv&sf&!limit",
+            "field": "retry",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5414,
+              "episodes": 525,
+              "operations": 48,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "42914d5620abae59f03072fbb846a57caee0ad5aa2f6d408fa2cf37fdc79f8d6",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 89
+            },
+            "passed": false,
+            "score": 78.7062
+          },
+          "hidden_wrong": 89,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 115,
+              "episodes": 2,
+              "flip_flops": 9,
+              "generic_cells": 90,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 48,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "42914d5620abae59f03072fbb846a57caee0ad5aa2f6d408fa2cf37fdc79f8d6",
+              "synthesis_run": true,
+              "useful_events": 4,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-19"
+        },
+        {
+          "edit": {
+            "condition": "limit&cancel&highwait",
+            "field": "fail",
+            "kind": "guard"
+          },
+          "equivalent_wires": false,
+          "final": {
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5388,
+              "episodes": 525,
+              "operations": 45,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "8a621f56f81742cbd456e9e5ffea162d8ebddbf0834f4f851965907eec441938",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 115
+            },
+            "passed": false,
+            "score": 78.3282
+          },
+          "hidden_wrong": 91,
+          "public": {
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 91,
+              "episodes": 2,
+              "operations": 45,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "8a621f56f81742cbd456e9e5ffea162d8ebddbf0834f4f851965907eec441938",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 24
+            },
+            "passed": false,
+            "score": 63.3043
+          },
+          "structural_only": false,
+          "tag": "XB3-RTL-NAND-20"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "iverilog": {
+      "sha256": "9ef7463c91ae7045fe1a1f93e9a9a57c37bde96b9501ed962e4acad5a923011a",
+      "version": "Icarus Verilog version 13.0 (stable) (v13_0)"
+    },
+    "vvp": {
+      "sha256": "b5887b691e5ddacedeb05719e07803b853a8ed98328f540f066179021ec20e6d",
+      "version": "Icarus Verilog runtime version 13.0 (stable) (v13_0)"
+    },
+    "yosys": {
+      "binary_sha256": "2943ccfd0499639a70ff04c89867793eb653fa0a190b8142418a4b4e51bc8c6d",
+      "sha256": "8a6175ee88d6412c3d792c47d0750b8707a8e12cc2222c1322546d47cd85edb9",
+      "version": "Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)"
+    }
+  }
+}

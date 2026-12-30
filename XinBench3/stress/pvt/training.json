@@ -1,0 +1,908 @@
+{
+  "EQ": [
+    {
+      "z": {
+        "pre": 10,
+        "eq": 7,
+        "base": 70,
+        "step": 30
+      },
+      "measurement": {
+        "PA": {
+          "ready": 992.658,
+          "skew": 6.158,
+          "signal": 953.26,
+          "disturb": 135.573,
+          "energy": 14.903
+        },
+        "PB": {
+          "ready": 964.845,
+          "skew": 11.091,
+          "signal": 631.213,
+          "disturb": 132.889,
+          "energy": 18.771
+        },
+        "PC": {
+          "ready": 918.811,
+          "skew": 27.551,
+          "signal": 342.829,
+          "disturb": 132.846,
+          "energy": 21.969
+        },
+        "XA": {
+          "ready": 982.099,
+          "skew": 8.347,
+          "signal": 925.617,
+          "disturb": 136.181,
+          "energy": 14.904
+        },
+        "XB": {
+          "ready": 950.893,
+          "skew": 15.49,
+          "signal": 588.112,
+          "disturb": 133.263,
+          "energy": 18.652
+        },
+        "XC": {
+          "ready": 898.716,
+          "skew": 37.462,
+          "signal": 308.604,
+          "disturb": 133.132,
+          "energy": 21.616
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 12,
+        "eq": 7,
+        "base": 70,
+        "step": 30
+      },
+      "measurement": {
+        "PA": {
+          "ready": 1011.69,
+          "skew": 4.31,
+          "signal": 969.166,
+          "disturb": 136.113,
+          "energy": 15.376
+        },
+        "PB": {
+          "ready": 991.211,
+          "skew": 6.74,
+          "signal": 639.022,
+          "disturb": 133.565,
+          "energy": 19.659
+        },
+        "PC": {
+          "ready": 957.62,
+          "skew": 16.155,
+          "signal": 355.479,
+          "disturb": 133.697,
+          "energy": 23.567
+        },
+        "XA": {
+          "ready": 1004.921,
+          "skew": 5.434,
+          "signal": 943.994,
+          "disturb": 136.813,
+          "energy": 15.494
+        },
+        "XB": {
+          "ready": 981.513,
+          "skew": 9.246,
+          "signal": 597.657,
+          "disturb": 134.018,
+          "energy": 19.697
+        },
+        "XC": {
+          "ready": 942.238,
+          "skew": 22.585,
+          "signal": 324.753,
+          "disturb": 134.028,
+          "energy": 23.401
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 10,
+        "eq": 10,
+        "base": 70,
+        "step": 30
+      },
+      "measurement": {
+        "PA": {
+          "ready": 1000.13,
+          "skew": 4.02,
+          "signal": 958.472,
+          "disturb": 135.76,
+          "energy": 14.939
+        },
+        "PB": {
+          "ready": 974.054,
+          "skew": 5.497,
+          "signal": 634.411,
+          "disturb": 133.01,
+          "energy": 18.845
+        },
+        "PC": {
+          "ready": 934.24,
+          "skew": 12.251,
+          "signal": 356.358,
+          "disturb": 132.838,
+          "energy": 22.163
+        },
+        "XA": {
+          "ready": 990.743,
+          "skew": 4.738,
+          "signal": 931.596,
+          "disturb": 136.359,
+          "energy": 14.957
+        },
+        "XB": {
+          "ready": 961.997,
+          "skew": 7.169,
+          "signal": 593.899,
+          "disturb": 133.354,
+          "energy": 18.752
+        },
+        "XC": {
+          "ready": 917.308,
+          "skew": 17.154,
+          "signal": 327.128,
+          "disturb": 133.055,
+          "energy": 21.849
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 10,
+        "eq": 7,
+        "base": 80,
+        "step": 30
+      },
+      "measurement": {
+        "PA": {
+          "ready": 1005.65,
+          "skew": 3.99,
+          "signal": 952.347,
+          "disturb": 135.906,
+          "energy": 15.276
+        },
+        "PB": {
+          "ready": 979.503,
+          "skew": 7.148,
+          "signal": 600.869,
+          "disturb": 133.214,
+          "energy": 19.28
+        },
+        "PC": {
+          "ready": 937.003,
+          "skew": 19.377,
+          "signal": 321.984,
+          "disturb": 133.15,
+          "energy": 22.689
+        },
+        "XA": {
+          "ready": 998.165,
+          "skew": 4.97,
+          "signal": 924.791,
+          "disturb": 136.577,
+          "energy": 15.363
+        },
+        "XB": {
+          "ready": 968.173,
+          "skew": 9.867,
+          "signal": 560.559,
+          "disturb": 133.619,
+          "energy": 19.247
+        },
+        "XC": {
+          "ready": 919.288,
+          "skew": 26.911,
+          "signal": 291.977,
+          "disturb": 133.437,
+          "energy": 22.412
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 10,
+        "eq": 7,
+        "base": 70,
+        "step": 40
+      },
+      "measurement": {
+        "PA": {
+          "ready": 992.658,
+          "skew": 6.158,
+          "signal": 953.26,
+          "disturb": 135.573,
+          "energy": 14.903
+        },
+        "PB": {
+          "ready": 979.503,
+          "skew": 7.148,
+          "signal": 600.869,
+          "disturb": 133.214,
+          "energy": 19.28
+        },
+        "PC": {
+          "ready": 951.682,
+          "skew": 13.776,
+          "signal": 298.108,
+          "disturb": 133.428,
+          "energy": 23.293
+        },
+        "XA": {
+          "ready": 982.099,
+          "skew": 8.347,
+          "signal": 925.617,
+          "disturb": 136.181,
+          "energy": 14.904
+        },
+        "XB": {
+          "ready": 968.173,
+          "skew": 9.867,
+          "signal": 560.559,
+          "disturb": 133.619,
+          "energy": 19.247
+        },
+        "XC": {
+          "ready": 936.158,
+          "skew": 19.404,
+          "signal": 271.922,
+          "disturb": 133.724,
+          "energy": 23.093
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 12,
+        "eq": 9,
+        "base": 65,
+        "step": 35
+      },
+      "measurement": {
+        "PA": {
+          "ready": 1010.49,
+          "skew": 4.14,
+          "signal": 972.52,
+          "disturb": 136.086,
+          "energy": 15.229
+        },
+        "PB": {
+          "ready": 995.82,
+          "skew": 4.594,
+          "signal": 639.473,
+          "disturb": 133.649,
+          "energy": 19.68
+        },
+        "PC": {
+          "ready": 971.326,
+          "skew": 7.993,
+          "signal": 347.995,
+          "disturb": 133.866,
+          "energy": 23.918
+        },
+        "XA": {
+          "ready": 1002.839,
+          "skew": 4.995,
+          "signal": 947.611,
+          "disturb": 136.749,
+          "energy": 15.312
+        },
+        "XB": {
+          "ready": 987.033,
+          "skew": 5.877,
+          "signal": 599.305,
+          "disturb": 134.091,
+          "energy": 19.732
+        },
+        "XC": {
+          "ready": 958.756,
+          "skew": 11.149,
+          "signal": 321.516,
+          "disturb": 134.178,
+          "energy": 23.822
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 11,
+        "eq": 8,
+        "base": 80,
+        "step": 40
+      },
+      "measurement": {
+        "PA": {
+          "ready": 1015.31,
+          "skew": 3.28,
+          "signal": 959.322,
+          "disturb": 136.194,
+          "energy": 15.464
+        },
+        "PB": {
+          "ready": 1001.709,
+          "skew": 3.517,
+          "signal": 566.726,
+          "disturb": 133.787,
+          "energy": 19.984
+        },
+        "PC": {
+          "ready": 980.522,
+          "skew": 5.815,
+          "signal": 276.088,
+          "disturb": 134.077,
+          "energy": 24.436
+        },
+        "XA": {
+          "ready": 1009.729,
+          "skew": 3.74,
+          "signal": 932.778,
+          "disturb": 136.913,
+          "energy": 15.609
+        },
+        "XB": {
+          "ready": 994.742,
+          "skew": 4.328,
+          "signal": 530.188,
+          "disturb": 134.273,
+          "energy": 20.11
+        },
+        "XC": {
+          "ready": 969.936,
+          "skew": 8.033,
+          "signal": 255.354,
+          "disturb": 134.425,
+          "energy": 24.431
+        }
+      }
+    },
+    {
+      "z": {
+        "pre": 10,
+        "eq": 9,
+        "base": 60,
+        "step": 35
+      },
+      "measurement": {
+        "PA": {
+          "ready": 978.381,
+          "skew": 7.122,
+          "signal": 949.035,
+          "disturb": 135.178,
+          "energy": 14.355
+        },
+        "PB": {
+          "ready": 963.318,
+          "skew": 8.19,
+          "signal": 648.141,
+          "disturb": 132.761,
+          "energy": 18.529
+        },
+        "PC": {
+          "ready": 930.218,
+          "skew": 15.739,
+          "signal": 353.412,
+          "disturb": 132.823,
+          "energy": 22.115
+        },
+        "XA": {
+          "ready": 965.151,
+          "skew": 9.623,
+          "signal": 921.227,
+          "disturb": 135.704,
+          "energy": 14.267
+        },
+        "XB": {
+          "ready": 949.538,
+          "skew": 11.218,
+          "signal": 605.932,
+          "disturb": 133.092,
+          "energy": 18.385
+        },
+        "XC": {
+          "ready": 912.429,
+          "skew": 21.979,
+          "signal": 322.839,
+          "disturb": 133.058,
+          "energy": 21.789
+        }
+      }
+    }
+  ],
+  "SA": [
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "measurement": {
+        "PA": {
+          "seed": 51.281,
+          "zero": 991.409,
+          "one": 986.035,
+          "restore": 835.524,
+          "energy": 94.609
+        },
+        "PB": {
+          "seed": 51.121,
+          "zero": 933.371,
+          "one": 927.49,
+          "restore": 802.123,
+          "energy": 100.474
+        },
+        "PC": {
+          "seed": 41.887,
+          "zero": 617.524,
+          "one": 849.042,
+          "restore": 793.303,
+          "energy": 105.616
+        },
+        "XA": {
+          "seed": 48.625,
+          "zero": 986.604,
+          "one": 978.867,
+          "restore": 832.837,
+          "energy": 96.442
+        },
+        "XB": {
+          "seed": 48.522,
+          "zero": 907.04,
+          "one": 895.719,
+          "restore": 798.113,
+          "energy": 102.117
+        },
+        "XC": {
+          "seed": 39.379,
+          "zero": 526.961,
+          "one": 801.582,
+          "restore": 788.241,
+          "energy": 105.254
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -20,
+        "b": -20,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 73.929,
+          "zero": 988.663,
+          "one": 989.386,
+          "restore": 837.837,
+          "energy": 95.379
+        },
+        "PB": {
+          "seed": 60.353,
+          "zero": 904.545,
+          "one": 948.452,
+          "restore": 805.935,
+          "energy": 102.223
+        },
+        "PC": {
+          "seed": 58.714,
+          "zero": 723.543,
+          "one": 808.608,
+          "restore": 788.889,
+          "energy": 103.928
+        },
+        "XA": {
+          "seed": 71.208,
+          "zero": 982.176,
+          "one": 984.415,
+          "restore": 835.539,
+          "energy": 97.221
+        },
+        "XB": {
+          "seed": 57.584,
+          "zero": 866.087,
+          "one": 926.727,
+          "restore": 802.628,
+          "energy": 103.912
+        },
+        "XC": {
+          "seed": 56.15,
+          "zero": 648.93,
+          "one": 749.099,
+          "restore": 782.917,
+          "energy": 103.903
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 62.602,
+          "zero": 990.211,
+          "one": 987.977,
+          "restore": 836.787,
+          "energy": 94.802
+        },
+        "PB": {
+          "seed": 62.3,
+          "zero": 921.225,
+          "one": 939.665,
+          "restore": 804.222,
+          "energy": 101.16
+        },
+        "PC": {
+          "seed": 58.714,
+          "zero": 723.543,
+          "one": 808.608,
+          "restore": 788.889,
+          "energy": 103.928
+        },
+        "XA": {
+          "seed": 59.915,
+          "zero": 984.68,
+          "one": 982.099,
+          "restore": 834.32,
+          "energy": 96.661
+        },
+        "XB": {
+          "seed": 59.671,
+          "zero": 889.813,
+          "one": 913.766,
+          "restore": 800.61,
+          "energy": 102.828
+        },
+        "XC": {
+          "seed": 56.15,
+          "zero": 648.93,
+          "one": 749.099,
+          "restore": 782.917,
+          "energy": 103.903
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 25
+      },
+      "measurement": {
+        "PA": {
+          "seed": 62.602,
+          "zero": 990.211,
+          "one": 987.977,
+          "restore": 836.787,
+          "energy": 94.802
+        },
+        "PB": {
+          "seed": 62.3,
+          "zero": 921.225,
+          "one": 939.665,
+          "restore": 804.222,
+          "energy": 101.16
+        },
+        "PC": {
+          "seed": 48.415,
+          "zero": 770.928,
+          "one": 769.666,
+          "restore": 785.01,
+          "energy": 103.042
+        },
+        "XA": {
+          "seed": 59.915,
+          "zero": 984.68,
+          "one": 982.099,
+          "restore": 834.32,
+          "energy": 96.661
+        },
+        "XB": {
+          "seed": 59.671,
+          "zero": 889.813,
+          "one": 913.766,
+          "restore": 800.61,
+          "energy": 102.828
+        },
+        "XC": {
+          "seed": 46.014,
+          "zero": 706.737,
+          "one": 699.526,
+          "restore": 778.16,
+          "energy": 103.007
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 105,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 59.506,
+          "zero": 992.807,
+          "one": 990.504,
+          "restore": 838.693,
+          "energy": 94.981
+        },
+        "PB": {
+          "seed": 57.799,
+          "zero": 936.738,
+          "one": 951.198,
+          "restore": 806.462,
+          "energy": 101.453
+        },
+        "PC": {
+          "seed": 55.119,
+          "zero": 762.03,
+          "one": 836.403,
+          "restore": 791.777,
+          "energy": 104.746
+        },
+        "XA": {
+          "seed": 56.692,
+          "zero": 988.515,
+          "one": 985.897,
+          "restore": 836.325,
+          "energy": 96.792
+        },
+        "XB": {
+          "seed": 55.192,
+          "zero": 909.871,
+          "one": 929.21,
+          "restore": 802.988,
+          "energy": 103.2
+        },
+        "XC": {
+          "seed": 52.75,
+          "zero": 691.039,
+          "one": 781.568,
+          "restore": 786.063,
+          "energy": 105.001
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 36,
+        "fire": 135,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 64.358,
+          "zero": 986.663,
+          "one": 984.505,
+          "restore": 834.757,
+          "energy": 94.687
+        },
+        "PB": {
+          "seed": 65.409,
+          "zero": 901.995,
+          "one": 924.869,
+          "restore": 801.805,
+          "energy": 100.872
+        },
+        "PC": {
+          "seed": 59.587,
+          "zero": 680.548,
+          "one": 775.722,
+          "restore": 785.731,
+          "energy": 103.023
+        },
+        "XA": {
+          "seed": 61.796,
+          "zero": 979.549,
+          "one": 976.96,
+          "restore": 832.176,
+          "energy": 96.491
+        },
+        "XB": {
+          "seed": 62.822,
+          "zero": 865.492,
+          "one": 894.353,
+          "restore": 798.035,
+          "energy": 102.436
+        },
+        "XC": {
+          "seed": 57.088,
+          "zero": 603.725,
+          "one": 711.794,
+          "restore": 779.465,
+          "energy": 102.673
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 34,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 62.145,
+          "zero": 992.993,
+          "one": 989.861,
+          "restore": 837.508,
+          "energy": 95.349
+        },
+        "PB": {
+          "seed": 61.949,
+          "zero": 939.328,
+          "one": 953.359,
+          "restore": 805.298,
+          "energy": 101.881
+        },
+        "PC": {
+          "seed": 58.352,
+          "zero": 773.106,
+          "one": 850.196,
+          "restore": 791.105,
+          "energy": 105.17
+        },
+        "XA": {
+          "seed": 59.484,
+          "zero": 988.769,
+          "one": 985.242,
+          "restore": 835.154,
+          "energy": 97.234
+        },
+        "XB": {
+          "seed": 59.343,
+          "zero": 913.635,
+          "one": 933.48,
+          "restore": 801.876,
+          "energy": 103.594
+        },
+        "XC": {
+          "seed": 55.81,
+          "zero": 704.868,
+          "one": 800.971,
+          "restore": 785.58,
+          "energy": 105.48
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 28,
+        "p": 42,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "measurement": {
+        "PA": {
+          "seed": 61.161,
+          "zero": 992.352,
+          "one": 990.821,
+          "restore": 837.816,
+          "energy": 95.194
+        },
+        "PB": {
+          "seed": 61.207,
+          "zero": 936.803,
+          "one": 951.051,
+          "restore": 805.98,
+          "energy": 101.617
+        },
+        "PC": {
+          "seed": 58.656,
+          "zero": 767.978,
+          "one": 835.414,
+          "restore": 791.944,
+          "energy": 105.529
+        },
+        "XA": {
+          "seed": 58.538,
+          "zero": 988.032,
+          "one": 986.263,
+          "restore": 835.504,
+          "energy": 96.998
+        },
+        "XB": {
+          "seed": 58.638,
+          "zero": 910.714,
+          "one": 928.829,
+          "restore": 802.647,
+          "energy": 103.418
+        },
+        "XC": {
+          "seed": 56.276,
+          "zero": 698.673,
+          "one": 780.046,
+          "restore": 786.528,
+          "energy": 106.082
+        }
+      }
+    },
+    {
+      "z": {
+        "n": 30,
+        "p": 38,
+        "fire": 110,
+        "a": -15,
+        "b": -15,
+        "c": 10
+      },
+      "measurement": {
+        "PA": {
+          "seed": 65.775,
+          "zero": 993.247,
+          "one": 991.839,
+          "restore": 839.207,
+          "energy": 95.407
+        },
+        "PB": {
+          "seed": 64.603,
+          "zero": 937.897,
+          "one": 959.711,
+          "restore": 807.578,
+          "energy": 102.215
+        },
+        "PC": {
+          "seed": 52.134,
+          "zero": 757.514,
+          "one": 864.003,
+          "restore": 794.192,
+          "energy": 106.013
+        },
+        "XA": {
+          "seed": 63.015,
+          "zero": 989.132,
+          "one": 988.063,
+          "restore": 836.985,
+          "energy": 97.251
+        },
+        "XB": {
+          "seed": 61.991,
+          "zero": 910.827,
+          "one": 941.654,
+          "restore": 804.372,
+          "energy": 104.029
+        },
+        "XC": {
+          "seed": 49.535,
+          "zero": 683.187,
+          "one": 817.194,
+          "restore": 789.055,
+          "energy": 106.454
+        }
+      }
+    }
+  ]
+}

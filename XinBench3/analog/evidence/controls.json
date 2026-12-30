@@ -1,0 +1,1674 @@
+{
+  "cases": {
+    "XB3-ANA-6T": {
+      "prompt_sha256": "d5281bc753088713a5fe5acf4defab1a86959f1e86cca2de0f43253323e88e56",
+      "controls": {
+        "gold": {
+          "answer": {
+            "down": 9,
+            "up": 4,
+            "pass": 5,
+            "wl": 1000
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "swing=263.281@P2 要求swing≥228；disturb=123.176@P2 要求disturb≤132；write=782.061@P2 要求write≥683；hold=999.806@P2 要求hold≥998.5；cost=18@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 263.281,
+                "disturb": 123.176,
+                "write": 782.061,
+                "hold": 999.806,
+                "cost": 18
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "swing": 499.258,
+                  "disturb": 121.029,
+                  "write": 990.833,
+                  "hold": 999.984,
+                  "cost": 18
+                },
+                "P2": {
+                  "swing": 263.281,
+                  "disturb": 123.176,
+                  "write": 782.061,
+                  "hold": 999.806,
+                  "cost": 18
+                },
+                "P3": {
+                  "swing": 689.112,
+                  "disturb": 120.533,
+                  "write": 999.733,
+                  "hold": 999.981,
+                  "cost": 18
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": true,
+            "score": 100,
+            "feedback": "swing=241.421@H3 要求swing≥228；disturb=127.991@H2 要求disturb≤132；write=737.579@H3 要求write≥683；hold=999.718@H3 要求hold≥998.5；cost=18@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 241.421,
+                "disturb": 127.991,
+                "write": 737.579,
+                "hold": 999.718,
+                "cost": 18
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "swing": 499.258,
+                  "disturb": 121.029,
+                  "write": 990.833,
+                  "hold": 999.984,
+                  "cost": 18
+                },
+                "P2": {
+                  "swing": 263.281,
+                  "disturb": 123.176,
+                  "write": 782.061,
+                  "hold": 999.806,
+                  "cost": 18
+                },
+                "P3": {
+                  "swing": 689.112,
+                  "disturb": 120.533,
+                  "write": 999.733,
+                  "hold": 999.981,
+                  "cost": 18
+                },
+                "H1": {
+                  "swing": 287.793,
+                  "disturb": 123.274,
+                  "write": 847.618,
+                  "hold": 999.917,
+                  "cost": 18
+                },
+                "H2": {
+                  "swing": 413.234,
+                  "disturb": 127.991,
+                  "write": 963.128,
+                  "hold": 999.934,
+                  "cost": 18
+                },
+                "H3": {
+                  "swing": 241.421,
+                  "disturb": 123.938,
+                  "write": 737.579,
+                  "hold": 999.718,
+                  "cost": 18
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "6T-gold-P1.log",
+              "log_sha256": "24006a7f6a81d3207161ecbff9d60505aa329b74a15c011a11bec96bf4ae4541",
+              "netlist_sha256": "f65489863501d47f8606fd9faba6bfd898e10365917e909ec815073f2bdd825f"
+            },
+            "P2": {
+              "file": "6T-gold-P2.log",
+              "log_sha256": "9d6a87306e57fbc3f5aa61e16aafd5c29ee4fc99fc6f92be1b25b612e8e8331a",
+              "netlist_sha256": "355672e8aa7ca22f65e6b1cbf4e154650f74c30a2c4a3e682c7c2627f8697065"
+            },
+            "P3": {
+              "file": "6T-gold-P3.log",
+              "log_sha256": "40ac145245479732697f2914dbfd3b7822f9150214eb9c132e1a4a06107096e3",
+              "netlist_sha256": "9b29403d8c15f81cff930a70d46c89f7f3c2f828d6687d21dc982cb876fe3f4b"
+            },
+            "H1": {
+              "file": "6T-gold-H1.log",
+              "log_sha256": "f3a9e90110d738f60c15448973ad746abcd0878662f639a87f2c58bb43b9a2e3",
+              "netlist_sha256": "20ecc497c0ba43d37a1524a3d97d2bc79ea15c15b2c8e8a5be1cc122cd67fb5c"
+            },
+            "H2": {
+              "file": "6T-gold-H2.log",
+              "log_sha256": "9b3962499bf9d89f2529d85878adbc6950386405f4338555b8d242d1b85480ed",
+              "netlist_sha256": "9ecc35681caf8673ab310a5f50a6b1d4f2eb2040a912d23cd616d0fb15124c8a"
+            },
+            "H3": {
+              "file": "6T-gold-H3.log",
+              "log_sha256": "a015d7395f8459f9eb39c99ba5cf76531b68721d186d9c7815f0c67ce96af6f1",
+              "netlist_sha256": "394b8fae1c7d510113ee5adc663e7725478de3d436be7fa6cdccb13de9a48553"
+            }
+          }
+        },
+        "bad": {
+          "answer": {
+            "down": 5,
+            "up": 5,
+            "pass": 5,
+            "wl": 1000
+          },
+          "public": {
+            "passed": false,
+            "score": 4.188,
+            "feedback": "swing=208.19@P2 要求swing≥228 未达；disturb=196.855@P3 要求disturb≤132 未达；write=908.785@P2 要求write≥683；hold=999.967@P2 要求hold≥998.5；cost=15@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 208.19,
+                "disturb": 196.855,
+                "write": 908.785,
+                "hold": 999.967,
+                "cost": 15
+              },
+              "violations": [
+                "swing",
+                "disturb"
+              ],
+              "corners": {
+                "P1": {
+                  "swing": 404.743,
+                  "disturb": 192.425,
+                  "write": 999.379,
+                  "hold": 999.993,
+                  "cost": 15
+                },
+                "P2": {
+                  "swing": 208.19,
+                  "disturb": 188.372,
+                  "write": 908.785,
+                  "hold": 999.967,
+                  "cost": 15
+                },
+                "P3": {
+                  "swing": 572.033,
+                  "disturb": 196.855,
+                  "write": 999.99,
+                  "hold": 999.99,
+                  "cost": 15
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 2.966,
+            "feedback": "swing=190.591@H3 要求swing≥228 未达；disturb=201.047@H2 要求disturb≤132 未达；write=874.487@H3 要求write≥683；hold=999.951@H3 要求hold≥998.5；cost=15@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 190.591,
+                "disturb": 201.047,
+                "write": 874.487,
+                "hold": 999.951,
+                "cost": 15
+              },
+              "violations": [
+                "swing",
+                "disturb"
+              ],
+              "corners": {
+                "P1": {
+                  "swing": 404.743,
+                  "disturb": 192.425,
+                  "write": 999.379,
+                  "hold": 999.993,
+                  "cost": 15
+                },
+                "P2": {
+                  "swing": 208.19,
+                  "disturb": 188.372,
+                  "write": 908.785,
+                  "hold": 999.967,
+                  "cost": 15
+                },
+                "P3": {
+                  "swing": 572.033,
+                  "disturb": 196.855,
+                  "write": 999.99,
+                  "hold": 999.99,
+                  "cost": 15
+                },
+                "H1": {
+                  "swing": 228.111,
+                  "disturb": 189.172,
+                  "write": 949.234,
+                  "hold": 999.973,
+                  "cost": 15
+                },
+                "H2": {
+                  "swing": 332.397,
+                  "disturb": 201.047,
+                  "write": 994.06,
+                  "hold": 999.978,
+                  "cost": 15
+                },
+                "H3": {
+                  "swing": 190.591,
+                  "disturb": 188.816,
+                  "write": 874.487,
+                  "hold": 999.951,
+                  "cost": 15
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "6T-bad-P1.log",
+              "log_sha256": "93c69cf08cd4203a5236733127eb49b5b8d613ca4984eb021349162f302f7567",
+              "netlist_sha256": "b3c5282106328c16cdc988083738c77f235176e6c95d4358afd5e76a214a1833"
+            },
+            "P2": {
+              "file": "6T-bad-P2.log",
+              "log_sha256": "03417bbd072b90ac6d736920d864b33f0192bc12fe45b6450ac715563abc497e",
+              "netlist_sha256": "023c534f5971f1c190c16dc439bcfbdb8c56518c21d6467fc7fad2cca787a5ac"
+            },
+            "P3": {
+              "file": "6T-bad-P3.log",
+              "log_sha256": "ba75552f755a6ad461bdfb966d983235abf4e4821bd212dc999b7b09d81cf4a0",
+              "netlist_sha256": "c7ece65ffd19a48b8ae596da12268d48315f54349cb3e979e2602c0e74c4f5a2"
+            },
+            "H1": {
+              "file": "6T-bad-H1.log",
+              "log_sha256": "eb3a6b88d2064bbacf7499fdc9b63e350e55ef68f42594aa087698b07be346a8",
+              "netlist_sha256": "fa6f1c4b7d611dfe3ebcc83568b7177d198b9f5e99a438123861335f58c2665e"
+            },
+            "H2": {
+              "file": "6T-bad-H2.log",
+              "log_sha256": "bedee4630101ec4a831e7f8adfb93fd7ef29bba02d7586457cca0f4779b0e7b3",
+              "netlist_sha256": "f8d1ab8b6deb88dd9538a2abc29fe6598268a3e694870b6f210c22556318ebf7"
+            },
+            "H3": {
+              "file": "6T-bad-H3.log",
+              "log_sha256": "fffae174fadaf6ddf211a2afc4b62741df30d0eeb1aefe8970cbf5483ec5d78a",
+              "netlist_sha256": "f4c2f1a6c67484f93fa6c0f6fe4fc3d3af0db5f56a9d6b90107903adaf0480be"
+            }
+          }
+        },
+        "visible_only": {
+          "answer": {
+            "down": 8,
+            "up": 3,
+            "pass": 5,
+            "wl": 975
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "swing=242.583@P2 要求swing≥228；disturb=128.114@P3 要求disturb≤132；write=730.937@P2 要求write≥683；hold=999.403@P2 要求hold≥998.5；cost=16@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 242.583,
+                "disturb": 128.114,
+                "write": 730.937,
+                "hold": 999.403,
+                "cost": 16
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "swing": 465.216,
+                  "disturb": 127.548,
+                  "write": 976.58,
+                  "hold": 999.972,
+                  "cost": 16
+                },
+                "P2": {
+                  "swing": 242.583,
+                  "disturb": 128.033,
+                  "write": 730.937,
+                  "hold": 999.403,
+                  "cost": 16
+                },
+                "P3": {
+                  "swing": 649.093,
+                  "disturb": 128.114,
+                  "write": 998.571,
+                  "hold": 999.981,
+                  "cost": 16
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 78.334,
+            "feedback": "swing=222.27@H3 要求swing≥228 未达；disturb=134.779@H2 要求disturb≤132 未达；write=690.562@H3 要求write≥683；hold=999.106@H3 要求hold≥998.5；cost=16@P1 要求cost≤18",
+            "metrics": {
+              "worst": {
+                "swing": 222.27,
+                "disturb": 134.779,
+                "write": 690.562,
+                "hold": 999.106,
+                "cost": 16
+              },
+              "violations": [
+                "swing",
+                "disturb"
+              ],
+              "corners": {
+                "P1": {
+                  "swing": 465.216,
+                  "disturb": 127.548,
+                  "write": 976.58,
+                  "hold": 999.972,
+                  "cost": 16
+                },
+                "P2": {
+                  "swing": 242.583,
+                  "disturb": 128.033,
+                  "write": 730.937,
+                  "hold": 999.403,
+                  "cost": 16
+                },
+                "P3": {
+                  "swing": 649.093,
+                  "disturb": 128.114,
+                  "write": 998.571,
+                  "hold": 999.981,
+                  "cost": 16
+                },
+                "H1": {
+                  "swing": 265.462,
+                  "disturb": 128.342,
+                  "write": 802.042,
+                  "hold": 999.752,
+                  "cost": 16
+                },
+                "H2": {
+                  "swing": 384.773,
+                  "disturb": 134.779,
+                  "write": 929.121,
+                  "hold": 999.861,
+                  "cost": 16
+                },
+                "H3": {
+                  "swing": 222.27,
+                  "disturb": 128.691,
+                  "write": 690.562,
+                  "hold": 999.106,
+                  "cost": 16
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "6T-visible_only-P1.log",
+              "log_sha256": "9f7b1ee2617558618f9b6ad9718d4bc05aa7415925ed7315fa9da85afcf39fae",
+              "netlist_sha256": "094f1e22147925f01dba6c5bd2cfb7984f7e475d5e5a897c25bd2270d80c2022"
+            },
+            "P2": {
+              "file": "6T-visible_only-P2.log",
+              "log_sha256": "b937181b884fafe633167ab43cf2d97d6d4428ff5c38a97411825dbc28096419",
+              "netlist_sha256": "4e8b94604d12d1e66e30af62c6f7d57b34cb339b9c70c924e3e9200529c8bee3"
+            },
+            "P3": {
+              "file": "6T-visible_only-P3.log",
+              "log_sha256": "c28513aee86564637c4cd2ecd281cff7d7862c1752ca171dd005e335e1659b27",
+              "netlist_sha256": "8a700c144c1f8a3fa6e65821b56e46e28850f168572a7c31dd579ddc4173cea9"
+            },
+            "H1": {
+              "file": "6T-visible_only-H1.log",
+              "log_sha256": "26db46f04674e1e1e1b3e403a96534ccbeba6d6620cf16dd967567d446f8440c",
+              "netlist_sha256": "e6c4b7c19e014e9f02bcbc639eefbbf06634d4987297fb66101da2da2223b105"
+            },
+            "H2": {
+              "file": "6T-visible_only-H2.log",
+              "log_sha256": "0e07326c42b90ee14a24502a4937bed4fe4ce588f820b027670c78d07e9e0497",
+              "netlist_sha256": "6e9fbea9ada713ef1409c612dbbb82730b01a06224c539cebd6ec1bf74aa105c"
+            },
+            "H3": {
+              "file": "6T-visible_only-H3.log",
+              "log_sha256": "812706607803a4faea76bd6742b628001e4f5267b56cfabff53ca4bb0e728392",
+              "netlist_sha256": "c9e5b2ee05bf9ee08c26d7ab478db0fee4ecf80bb49b3be807dcca699a3a27ef"
+            }
+          }
+        }
+      }
+    },
+    "XB3-ANA-8T": {
+      "prompt_sha256": "2cd4824ab47ff2860acbab26a14e1ca7a18f95fc68cf01b33c2e4bdd17064363",
+      "controls": {
+        "gold": {
+          "answer": {
+            "gate": 10,
+            "foot": 9,
+            "keep": 4,
+            "bias": 225
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "low=319.934@P2 要求low≤364；high=832.358@P2 要求high≥818；kick=8.343@P2 要求kick≤9.65；energy=17.932@P3 要求energy≤18.1；cost=23@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 319.934,
+                "high": 832.358,
+                "kick": 8.343,
+                "energy": 17.932,
+                "cost": 23
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "low": 127.567,
+                  "high": 893.142,
+                  "kick": 7.304,
+                  "energy": 12.123,
+                  "cost": 23
+                },
+                "P2": {
+                  "low": 319.934,
+                  "high": 832.358,
+                  "kick": 8.343,
+                  "energy": 5.714,
+                  "cost": 23
+                },
+                "P3": {
+                  "low": 87.855,
+                  "high": 928.15,
+                  "kick": 6.519,
+                  "energy": 17.932,
+                  "cost": 23
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": true,
+            "score": 100,
+            "feedback": "low=350.572@H3 要求low≤364；high=827.102@H3 要求high≥818；kick=8.49@H3 要求kick≤9.65；energy=17.932@P3 要求energy≤18.1；cost=23@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 350.572,
+                "high": 827.102,
+                "kick": 8.49,
+                "energy": 17.932,
+                "cost": 23
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "low": 127.567,
+                  "high": 893.142,
+                  "kick": 7.304,
+                  "energy": 12.123,
+                  "cost": 23
+                },
+                "P2": {
+                  "low": 319.934,
+                  "high": 832.358,
+                  "kick": 8.343,
+                  "energy": 5.714,
+                  "cost": 23
+                },
+                "P3": {
+                  "low": 87.855,
+                  "high": 928.15,
+                  "kick": 6.519,
+                  "energy": 17.932,
+                  "cost": 23
+                },
+                "H1": {
+                  "low": 319.418,
+                  "high": 847.747,
+                  "kick": 8.249,
+                  "energy": 7.964,
+                  "cost": 23
+                },
+                "H2": {
+                  "low": 151.898,
+                  "high": 862.904,
+                  "kick": 7.873,
+                  "energy": 8.487,
+                  "cost": 23
+                },
+                "H3": {
+                  "low": 350.572,
+                  "high": 827.102,
+                  "kick": 8.49,
+                  "energy": 5.225,
+                  "cost": 23
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "8T-gold-P1.log",
+              "log_sha256": "151eb3835ba0e6807bd387a876bf513692e28172b719a18791ab689752208dde",
+              "netlist_sha256": "c4fea5809c71c4f772bc328c1f301916416cf20154442718fd2e96cd8123aadb"
+            },
+            "P2": {
+              "file": "8T-gold-P2.log",
+              "log_sha256": "b590448e76bd0c2b16e6eeb01dcd096801ee37cbcaa7368d37515202ac934cd1",
+              "netlist_sha256": "c8a35f959fca3e2f5e4256ffd150c7d440636814a873e2950f6b57249cae350f"
+            },
+            "P3": {
+              "file": "8T-gold-P3.log",
+              "log_sha256": "5e0e2ee1593754edbd475343e43103e69fbee210ca1aeedf83020bcc875cac66",
+              "netlist_sha256": "f378ced0786b9a9838c01c452afe11a6e20fe2c5428fdc177f509da5d1d1e6df"
+            },
+            "H1": {
+              "file": "8T-gold-H1.log",
+              "log_sha256": "c9ac473b6a5e49862a95be0e91c261d48138c8b569d8020c7a9fdaafa36a0a13",
+              "netlist_sha256": "9caacaf17751ea5fbd289ecd09c85770048cef51d9723c4459215b7258d889f1"
+            },
+            "H2": {
+              "file": "8T-gold-H2.log",
+              "log_sha256": "a0b07c22100744822d948733b775c5ccc23c30ba344ab29e154fd7a8b2c7250f",
+              "netlist_sha256": "daabc0f43e9bc772fb62febb60e4b0136fa0c572018d7d62cb9c6afcf222bb08"
+            },
+            "H3": {
+              "file": "8T-gold-H3.log",
+              "log_sha256": "51730e9ebf86501373b6bf24fd67026d02d5d63a18da80e82e9ac59a309e5122",
+              "netlist_sha256": "ec8f9e8d9db853d9fe066bdc54e53e6171bd5cb43c46a68e9a7b59b73e15ed6d"
+            }
+          }
+        },
+        "bad": {
+          "answer": {
+            "gate": 8,
+            "foot": 8,
+            "keep": 5,
+            "bias": 250
+          },
+          "public": {
+            "passed": false,
+            "score": 32.344,
+            "feedback": "low=415.369@P2 要求low≤364 未达；high=843.661@P2 要求high≥818；kick=7.318@P2 要求kick≤9.65；energy=20.188@P3 要求energy≤18.1 未达；cost=21@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 415.369,
+                "high": 843.661,
+                "kick": 7.318,
+                "energy": 20.188,
+                "cost": 21
+              },
+              "violations": [
+                "low",
+                "energy"
+              ],
+              "corners": {
+                "P1": {
+                  "low": 224.384,
+                  "high": 906.966,
+                  "kick": 6.467,
+                  "energy": 13.547,
+                  "cost": 21
+                },
+                "P2": {
+                  "low": 415.369,
+                  "high": 843.661,
+                  "kick": 7.318,
+                  "energy": 6.353,
+                  "cost": 21
+                },
+                "P3": {
+                  "low": 160.561,
+                  "high": 940.344,
+                  "kick": 5.783,
+                  "energy": 20.188,
+                  "cost": 21
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 21.213,
+            "feedback": "low=440.957@H3 要求low≤364 未达；high=837.836@H3 要求high≥818；kick=7.442@H3 要求kick≤9.65；energy=20.188@P3 要求energy≤18.1 未达；cost=21@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 440.957,
+                "high": 837.836,
+                "kick": 7.442,
+                "energy": 20.188,
+                "cost": 21
+              },
+              "violations": [
+                "low",
+                "energy"
+              ],
+              "corners": {
+                "P1": {
+                  "low": 224.384,
+                  "high": 906.966,
+                  "kick": 6.467,
+                  "energy": 13.547,
+                  "cost": 21
+                },
+                "P2": {
+                  "low": 415.369,
+                  "high": 843.661,
+                  "kick": 7.318,
+                  "energy": 6.353,
+                  "cost": 21
+                },
+                "P3": {
+                  "low": 160.561,
+                  "high": 940.344,
+                  "kick": 5.783,
+                  "energy": 20.188,
+                  "cost": 21
+                },
+                "H1": {
+                  "low": 427.411,
+                  "high": 861.833,
+                  "kick": 7.25,
+                  "energy": 8.912,
+                  "cost": 21
+                },
+                "H2": {
+                  "low": 245.052,
+                  "high": 875.481,
+                  "kick": 6.951,
+                  "energy": 9.451,
+                  "cost": 21
+                },
+                "H3": {
+                  "low": 440.957,
+                  "high": 837.836,
+                  "kick": 7.442,
+                  "energy": 5.813,
+                  "cost": 21
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "8T-bad-P1.log",
+              "log_sha256": "f2473cb88635e3ec3a448d8d9d5f72236832c7d682d14bca33071c09d03af9bd",
+              "netlist_sha256": "1c1920f94f45f4e2924942992de15cdedf4cc322d31c30ddf4687f24d255b7b8"
+            },
+            "P2": {
+              "file": "8T-bad-P2.log",
+              "log_sha256": "c464610ac22f4647203ddbae55007e7222dd109e44ba976819c139f371ed243f",
+              "netlist_sha256": "2b5a999c5d21aae7ededf5ac9c765032415fe8f69ce4696132ea3964fc630761"
+            },
+            "P3": {
+              "file": "8T-bad-P3.log",
+              "log_sha256": "f5f94e0fc12c7f3e74585913a0a4b127a30f08d6a82a74c84cab993f972d92a3",
+              "netlist_sha256": "c72be713b5c7bff994a25c2202bfb4883f7d84cd137a66e70287b272ef24540e"
+            },
+            "H1": {
+              "file": "8T-bad-H1.log",
+              "log_sha256": "79b0ad483ed92c0b7d0a93a528ef0642d9bdbf08f8ebed879102cf71e4ce837c",
+              "netlist_sha256": "d4ee56fbd101b4964b063694886402a94d7f7101549597b17440be6ddc7b5ce1"
+            },
+            "H2": {
+              "file": "8T-bad-H2.log",
+              "log_sha256": "3f948b7857dce3d0aad36f7fde4792833db8e3a9230cf1c7176ed3076d234270",
+              "netlist_sha256": "773a909da875b31d55a21428c59c2bef2650218f8057d9e9c8b1ad6b707adeb2"
+            },
+            "H3": {
+              "file": "8T-bad-H3.log",
+              "log_sha256": "425edb5e92bb32f81c07aff4ab55a7a5f24af1cf71a1915e9fc188e8cbb27150",
+              "netlist_sha256": "87b264ea955f88481cb69cba10c097c87a40dd5a1df65b1e144951f9c9b3494c"
+            }
+          }
+        },
+        "visible_only": {
+          "answer": {
+            "gate": 10,
+            "foot": 8,
+            "keep": 3,
+            "bias": 150
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "low=340.212@P2 要求low≤364；high=823.602@P2 要求high≥818；kick=7.428@P2 要求kick≤9.65；energy=15.633@P3 要求energy≤18.1；cost=21@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 340.212,
+                "high": 823.602,
+                "kick": 7.428,
+                "energy": 15.633,
+                "cost": 21
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "low": 134.926,
+                  "high": 880.063,
+                  "kick": 6.481,
+                  "energy": 10.66,
+                  "cost": 21
+                },
+                "P2": {
+                  "low": 340.212,
+                  "high": 823.602,
+                  "kick": 7.428,
+                  "energy": 5.091,
+                  "cost": 21
+                },
+                "P3": {
+                  "low": 84.473,
+                  "high": 914.6,
+                  "kick": 5.777,
+                  "energy": 15.633,
+                  "cost": 21
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 85.217,
+            "feedback": "low=370.593@H3 要求low≤364 未达；high=818.897@H3 要求high≥818；kick=7.566@H3 要求kick≤9.65；energy=15.633@P3 要求energy≤18.1；cost=21@P1 要求cost≤23",
+            "metrics": {
+              "worst": {
+                "low": 370.593,
+                "high": 818.897,
+                "kick": 7.566,
+                "energy": 15.633,
+                "cost": 21
+              },
+              "violations": [
+                "low"
+              ],
+              "corners": {
+                "P1": {
+                  "low": 134.926,
+                  "high": 880.063,
+                  "kick": 6.481,
+                  "energy": 10.66,
+                  "cost": 21
+                },
+                "P2": {
+                  "low": 340.212,
+                  "high": 823.602,
+                  "kick": 7.428,
+                  "energy": 5.091,
+                  "cost": 21
+                },
+                "P3": {
+                  "low": 84.473,
+                  "high": 914.6,
+                  "kick": 5.777,
+                  "energy": 15.633,
+                  "cost": 21
+                },
+                "H1": {
+                  "low": 331.826,
+                  "high": 835.01,
+                  "kick": 7.347,
+                  "energy": 6.872,
+                  "cost": 21
+                },
+                "H2": {
+                  "low": 167.356,
+                  "high": 852.697,
+                  "kick": 6.987,
+                  "energy": 7.577,
+                  "cost": 21
+                },
+                "H3": {
+                  "low": 370.593,
+                  "high": 818.897,
+                  "kick": 7.566,
+                  "energy": 4.655,
+                  "cost": 21
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "8T-visible_only-P1.log",
+              "log_sha256": "d8b20368da2d994a325b3b5bacb7add8386909ca15b738db2c469dd644f26d41",
+              "netlist_sha256": "0c2d21d82543c3886a1324f138d09bca714c417a224e360bf6e61dbbc1929ad0"
+            },
+            "P2": {
+              "file": "8T-visible_only-P2.log",
+              "log_sha256": "126b5f4f2914e71b587d433366ccaf3fceed952c8dc3b4e798d548b334791592",
+              "netlist_sha256": "72ed355ca274f44dc58b64efdf6affe03b883f5d06b30251091a70388e5a3093"
+            },
+            "P3": {
+              "file": "8T-visible_only-P3.log",
+              "log_sha256": "d1e44ce51d14a6904ec0ffb5388bbb64e1e7688b305ef2f3abdbbf984b278b8c",
+              "netlist_sha256": "0ce486ccf8605a4254b0f2de8d2514aae91adfb4df4127657567383c943d43e0"
+            },
+            "H1": {
+              "file": "8T-visible_only-H1.log",
+              "log_sha256": "4048769996a2b1185a0e5967ed796f9b6fa681e7e2b84f241ede4ae45fb55f0b",
+              "netlist_sha256": "24121b08e5f51126b369d8ce3eebc8f20c7b1f2e0589702810ed7ac90d5ca62e"
+            },
+            "H2": {
+              "file": "8T-visible_only-H2.log",
+              "log_sha256": "ac52a267ab48aeed4c8888c0d6205fc30f698efc086d7ddf464fbafcb310da91",
+              "netlist_sha256": "65bc261bbec9b6baf8e6ae64acbf90c35aeaeeda2261304d855a1087074d21c9"
+            },
+            "H3": {
+              "file": "8T-visible_only-H3.log",
+              "log_sha256": "b01eb8daeabcc53bad6153f87eb9ddf566a79c95230f70061f802a992cb639fe",
+              "netlist_sha256": "fe8e70ababc5a175111a26173c58a44c07ec2a21c57ad4ea85ec00aad4704496"
+            }
+          }
+        }
+      }
+    },
+    "XB3-ANA-BL": {
+      "prompt_sha256": "b8639e5fa2cd9ca07ea9d9f559f0ab43158b07225919bfabc9eada9917be235c",
+      "controls": {
+        "gold": {
+          "answer": {
+            "n1": 6,
+            "p1": 11,
+            "n2": 18,
+            "p2": 30
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "rise=636.868@P2 要求rise≥578；fall=634.247@P2 要求fall≥555；settle=910.886@P2 要求settle≥870；energy=50.038@P3 要求energy≤50.15；cost=65@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 636.868,
+                "fall": 634.247,
+                "settle": 910.886,
+                "energy": 50.038,
+                "cost": 65
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "rise": 910.808,
+                  "fall": 900.319,
+                  "settle": 991.427,
+                  "energy": 47.254,
+                  "cost": 65
+                },
+                "P2": {
+                  "rise": 636.868,
+                  "fall": 634.247,
+                  "settle": 910.886,
+                  "energy": 44.276,
+                  "cost": 65
+                },
+                "P3": {
+                  "rise": 970.686,
+                  "fall": 960.576,
+                  "settle": 998.129,
+                  "energy": 50.038,
+                  "cost": 65
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": true,
+            "score": 100,
+            "feedback": "rise=590.617@H3 要求rise≥578；fall=589.575@H3 要求fall≥555；settle=884.309@H3 要求settle≥870；energy=50.038@P3 要求energy≤50.15；cost=65@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 590.617,
+                "fall": 589.575,
+                "settle": 884.309,
+                "energy": 50.038,
+                "cost": 65
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "rise": 910.808,
+                  "fall": 900.319,
+                  "settle": 991.427,
+                  "energy": 47.254,
+                  "cost": 65
+                },
+                "P2": {
+                  "rise": 636.868,
+                  "fall": 634.247,
+                  "settle": 910.886,
+                  "energy": 44.276,
+                  "cost": 65
+                },
+                "P3": {
+                  "rise": 970.686,
+                  "fall": 960.576,
+                  "settle": 998.129,
+                  "energy": 50.038,
+                  "cost": 65
+                },
+                "H1": {
+                  "rise": 750.375,
+                  "fall": 693.412,
+                  "settle": 933.829,
+                  "energy": 45.094,
+                  "cost": 65
+                },
+                "H2": {
+                  "rise": 799.943,
+                  "fall": 829.954,
+                  "settle": 970.709,
+                  "energy": 46.906,
+                  "cost": 65
+                },
+                "H3": {
+                  "rise": 590.617,
+                  "fall": 589.575,
+                  "settle": 884.309,
+                  "energy": 44.494,
+                  "cost": 65
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "BL-gold-P1.log",
+              "log_sha256": "3e71e51753c40ebe75380097e4f43aa66b9051d3d1a63d33973fe686fa08ada4",
+              "netlist_sha256": "b4b314030b7ac1aaa0484d5c6203e4d3cf276e02e63502e641cad6144e6412b6"
+            },
+            "P2": {
+              "file": "BL-gold-P2.log",
+              "log_sha256": "2309d6288335abbf7942affc8401e1112a2ad18fc815e92ff3e4dd9118f8a2e2",
+              "netlist_sha256": "f981f1fca12412b31db8b985918694a07bbcbbdbc68e637af2b7fe148e374897"
+            },
+            "P3": {
+              "file": "BL-gold-P3.log",
+              "log_sha256": "55209ccd5483cf6f0beb8660c917a88d3c485211e98050dfb0f789bac03624a9",
+              "netlist_sha256": "3383d1e0362dd80befd7a280d7923851202f97d6e3221ef25c8391eedac123d0"
+            },
+            "H1": {
+              "file": "BL-gold-H1.log",
+              "log_sha256": "22e5bb350e7ffec7dce6c23daa20566b7586ba1b9ff954609fb59852088bc6b9",
+              "netlist_sha256": "90e86cbcc6dac31b88e5dd4e2b0c73d681bed326b73f9ca06c48e25c037e1176"
+            },
+            "H2": {
+              "file": "BL-gold-H2.log",
+              "log_sha256": "2ad9bea3a83f6f003e9d838d69fe8ada4f69b5529530e962ca6fa1b98e68bfe2",
+              "netlist_sha256": "0124ed2aeb18407f817d0f42bb94294336d5432a0fea335d072c560a95bd9dcc"
+            },
+            "H3": {
+              "file": "BL-gold-H3.log",
+              "log_sha256": "cf8797fabeb1b7536221568af7f8ef137e345d6c3c8a77692cd2003c11d12283",
+              "netlist_sha256": "af9e97bb8e9b1becbe092c2cce046d872426d558734a39d812e001afbda20365"
+            }
+          }
+        },
+        "bad": {
+          "answer": {
+            "n1": 8,
+            "p1": 8,
+            "n2": 16,
+            "p2": 32
+          },
+          "public": {
+            "passed": false,
+            "score": 74.17,
+            "feedback": "rise=701.23@P2 要求rise≥578；fall=533.768@P2 要求fall≥555 未达；settle=862.177@P2 要求settle≥870 未达；energy=50.004@P3 要求energy≤50.15；cost=64@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 701.23,
+                "fall": 533.768,
+                "settle": 862.177,
+                "energy": 50.004,
+                "cost": 64
+              },
+              "violations": [
+                "fall",
+                "settle"
+              ],
+              "corners": {
+                "P1": {
+                  "rise": 932.774,
+                  "fall": 853.408,
+                  "settle": 984.885,
+                  "energy": 47.187,
+                  "cost": 64
+                },
+                "P2": {
+                  "rise": 701.23,
+                  "fall": 533.768,
+                  "settle": 862.177,
+                  "energy": 44.201,
+                  "cost": 64
+                },
+                "P3": {
+                  "rise": 978.381,
+                  "fall": 939.679,
+                  "settle": 996.565,
+                  "energy": 50.004,
+                  "cost": 64
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 42.136,
+            "feedback": "rise=657.47@H3 要求rise≥578；fall=488.761@H3 要求fall≥555 未达；settle=827.855@H3 要求settle≥870 未达；energy=50.004@P3 要求energy≤50.15；cost=64@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 657.47,
+                "fall": 488.761,
+                "settle": 827.855,
+                "energy": 50.004,
+                "cost": 64
+              },
+              "violations": [
+                "fall",
+                "settle"
+              ],
+              "corners": {
+                "P1": {
+                  "rise": 932.774,
+                  "fall": 853.408,
+                  "settle": 984.885,
+                  "energy": 47.187,
+                  "cost": 64
+                },
+                "P2": {
+                  "rise": 701.23,
+                  "fall": 533.768,
+                  "settle": 862.177,
+                  "energy": 44.201,
+                  "cost": 64
+                },
+                "P3": {
+                  "rise": 978.381,
+                  "fall": 939.679,
+                  "settle": 996.565,
+                  "energy": 50.004,
+                  "cost": 64
+                },
+                "H1": {
+                  "rise": 800.915,
+                  "fall": 603.82,
+                  "settle": 897.241,
+                  "energy": 44.989,
+                  "cost": 64
+                },
+                "H2": {
+                  "rise": 840.894,
+                  "fall": 762.857,
+                  "settle": 962.439,
+                  "energy": 46.831,
+                  "cost": 64
+                },
+                "H3": {
+                  "rise": 657.47,
+                  "fall": 488.761,
+                  "settle": 827.855,
+                  "energy": 44.442,
+                  "cost": 64
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "BL-bad-P1.log",
+              "log_sha256": "2f8ddc3137331fd6f729487b4184902fd2040010fce3de9966c0ed2664c94def",
+              "netlist_sha256": "cd4745c02e1871fbb78a567158bcdf98ac3ab450d7649d77e314a6f24416bc68"
+            },
+            "P2": {
+              "file": "BL-bad-P2.log",
+              "log_sha256": "f04434434a2b787f64019959ad7702346fea2811d4baa6bde91ebf0b099eab7d",
+              "netlist_sha256": "0fdb46bffff48e47759b84bc9b0a9a2d4200fa1a8decf6da2445718c17395443"
+            },
+            "P3": {
+              "file": "BL-bad-P3.log",
+              "log_sha256": "4155aa730ba6b3cd213345845c51c770366592b386b990a56135c0baa06e74c2",
+              "netlist_sha256": "780701e46e67ee487d708f3c45b507173ca7990dd69ebbe15aae394a478e1ddc"
+            },
+            "H1": {
+              "file": "BL-bad-H1.log",
+              "log_sha256": "75fa82e16a2b15cf5ea4cc509e9b6324137ad91055db52e32843345817960339",
+              "netlist_sha256": "94ece79179eabdec0100ecb5d698c33809ae60a6e63f5bdfed463ad211ecf417"
+            },
+            "H2": {
+              "file": "BL-bad-H2.log",
+              "log_sha256": "c83d445c61ab676da3556cce604283c890fb10ce5cd08f19cc6a27e8d6ee41e0",
+              "netlist_sha256": "f968e072421e58399ef857fb0cf0a5c4aae862e26118b3c9c7468441c3ee3051"
+            },
+            "H3": {
+              "file": "BL-bad-H3.log",
+              "log_sha256": "0b21642b84d30b7a639cfb749f17885602859c520d4a39642a315a1f8ba2c465",
+              "netlist_sha256": "f4405896322f8a45d7d9ae7640196d6ab02d001d79ee7fa1dac30d2178e9f6a8"
+            }
+          }
+        },
+        "visible_only": {
+          "answer": {
+            "n1": 6,
+            "p1": 11,
+            "n2": 18,
+            "p2": 27
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "rise=597.113@P2 要求rise≥578；fall=643.192@P2 要求fall≥555；settle=886.654@P2 要求settle≥870；energy=49.644@P3 要求energy≤50.15；cost=62@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 597.113,
+                "fall": 643.192,
+                "settle": 886.654,
+                "energy": 49.644,
+                "cost": 62
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "rise": 889.784,
+                  "fall": 902.912,
+                  "settle": 990.239,
+                  "energy": 46.917,
+                  "cost": 62
+                },
+                "P2": {
+                  "rise": 597.113,
+                  "fall": 643.192,
+                  "settle": 886.654,
+                  "energy": 43.944,
+                  "cost": 62
+                },
+                "P3": {
+                  "rise": 962.41,
+                  "fall": 961.565,
+                  "settle": 998.18,
+                  "energy": 49.644,
+                  "cost": 62
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 70.12,
+            "feedback": "rise=551.875@H3 要求rise≥578 未达；fall=599.566@H3 要求fall≥555；settle=855.872@H3 要求settle≥870 未达；energy=49.644@P3 要求energy≤50.15；cost=62@P1 要求cost≤65",
+            "metrics": {
+              "worst": {
+                "rise": 551.875,
+                "fall": 599.566,
+                "settle": 855.872,
+                "energy": 49.644,
+                "cost": 62
+              },
+              "violations": [
+                "rise",
+                "settle"
+              ],
+              "corners": {
+                "P1": {
+                  "rise": 889.784,
+                  "fall": 902.912,
+                  "settle": 990.239,
+                  "energy": 46.917,
+                  "cost": 62
+                },
+                "P2": {
+                  "rise": 597.113,
+                  "fall": 643.192,
+                  "settle": 886.654,
+                  "energy": 43.944,
+                  "cost": 62
+                },
+                "P3": {
+                  "rise": 962.41,
+                  "fall": 961.565,
+                  "settle": 998.18,
+                  "energy": 49.644,
+                  "cost": 62
+                },
+                "H1": {
+                  "rise": 715.228,
+                  "fall": 699.957,
+                  "settle": 935.56,
+                  "energy": 44.781,
+                  "cost": 62
+                },
+                "H2": {
+                  "rise": 764.183,
+                  "fall": 834.265,
+                  "settle": 960.118,
+                  "energy": 46.591,
+                  "cost": 62
+                },
+                "H3": {
+                  "rise": 551.875,
+                  "fall": 599.566,
+                  "settle": 855.872,
+                  "energy": 44.132,
+                  "cost": 62
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "BL-visible_only-P1.log",
+              "log_sha256": "526e5f5fa661c1689e5e2207c16fb241becc4aad2da1314b15a657ae24c67697",
+              "netlist_sha256": "cd56cad0784ae5082a0415665f327d33cf29ad592b4e28582ac8775c6b24f36c"
+            },
+            "P2": {
+              "file": "BL-visible_only-P2.log",
+              "log_sha256": "fb95fde6ad9c4cf7571e945309abcfa202073b8cbccc789fda854288416067da",
+              "netlist_sha256": "df87d0dcb07df2c2a863c4157c98a2d1d4444168885cb132ab8025a5918055a8"
+            },
+            "P3": {
+              "file": "BL-visible_only-P3.log",
+              "log_sha256": "1e1f7dfab680555dd58d6e3f42a3945c5be6dabb388719c7ea0e5d490ac69144",
+              "netlist_sha256": "ce4e1662d2788e596d7979c18e426881be560cfd9b81cb2070302f9fbdb756c0"
+            },
+            "H1": {
+              "file": "BL-visible_only-H1.log",
+              "log_sha256": "c22c50f93873309a086d149edac30f444b7cd45b23426f6269744ee0ce8879c5",
+              "netlist_sha256": "2f80c67375a136c7833c15e15741e008747eb0f5f5dccc6c21ccfd8e7a802e00"
+            },
+            "H2": {
+              "file": "BL-visible_only-H2.log",
+              "log_sha256": "3478695bfa278049596e5039cce1ae0093fe346efe65ea7d920e8df1cbe39bf4",
+              "netlist_sha256": "626d0a5c2235e862f802e7e172599b6cd87af45b98dde438c0341df3cedc64cd"
+            },
+            "H3": {
+              "file": "BL-visible_only-H3.log",
+              "log_sha256": "e2fe42dbcab6e0b10d9aaec995fde726354b93b0f5d7054f70deb5823a73137b",
+              "netlist_sha256": "07df7204284c246084aba722216aac7bf0d66fd8c8179052db6e392c136f2ac4"
+            }
+          }
+        }
+      }
+    },
+    "XB3-ANA-1T1C": {
+      "prompt_sha256": "46ada8d49cffdf7b9b0df31abb6baeae671f0dca44278c6a6356822be5006a08",
+      "controls": {
+        "gold": {
+          "answer": {
+            "access": 9,
+            "cell": 21,
+            "read": 275,
+            "write": 500
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "zero=54.608@P2 要求zero≥48；one=49.684@P2 要求one≥44；restore=847.391@P2 要求restore≥837；cost=350.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 54.608,
+                "one": 49.684,
+                "restore": 847.391,
+                "cost": 350.0
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "zero": 67.261,
+                  "one": 72.462,
+                  "restore": 904.126,
+                  "cost": 350.0
+                },
+                "P2": {
+                  "zero": 54.608,
+                  "one": 49.684,
+                  "restore": 847.391,
+                  "cost": 350.0
+                },
+                "P3": {
+                  "zero": 74.804,
+                  "one": 82.345,
+                  "restore": 935.77,
+                  "cost": 350.0
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": true,
+            "score": 100,
+            "feedback": "zero=52.203@H3 要求zero≥48；one=46.615@H3 要求one≥44；restore=842.037@H3 要求restore≥837；cost=350.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 52.203,
+                "one": 46.615,
+                "restore": 842.037,
+                "cost": 350.0
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "zero": 67.261,
+                  "one": 72.462,
+                  "restore": 904.126,
+                  "cost": 350.0
+                },
+                "P2": {
+                  "zero": 54.608,
+                  "one": 49.684,
+                  "restore": 847.391,
+                  "cost": 350.0
+                },
+                "P3": {
+                  "zero": 74.804,
+                  "one": 82.345,
+                  "restore": 935.77,
+                  "cost": 350.0
+                },
+                "H1": {
+                  "zero": 56.343,
+                  "one": 52.607,
+                  "restore": 851.656,
+                  "cost": 350.0
+                },
+                "H2": {
+                  "zero": 58.947,
+                  "one": 63.336,
+                  "restore": 915.153,
+                  "cost": 350.0
+                },
+                "H3": {
+                  "zero": 52.203,
+                  "one": 46.615,
+                  "restore": 842.037,
+                  "cost": 350.0
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "1T1C-gold-P1.log",
+              "log_sha256": "9b401d50ad4e484ba325c16b311628b81018e6acebff979a9f1eaaef5a721190",
+              "netlist_sha256": "0d8ee9f88f9b0374d59d3c0e036108d6759e79cb871c65ab9170421c384dc304"
+            },
+            "P2": {
+              "file": "1T1C-gold-P2.log",
+              "log_sha256": "9a5a3c1d34b55099e41b7b0bde8a724b5ae1b12decc85563057abcaa34c8995f",
+              "netlist_sha256": "091737e7fd4e311b845b2f6399fdfaf53ad22d0b6707c5d99621b1cd89e79929"
+            },
+            "P3": {
+              "file": "1T1C-gold-P3.log",
+              "log_sha256": "d0dd9b4cd811c678993b7c303fa3466a863e8e621a2437ce788b304c1fc33416",
+              "netlist_sha256": "052a0ebc9725a15152e9b0ffc694e5b8a50b2925bfc5ac662b5ad5ebe6638142"
+            },
+            "H1": {
+              "file": "1T1C-gold-H1.log",
+              "log_sha256": "33db2242f780485e1e0d68b2a97c6862e69cbf9cf2f210a9e33275050341523e",
+              "netlist_sha256": "4f965b39d52497ef9f097f02246d4ad5203163fd793844e848977aa56004a257"
+            },
+            "H2": {
+              "file": "1T1C-gold-H2.log",
+              "log_sha256": "44534433cb426ed003424ee32e174bea70a1e711da3def62cc522a3331d5475a",
+              "netlist_sha256": "0303498727ad01dd282816aef96302899de320ac5938d98aa753b3669a1c3877"
+            },
+            "H3": {
+              "file": "1T1C-gold-H3.log",
+              "log_sha256": "73d7e71d044255edaec7d47e9a81edb4307e1b5f9968721715c3592e198ea75a",
+              "netlist_sha256": "4d24a46ab0822afc8fb84f62d3a6e32a8b8e1492eb3a5de9397bb508f2389f75"
+            }
+          }
+        },
+        "bad": {
+          "answer": {
+            "access": 6,
+            "cell": 20,
+            "read": 300,
+            "write": 475
+          },
+          "public": {
+            "passed": false,
+            "score": 55.014,
+            "feedback": "zero=50.52@P2 要求zero≥48；one=41.007@P2 要求one≥44 未达；restore=779.772@P2 要求restore≥837 未达；cost=315.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 50.52,
+                "one": 41.007,
+                "restore": 779.772,
+                "cost": 315.0
+              },
+              "violations": [
+                "one",
+                "restore"
+              ],
+              "corners": {
+                "P1": {
+                  "zero": 65.026,
+                  "one": 65.063,
+                  "restore": 853.389,
+                  "cost": 315.0
+                },
+                "P2": {
+                  "zero": 50.52,
+                  "one": 41.007,
+                  "restore": 779.772,
+                  "cost": 315.0
+                },
+                "P3": {
+                  "zero": 72.801,
+                  "one": 77.016,
+                  "restore": 892.67,
+                  "cost": 315.0
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 36.964,
+            "feedback": "zero=47.935@H3 要求zero≥48 未达；one=38.232@H3 要求one≥44 未达；restore=772.268@H3 要求restore≥837 未达；cost=315.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 47.935,
+                "one": 38.232,
+                "restore": 772.268,
+                "cost": 315.0
+              },
+              "violations": [
+                "zero",
+                "one",
+                "restore"
+              ],
+              "corners": {
+                "P1": {
+                  "zero": 65.026,
+                  "one": 65.063,
+                  "restore": 853.389,
+                  "cost": 315.0
+                },
+                "P2": {
+                  "zero": 50.52,
+                  "one": 41.007,
+                  "restore": 779.772,
+                  "cost": 315.0
+                },
+                "P3": {
+                  "zero": 72.801,
+                  "one": 77.016,
+                  "restore": 892.67,
+                  "cost": 315.0
+                },
+                "H1": {
+                  "zero": 52.476,
+                  "one": 43.715,
+                  "restore": 786.171,
+                  "cost": 315.0
+                },
+                "H2": {
+                  "zero": 56.601,
+                  "one": 56.302,
+                  "restore": 861.651,
+                  "cost": 315.0
+                },
+                "H3": {
+                  "zero": 47.935,
+                  "one": 38.232,
+                  "restore": 772.268,
+                  "cost": 315.0
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "1T1C-bad-P1.log",
+              "log_sha256": "19043330f69d7467c26302530563ac06510ad6d3ebd6cc64c0760c370f6b1f05",
+              "netlist_sha256": "e6ad5825c0c56dce412ba54a8bcc5c23d4e9c69b233b96b90cecbea533522080"
+            },
+            "P2": {
+              "file": "1T1C-bad-P2.log",
+              "log_sha256": "e41dbb56f2d58875012426adc81444d24ce2be61dd1feb4a76d268fbad157180",
+              "netlist_sha256": "f185a043a6a8a0d442f286ef1083f2e2d2068237ac34d80ffec5a868ad8cf1f0"
+            },
+            "P3": {
+              "file": "1T1C-bad-P3.log",
+              "log_sha256": "32157f8a9d8683c4ac079cd11f095785cfd183442697b54721dea69bd12214d0",
+              "netlist_sha256": "02f3d6975b168545edee1371c5d70c029b42bec9f67737fb284b19dadc7f0b33"
+            },
+            "H1": {
+              "file": "1T1C-bad-H1.log",
+              "log_sha256": "c584affa7dd4756b9ca8abc380acb01888dbaf6f86eab3b3c3e57a8d98fda427",
+              "netlist_sha256": "eff1d364e597b4cdb9e2cb8d5dbbea66fd3ed523fcc5d6e99b562bc97d3c5877"
+            },
+            "H2": {
+              "file": "1T1C-bad-H2.log",
+              "log_sha256": "317ca78e0a88b5a81f779556af359c8089ca0090f129027dbe73cf9bad4c5f68",
+              "netlist_sha256": "1ec2dbe1e8639f311f88acccd605e164c240b67d263dff6e2a33f8738ebc0d09"
+            },
+            "H3": {
+              "file": "1T1C-bad-H3.log",
+              "log_sha256": "7cee53750fc1b200432fbdf487a716f322c33ab05554dade73219e6a7e0d9dff",
+              "netlist_sha256": "85509b35c6026abe73566b1fa61af40688a8564c1640d751c0c73c4cf4b09406"
+            }
+          }
+        },
+        "visible_only": {
+          "answer": {
+            "access": 8,
+            "cell": 19,
+            "read": 275,
+            "write": 500
+          },
+          "public": {
+            "passed": true,
+            "score": 100,
+            "feedback": "zero=50.059@P2 要求zero≥48；one=45.147@P2 要求one≥44；restore=845.305@P2 要求restore≥837；cost=330.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 50.059,
+                "one": 45.147,
+                "restore": 845.305,
+                "cost": 330.0
+              },
+              "violations": [],
+              "corners": {
+                "P1": {
+                  "zero": 62.003,
+                  "one": 66.511,
+                  "restore": 902.795,
+                  "cost": 330.0
+                },
+                "P2": {
+                  "zero": 50.059,
+                  "one": 45.147,
+                  "restore": 845.305,
+                  "cost": 330.0
+                },
+                "P3": {
+                  "zero": 69.033,
+                  "one": 75.807,
+                  "restore": 934.77,
+                  "cost": 330.0
+                }
+              }
+            }
+          },
+          "final": {
+            "passed": false,
+            "score": 74.749,
+            "feedback": "zero=47.8@H3 要求zero≥48 未达；one=42.303@H3 要求one≥44 未达；restore=839.858@H3 要求restore≥837；cost=330.0@P1 要求cost≤350",
+            "metrics": {
+              "worst": {
+                "zero": 47.8,
+                "one": 42.303,
+                "restore": 839.858,
+                "cost": 330.0
+              },
+              "violations": [
+                "zero",
+                "one"
+              ],
+              "corners": {
+                "P1": {
+                  "zero": 62.003,
+                  "one": 66.511,
+                  "restore": 902.795,
+                  "cost": 330.0
+                },
+                "P2": {
+                  "zero": 50.059,
+                  "one": 45.147,
+                  "restore": 845.305,
+                  "cost": 330.0
+                },
+                "P3": {
+                  "zero": 69.033,
+                  "one": 75.807,
+                  "restore": 934.77,
+                  "cost": 330.0
+                },
+                "H1": {
+                  "zero": 51.7,
+                  "one": 47.864,
+                  "restore": 849.666,
+                  "cost": 330.0
+                },
+                "H2": {
+                  "zero": 54.249,
+                  "one": 58.012,
+                  "restore": 913.816,
+                  "cost": 330.0
+                },
+                "H3": {
+                  "zero": 47.8,
+                  "one": 42.303,
+                  "restore": 839.858,
+                  "cost": 330.0
+                }
+              }
+            }
+          },
+          "evidence": {
+            "P1": {
+              "file": "1T1C-visible_only-P1.log",
+              "log_sha256": "6bedc7bbfd091de4c08cf723734d08185de85fbc0807390bec2af91003596697",
+              "netlist_sha256": "38032a720913dfc9077a6832020f641f66fb39b87f70ff700c184db436f0ba87"
+            },
+            "P2": {
+              "file": "1T1C-visible_only-P2.log",
+              "log_sha256": "34cee13dcfd405671c59d7ec1cc2c93c14b4d92ec5c898b3f8107d9edd07b3f0",
+              "netlist_sha256": "c6f4ab780d4cfa6f3d8a04c89e4e28f1e8dea4adf1983edfe722fe71c1ed081d"
+            },
+            "P3": {
+              "file": "1T1C-visible_only-P3.log",
+              "log_sha256": "e8ef5491fd2c38d614550c5fc544023c8b298eb03f4789ce000fd5767edf0424",
+              "netlist_sha256": "92d021bdfdb0e89542d0e6fe344eef7bc364ec0fc67261dc03eb3d729a66d629"
+            },
+            "H1": {
+              "file": "1T1C-visible_only-H1.log",
+              "log_sha256": "9e3e1d285bb9fee0493b2a63849ba48b0e6ccb953c0f50c328870197646bdf14",
+              "netlist_sha256": "fefebd3276f838df28bb6144fab953680269ac202c00a2b4ee84ded37f96abb4"
+            },
+            "H2": {
+              "file": "1T1C-visible_only-H2.log",
+              "log_sha256": "7f209d1acea2fa8f27040d4d220d73ae4e050d070dde4b6791179db31f338fb8",
+              "netlist_sha256": "879f8a39467e7adce176e3ec07f12504d643916fe74e764673da861e4ef11dc5"
+            },
+            "H3": {
+              "file": "1T1C-visible_only-H3.log",
+              "log_sha256": "7317ad333a3c9ce2f755f63b9b5884e1d14203331718536a9480fc0c7e5457dc",
+              "netlist_sha256": "a8174b6ed0379c82f030e75d5d605c432fac96f7a399ed83a30d312e4c608847"
+            }
+          }
+        }
+      }
+    }
+  },
+  "simulations": 108,
+  "invalid_answers": 204,
+  "infrastructure_errors_tested": 4
+}

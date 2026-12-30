@@ -1,0 +1,39 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: xb3 memory test fixture hb
+
+Doing analysis at TEMP = 64.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 341
+
+  Measurements for Transient Analysis
+
+obs0                =  4.47887e-01
+obs1                =  5.09755e-01
+obs2                =  3.60030e-02
+obs3                =  9.34490e-01
+obs4                =  4.51292e-03
+obs5                =  5.72196e-01
+obs6                =  5.11287e-01
+obs7                =  9.38708e-01
+obs8                =  1.33273e-02
+obs9                =  7.85959e-01
+obs10               =   -1.06971e-13 from=  1.00000e-11 to=  6.05000e-10
+
+
+Total analysis time (seconds) = 0.032746
+
+Total elapsed time (seconds) = 0.074 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 2297.578 MB.
+Maximum ngspice program size =   10.469 MB.
+Current ngspice program size =   10.469 MB.
+
+

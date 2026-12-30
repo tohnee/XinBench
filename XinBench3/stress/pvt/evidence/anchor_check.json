@@ -1,0 +1,261 @@
+{
+  "EQ": [
+    {
+      "answer": {
+        "pre": 10,
+        "eq": 7,
+        "base": 70,
+        "step": 30
+      },
+      "reject": [
+        "PC.ready",
+        "PC.skew",
+        "HA.signal",
+        "HB.skew",
+        "HC.ready",
+        "HC.skew"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 12,
+        "eq": 7,
+        "base": 70,
+        "step": 30
+      },
+      "reject": [
+        "PC.skew",
+        "HC.ready",
+        "HC.skew"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 10,
+        "eq": 10,
+        "base": 70,
+        "step": 30
+      },
+      "reject": [
+        "PC.ready",
+        "HC.ready",
+        "HC.skew"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 10,
+        "eq": 7,
+        "base": 80,
+        "step": 30
+      },
+      "reject": [
+        "PC.ready",
+        "PC.skew",
+        "HA.signal",
+        "HB.signal",
+        "HC.ready",
+        "HC.skew"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 10,
+        "eq": 7,
+        "base": 70,
+        "step": 40
+      },
+      "reject": [
+        "HA.signal",
+        "HB.signal",
+        "HC.ready",
+        "HC.skew",
+        "HC.signal"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 12,
+        "eq": 9,
+        "base": 65,
+        "step": 35
+      },
+      "reject": [
+        "width"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 11,
+        "eq": 8,
+        "base": 80,
+        "step": 40
+      },
+      "reject": [
+        "PB.signal",
+        "PC.signal",
+        "P.energy",
+        "HB.signal",
+        "HC.signal",
+        "H.energy"
+      ]
+    },
+    {
+      "answer": {
+        "pre": 10,
+        "eq": 9,
+        "base": 60,
+        "step": 35
+      },
+      "reject": [
+        "PC.ready",
+        "PC.skew",
+        "HA.signal",
+        "HC.ready",
+        "HC.skew"
+      ]
+    }
+  ],
+  "SA": [
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "reject": [
+        "PA.seed",
+        "PB.seed",
+        "PC.seed",
+        "PC.zero",
+        "HA.seed",
+        "HB.seed",
+        "HC.seed",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -20,
+        "b": -20,
+        "c": 15
+      },
+      "reject": [
+        "HB.seed",
+        "HB.zero",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "reject": [
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 25
+      },
+      "reject": [
+        "PC.seed",
+        "HC.seed",
+        "HC.zero",
+        "HC.one",
+        "HC.restore"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 105,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "reject": [
+        "PA.seed",
+        "PB.seed",
+        "HA.seed",
+        "HB.seed",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 36,
+        "fire": 135,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "reject": [
+        "PC.zero",
+        "HB.zero",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 34,
+        "p": 36,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "reject": [
+        "HA.seed",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 28,
+        "p": 42,
+        "fire": 120,
+        "a": -10,
+        "b": -10,
+        "c": 15
+      },
+      "reject": [
+        "HA.seed",
+        "HB.seed",
+        "HC.zero"
+      ]
+    },
+    {
+      "answer": {
+        "n": 30,
+        "p": 38,
+        "fire": 110,
+        "a": -15,
+        "b": -15,
+        "c": 10
+      },
+      "reject": [
+        "HC.seed",
+        "HC.zero"
+      ]
+    }
+  ]
+}

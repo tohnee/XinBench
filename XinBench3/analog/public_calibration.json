@@ -1,0 +1,305 @@
+{
+  "6T": [
+    {
+      "answer": {
+        "down": 7,
+        "up": 3,
+        "pass": 4,
+        "wl": 975
+      },
+      "worst": {
+        "swing": 200.126,
+        "disturb": 119.554,
+        "write": 660.229,
+        "hold": 999.552,
+        "cost": 14
+      }
+    },
+    {
+      "answer": {
+        "down": 8,
+        "up": 3,
+        "pass": 4,
+        "wl": 975
+      },
+      "worst": {
+        "swing": 208.522,
+        "disturb": 107.489,
+        "write": 628.188,
+        "hold": 999.454,
+        "cost": 15
+      }
+    },
+    {
+      "answer": {
+        "down": 7,
+        "up": 4,
+        "pass": 4,
+        "wl": 975
+      },
+      "worst": {
+        "swing": 200.112,
+        "disturb": 119.873,
+        "write": 668.503,
+        "hold": 999.884,
+        "cost": 15
+      }
+    },
+    {
+      "answer": {
+        "down": 7,
+        "up": 3,
+        "pass": 5,
+        "wl": 975
+      },
+      "worst": {
+        "swing": 231.017,
+        "disturb": 143.505,
+        "write": 756.213,
+        "hold": 999.49,
+        "cost": 15
+      }
+    },
+    {
+      "answer": {
+        "down": 7,
+        "up": 3,
+        "pass": 4,
+        "wl": 1000
+      },
+      "worst": {
+        "swing": 208.946,
+        "disturb": 125.616,
+        "write": 697.043,
+        "hold": 999.558,
+        "cost": 14
+      }
+    }
+  ],
+  "8T": [
+    {
+      "answer": {
+        "gate": 8,
+        "foot": 8,
+        "keep": 4,
+        "bias": 225
+      },
+      "worst": {
+        "low": 396.431,
+        "high": 832.605,
+        "kick": 7.316,
+        "energy": 17.5,
+        "cost": 20
+      }
+    },
+    {
+      "answer": {
+        "gate": 9,
+        "foot": 8,
+        "keep": 4,
+        "bias": 225
+      },
+      "worst": {
+        "low": 372.113,
+        "high": 832.692,
+        "kick": 7.379,
+        "energy": 17.651,
+        "cost": 21
+      }
+    },
+    {
+      "answer": {
+        "gate": 8,
+        "foot": 9,
+        "keep": 4,
+        "bias": 225
+      },
+      "worst": {
+        "low": 369.817,
+        "high": 832.185,
+        "kick": 8.2,
+        "energy": 17.652,
+        "cost": 21
+      }
+    },
+    {
+      "answer": {
+        "gate": 8,
+        "foot": 8,
+        "keep": 5,
+        "bias": 225
+      },
+      "worst": {
+        "low": 425.835,
+        "high": 847.644,
+        "kick": 7.318,
+        "energy": 21.164,
+        "cost": 21
+      }
+    },
+    {
+      "answer": {
+        "gate": 8,
+        "foot": 8,
+        "keep": 4,
+        "bias": 250
+      },
+      "worst": {
+        "low": 388.018,
+        "high": 829.038,
+        "kick": 7.316,
+        "energy": 16.684,
+        "cost": 20
+      }
+    }
+  ],
+  "BL": [
+    {
+      "answer": {
+        "n1": 6,
+        "p1": 9,
+        "n2": 16,
+        "p2": 26
+      },
+      "worst": {
+        "rise": 594.965,
+        "fall": 577.681,
+        "settle": 879.382,
+        "energy": 49.155,
+        "cost": 57
+      }
+    },
+    {
+      "answer": {
+        "n1": 7,
+        "p1": 9,
+        "n2": 16,
+        "p2": 26
+      },
+      "worst": {
+        "rise": 608.2,
+        "fall": 574.069,
+        "settle": 878.067,
+        "energy": 49.221,
+        "cost": 58
+      }
+    },
+    {
+      "answer": {
+        "n1": 6,
+        "p1": 10,
+        "n2": 16,
+        "p2": 26
+      },
+      "worst": {
+        "rise": 591.778,
+        "fall": 587.444,
+        "settle": 880.291,
+        "energy": 49.198,
+        "cost": 58
+      }
+    },
+    {
+      "answer": {
+        "n1": 6,
+        "p1": 9,
+        "n2": 18,
+        "p2": 26
+      },
+      "worst": {
+        "rise": 589.002,
+        "fall": 627.739,
+        "settle": 879.115,
+        "energy": 49.425,
+        "cost": 59
+      }
+    },
+    {
+      "answer": {
+        "n1": 6,
+        "p1": 9,
+        "n2": 16,
+        "p2": 28
+      },
+      "worst": {
+        "rise": 623.57,
+        "fall": 570.431,
+        "settle": 876.575,
+        "energy": 49.414,
+        "cost": 59
+      }
+    }
+  ],
+  "1T1C": [
+    {
+      "answer": {
+        "access": 7,
+        "cell": 18,
+        "read": 225,
+        "write": 475
+      },
+      "worst": {
+        "zero": 46.96,
+        "one": 33.701,
+        "restore": 817.263,
+        "cost": 300.0
+      }
+    },
+    {
+      "answer": {
+        "access": 8,
+        "cell": 18,
+        "read": 225,
+        "write": 475
+      },
+      "worst": {
+        "zero": 47.597,
+        "one": 37.205,
+        "restore": 833.28,
+        "cost": 310.0
+      }
+    },
+    {
+      "answer": {
+        "access": 7,
+        "cell": 19,
+        "read": 225,
+        "write": 475
+      },
+      "worst": {
+        "zero": 48.914,
+        "one": 33.903,
+        "restore": 810.255,
+        "cost": 305.0
+      }
+    },
+    {
+      "answer": {
+        "access": 7,
+        "cell": 18,
+        "read": 250,
+        "write": 475
+      },
+      "worst": {
+        "zero": 47.236,
+        "one": 37.677,
+        "restore": 817.263,
+        "cost": 305.0
+      }
+    },
+    {
+      "answer": {
+        "access": 7,
+        "cell": 18,
+        "read": 225,
+        "write": 500
+      },
+      "worst": {
+        "zero": 46.96,
+        "one": 33.701,
+        "restore": 835.375,
+        "cost": 305.0
+      }
+    }
+  ]
+}

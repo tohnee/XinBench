@@ -1,0 +1,1 @@
+{"badword":"nz & !fix","commit":"!protect & (full | (anyw & !badword))","fix":"odd & !high","p1":"(d0 ^ d3 ^ d6) ^ (d1 ^ d4)","p2":"(d0 ^ d3 ^ d6) ^ (d2 ^ d5)","p4":"(d1 ^ d2) ^ (d3 ^ d7)","p8":"(d4 ^ d5) ^ (d6 ^ d7)","poison":"(rd & !commit) & badword","scrub":"(rd & !commit) & (fix & !protect)"}

@@ -1,0 +1,1 @@
+{"pick1":"(u1 & !u0) | ((u1 | !u0) & ((hit1 & !hit0) | ((hit1 | !hit0) & ((same1 & !same0) | ((same1 | !same0) & rr)))))","safe0":"v0 & free0 & (!turn | same0) & (ge5 | (ge4 & !w0) | (hit0 & (ge3 | (ge2 & !w0))))","safe1":"v1 & free1 & (!turn | same1) & (ge5 | (ge4 & !w1) | (hit1 & (ge3 | (ge2 & !w1))))","service":"!ge5 & free0 & free1 & !(safe0 | safe1)"}

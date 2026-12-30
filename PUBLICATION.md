@@ -1,8 +1,40 @@
-# XinBench 2.0 公开版发布核对
+# XinBench 公开发布核对
+
+## 3.0 · 闭卷与受限 Agent
+
+2026 年 12 月 30 日 · [Release v3.0.0](https://github.com/tohnee/XinBench/releases/tag/v3.0.0) · [Astra Max 实测报告](XinBench3/报告.md) · [逐条件账本](XinBench3/results/ledger.csv)
+
+[完整包](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Astra63-Max.zip) 包含 661 个文件，解压后与恢复历史归档后的仓库 `XinBench3/` 对应。目录中有 660 个载荷文件和文件级 SHA256SUMS，包含 2.0 与 1.0 历史公开归档。归档内的 2.0 ZIP 与 v2.0.0 公开资产摘要一致。版本 1.0、2.0 的历史题面、判分和答卷保持不变。
+
+| 发布资产 | 字节 | SHA-256 |
+|---|---:|---|
+| [XinBench-3.0-Astra63-Max.zip](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Astra63-Max.zip) | 68,790,187 | `b280aaf58e4929dac7fcef1aa4305a8059d9b2b4f0b5e16962a9579addb9e0e1` |
+| [XinBench-3.0-Exam22.zip](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Exam22.zip) | 32,760 | `a22cd230487b84f8cc2dd2baa3ef7a58614bde937e20a98c453f8abe1e2452b8` |
+| [XinBench-3.0-Replay.txt](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Replay.txt) | 3,884 | `07855d1fb823713c5109a1f5b086817a6e42063c9246177cbc5ca3228d7624d9` |
+| [XinBench-3.0-Results.csv](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Results.csv) | 10,333 | `09ba81ec337bf0af29f357e7ab4aba99d32625fbe86731de89f6bcbb8d2828b0` |
+
+Git 检出以 `XinBench2/` 中的全部 493 个文件配合 [ZIP 原始顺序、时间戳、属性和哈希](publication/zip-metadata.json) 保存历史归档。执行 `python3 -B publication/restore.py` 可在本地恢复 `XinBench3/archive/XinBench-2.0-Public.zip`。每个源文件都经过核对，仅在压缩包的 SHA-256 与官方资产完全一致时才写入。若 zlib 版本造成差异，另有 `--fetch` 选项可下载原件。直接下载 3.0 完整包可省略此步。
+
+将上表四个文件和 [SHA256SUMS](https://github.com/tohnee/XinBench/releases/download/v3.0.0/SHA256SUMS) 放入同一目录，执行 `shasum -a 256 -c SHA256SUMS`。GitHub 自动生成的仓库源码包与上述资产的文件布局不同。复验命令见 [3.0 使用说明](XinBench3/README.md)。
+
+- **独立试卷**　Exam22 中主榜 16 题、压力组 6 题分别附协议。题面与冻结摘要一致。评测方在独立进程中执行公开试验并保管留出数据。
+- **成绩表**　Results.csv 将 [主榜配对表](XinBench3/results/paired.csv) 与 [压力组配对表](XinBench3/stress/results/paired.csv) 按行连接，增加 `cohort` 区分 main 和 stress。各模式的 `*_passed` 是正式判定，`*_engineering_answer_only` 和 `*_issues` 来自对应组的 sensitivity.csv。超预算方案的工程判定单列，不据此改分。
+- **运行凭据**　每个模式每题独立派发，44 个线程和回合，旧题无新增派发。CLI 记录两次流中断重试提示，未重复启动正式回合。包内只有最终答案、候选与工具反馈、必要的运行元数据和计数。模型名称和强度以客户端记录为准。正式作答之外的通信校准不计分。
+- **复验**　Replay.txt 记录两个 ZIP 的独立解压、清单核验及离线重放。发布前还在 Git 工作副本对主榜和压力组分别运行了 `analysis.py --check`。重新评分不请求模型。
+
+### 3.0 材料范围
+
+[OpenRAM 固定提交](https://github.com/VLSIDA/OpenRAM/tree/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models) 中的六张 VTG 卡保留原始内容，按工艺角命名，随附 [模型目录 Apache 2.0 文本](XinBench3/analog/models/APACHE-LICENSE-2.0.txt)、[项目 BSD 3-Clause 文本](XinBench3/analog/models/LICENSE) 和 [原始地址、Git blob 与摘要](XinBench3/analog/models/index.json)。3.0 的电路网表嵌入同一批卡。1.0 物理设计依赖仍沿用原恢复方式。两个填充任务复用 1.0 阶段生成的 [GDS](XinBench3/layout/README.md)，使用研究者自定的几何规则。
+
+[BRAM、NAND 与 HBM 题](XinBench3/fab/README.md) 及 [新增 HBM2 压力题](XinBench3/stress/lot/README.md) 使用实测材料派生的统计量。保留来源、处理方式和文件摘要。3.0 未加入受限原包、商业软件、厂内工单或新的工艺授权。第三方条款按来源分别保留。
+
+---
+
+## 2.0 公开版发布核对
 
 2026-12-30 · [GitHub Release](https://github.com/tohnee/XinBench/releases/tag/v2.0.0)
 
-## 下载和校验
+### 下载和校验
 
 下载三份 ZIP 及 [SHA256SUMS](https://github.com/tohnee/XinBench/releases/download/v2.0.0/SHA256SUMS) 后，可在下载目录执行 `shasum -a 256 -c SHA256SUMS`。只需要测评方资料时下载 2.0 包即可，其中 `archive/XinBench-1.0.zip` 与单独发布的 1.0 公开包逐字节相同。
 
@@ -14,7 +46,7 @@
 
 GitHub 自动生成的源码压缩包采用不同的文件布局，上述校验值只适用于指定资产。仓库检出后可在两个子目录分别运行 `python3 -B release.py --verify` 对照各自的文件清单。检出文件需保持原始字节和换行符。
 
-## 与本地研究档案的对应关系
+### 与本地研究档案的对应关系
 
 | 核对项 | 结果 |
 |---|---|
@@ -29,7 +61,7 @@ GitHub 自动生成的源码压缩包采用不同的文件布局，上述校验�
 
 原研究快照仅供来源追溯，1.0 原 ZIP 的 SHA-256 为 `9716cade93749baf4b7e5aa4d1dffd35a6dfc08ec43f20c85b7c820e57c65e6b`，2.0 原 ZIP 为 `e9d146b783a3d8128eae02df3c6609b73bf55007b07c393af9f8a9d912707c68`。公开版保留各次模拟器的判定证据，不包含运行时缓存、凭据和临时虚拟机。
 
-## 来源恢复与复验
+### 来源恢复与复验
 
 | 外部材料 | 恢复方式 | 校验范围 |
 |---|---|---|

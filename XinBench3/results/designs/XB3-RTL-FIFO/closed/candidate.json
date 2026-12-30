@@ -1,0 +1,1 @@
+{"a0":"v0 & room1 & (room2 | !lead1)","a1":"v1 & room1 & (room2 | lead1)","bypass":"take & empty","lead1":"v1 & (!v0 | rr)","room1":"empty | oddcount | !(pop | full)","room2":"empty | !(pop | full | last)","take":"pop & (!empty | v0 | v1)"}

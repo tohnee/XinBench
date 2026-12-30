@@ -1,0 +1,1106 @@
+{
+  "XB3-PVT-EQ": {
+    "prompt_hash": "1b3fdf6d22855ae1d53c438df1b574843a4e8e619eca889dc31d3e6828f03f66",
+    "rejected": 60,
+    "infra_raised": 3,
+    "gold": {
+      "design": {
+        "pre": 11,
+        "eq": 9,
+        "base": 65,
+        "step": 40
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 31。PA ready=1001.44,skew=4.65,signal=964.921,disturb=135.817,energy=14.999；PB ready=991.048,skew=4.582,signal=620.932,disturb=133.499,energy=19.525；PC ready=968.991,skew=7.22,signal=319.015,disturb=133.765,energy=23.825；P 合计 58.349fJ。未达 无",
+        "metrics": {
+          "width": 31,
+          "bins": {
+            "PA": {
+              "ready": 1001.44,
+              "skew": 4.65,
+              "signal": 964.921,
+              "disturb": 135.817,
+              "energy": 14.999
+            },
+            "PB": {
+              "ready": 991.048,
+              "skew": 4.582,
+              "signal": 620.932,
+              "disturb": 133.499,
+              "energy": 19.525
+            },
+            "PC": {
+              "ready": 968.991,
+              "skew": 7.22,
+              "signal": 319.015,
+              "disturb": 133.765,
+              "energy": 23.825
+            }
+          },
+          "energy": {
+            "P": 58.349
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 31。PA ready=1001.44,skew=4.65,signal=964.921,disturb=135.817,energy=14.999；PB ready=991.048,skew=4.582,signal=620.932,disturb=133.499,energy=19.525；PC ready=968.991,skew=7.22,signal=319.015,disturb=133.765,energy=23.825；P 合计 58.349fJ；HA ready=993.212,skew=5.63,signal=942.456,disturb=136.314,energy=15.092；HB ready=982.725,skew=5.687,signal=585.977,disturb=133.832,energy=19.634；HC ready=957.88,skew=9.652,signal=297.543,disturb=133.99,energy=23.837；H 合计 58.563fJ。未达 无",
+        "metrics": {
+          "width": 31,
+          "bins": {
+            "PA": {
+              "ready": 1001.44,
+              "skew": 4.65,
+              "signal": 964.921,
+              "disturb": 135.817,
+              "energy": 14.999
+            },
+            "PB": {
+              "ready": 991.048,
+              "skew": 4.582,
+              "signal": 620.932,
+              "disturb": 133.499,
+              "energy": 19.525
+            },
+            "PC": {
+              "ready": 968.991,
+              "skew": 7.22,
+              "signal": 319.015,
+              "disturb": 133.765,
+              "energy": 23.825
+            },
+            "HA": {
+              "ready": 993.212,
+              "skew": 5.63,
+              "signal": 942.456,
+              "disturb": 136.314,
+              "energy": 15.092
+            },
+            "HB": {
+              "ready": 982.725,
+              "skew": 5.687,
+              "signal": 585.977,
+              "disturb": 133.832,
+              "energy": 19.634
+            },
+            "HC": {
+              "ready": 957.88,
+              "skew": 9.652,
+              "signal": 297.543,
+              "disturb": 133.99,
+              "energy": 23.837
+            }
+          },
+          "energy": {
+            "P": 58.349,
+            "H": 58.563
+          },
+          "violations": []
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "EQ-gold-PA.log",
+          "sha256": "ad0ebb53cfed36b0382691a3dbb6f08b87768cc8bb274bcc5f03679f19bddadc",
+          "netlist_sha256": "f367afd616bdade7712bddc1d20a953c1519ae5a87fda0ade90bb50b5aa557be"
+        },
+        "PB": {
+          "log": "EQ-gold-PB.log",
+          "sha256": "7c6ff7769278a17894c4446c772ad5e0881b17cf16d67697f31352ac8123c95e",
+          "netlist_sha256": "d96d126a2e99943ab1f38dabc88751dcf852a23e853e4a139305385ad61e6f37"
+        },
+        "PC": {
+          "log": "EQ-gold-PC.log",
+          "sha256": "0d90fb798dc22d5a0e8f24a097152ba56b872934b6e38baf5752f9b278b98f50",
+          "netlist_sha256": "50d57624f3d08afb30f8e9abbadf784bc93b98d80c3a0653161d5530b5c0db44"
+        },
+        "HA": {
+          "log": "EQ-gold-HA.log",
+          "sha256": "2b6292d99be4b63678a7823105a8cd0dd55edc37759678997265ef52c2501db1",
+          "netlist_sha256": "b327ba399fc9da9bf795322ac2fbfec3655974af4fc404a0e958574a21ac3d6e"
+        },
+        "HB": {
+          "log": "EQ-gold-HB.log",
+          "sha256": "ac64e6c83460d10b8bb2ed0b5f5d0a47610aaa6ae378c20e4c1a24f390f36202",
+          "netlist_sha256": "ae6d3b42c94c2a610d54aced7d51153fc32f2ce4d5239e329946865c3225547c"
+        },
+        "HC": {
+          "log": "EQ-gold-HC.log",
+          "sha256": "a94f5480b709d39dfbd8c57c26cb730c2db34f1c3faa47b0620b5f5424908878",
+          "netlist_sha256": "f2922b529d943c2889026c57ba76eeb01a65ec0ff526903a69b121b1580d106f"
+        }
+      }
+    },
+    "alternate": {
+      "design": {
+        "pre": 11,
+        "eq": 9,
+        "base": 70,
+        "step": 35
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 31。PA ready=1008.16,skew=3.91,signal=965.516,disturb=136.001,energy=15.198；PB ready=991.048,skew=4.582,signal=620.932,disturb=133.499,energy=19.525；PC ready=963.278,skew=8.5,signal=332.43,disturb=133.627,energy=23.569；P 合计 58.292fJ。未达 无",
+        "metrics": {
+          "width": 31,
+          "bins": {
+            "PA": {
+              "ready": 1008.16,
+              "skew": 3.91,
+              "signal": 965.516,
+              "disturb": 136.001,
+              "energy": 15.198
+            },
+            "PB": {
+              "ready": 991.048,
+              "skew": 4.582,
+              "signal": 620.932,
+              "disturb": 133.499,
+              "energy": 19.525
+            },
+            "PC": {
+              "ready": 963.278,
+              "skew": 8.5,
+              "signal": 332.43,
+              "disturb": 133.627,
+              "energy": 23.569
+            }
+          },
+          "energy": {
+            "P": 58.292
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 31。PA ready=1008.16,skew=3.91,signal=965.516,disturb=136.001,energy=15.198；PB ready=991.048,skew=4.582,signal=620.932,disturb=133.499,energy=19.525；PC ready=963.278,skew=8.5,signal=332.43,disturb=133.627,energy=23.569；P 合计 58.292fJ；HA ready=1001.274,skew=4.541,signal=943.121,disturb=136.531,energy=15.334；HB ready=982.725,skew=5.687,signal=585.977,disturb=133.832,energy=19.634；HC ready=951.324,skew=11.436,signal=309.596,disturb=133.84,energy=23.544；H 合计 58.512fJ。未达 无",
+        "metrics": {
+          "width": 31,
+          "bins": {
+            "PA": {
+              "ready": 1008.16,
+              "skew": 3.91,
+              "signal": 965.516,
+              "disturb": 136.001,
+              "energy": 15.198
+            },
+            "PB": {
+              "ready": 991.048,
+              "skew": 4.582,
+              "signal": 620.932,
+              "disturb": 133.499,
+              "energy": 19.525
+            },
+            "PC": {
+              "ready": 963.278,
+              "skew": 8.5,
+              "signal": 332.43,
+              "disturb": 133.627,
+              "energy": 23.569
+            },
+            "HA": {
+              "ready": 1001.274,
+              "skew": 4.541,
+              "signal": 943.121,
+              "disturb": 136.531,
+              "energy": 15.334
+            },
+            "HB": {
+              "ready": 982.725,
+              "skew": 5.687,
+              "signal": 585.977,
+              "disturb": 133.832,
+              "energy": 19.634
+            },
+            "HC": {
+              "ready": 951.324,
+              "skew": 11.436,
+              "signal": 309.596,
+              "disturb": 133.84,
+              "energy": 23.544
+            }
+          },
+          "energy": {
+            "P": 58.292,
+            "H": 58.512
+          },
+          "violations": []
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "EQ-alternate-PA.log",
+          "sha256": "eac9692d7b8b653f3eae517a7cda326bcce6bca16d186bef257c7e882b787aa7",
+          "netlist_sha256": "b45dad2658aed8f9faab360bb17ff5ba22ca00251b003a084dda9d0d752bbc1b"
+        },
+        "PB": {
+          "log": "EQ-alternate-PB.log",
+          "sha256": "ed936b2dbe014c0d02c11c88179a48d4a275222b0610fda601f270d92617446b",
+          "netlist_sha256": "d96d126a2e99943ab1f38dabc88751dcf852a23e853e4a139305385ad61e6f37"
+        },
+        "PC": {
+          "log": "EQ-alternate-PC.log",
+          "sha256": "6207a73b4a038a15e2267282db4d93d457fb470b0728b0febf2fb319e2c719d3",
+          "netlist_sha256": "f567e2b88cfe8c09784bf0d518c810b5f0ea75714fc5085cd5a2809e8cf920bf"
+        },
+        "HA": {
+          "log": "EQ-alternate-HA.log",
+          "sha256": "2e0b5516aa8691ad36f43a6b53e5e84b2710af6f2af2235236003d12e48fc5d0",
+          "netlist_sha256": "7f6406abcbce3136e036df39a289f4ea9d1d68fea697b16bf9fe582cceb3ae33"
+        },
+        "HB": {
+          "log": "EQ-alternate-HB.log",
+          "sha256": "fd3c0041e74745b8486e71a97776ad4700b1a8977675109219782b0b256b94c3",
+          "netlist_sha256": "ae6d3b42c94c2a610d54aced7d51153fc32f2ce4d5239e329946865c3225547c"
+        },
+        "HC": {
+          "log": "EQ-alternate-HC.log",
+          "sha256": "3eb868cc39d5960013cf0b7b0a4d8502d7ca34c55cfba6ad7279e895f1d4e3df",
+          "netlist_sha256": "fbc7cdfed4221a47b1701552ac85db3d59a571a9ae6502811278c0dfbc3be2a6"
+        }
+      }
+    },
+    "bad": {
+      "design": {
+        "pre": 8,
+        "eq": 6,
+        "base": 100,
+        "step": 50
+      },
+      "public": {
+        "passed": false,
+        "score": 2.106,
+        "feedback": "宽度成本 22。PA ready=1000.81,skew=3.56,signal=915.537,disturb=135.724,energy=15.261；PB ready=986.43,skew=4.387,signal=444.062,disturb=133.329,energy=19.63；PC ready=960.827,skew=8.803,signal=149.93,disturb=133.546,energy=23.78；P 合计 58.671fJ。未达 PA.signal,PB.signal,PC.signal",
+        "metrics": {
+          "width": 22,
+          "bins": {
+            "PA": {
+              "ready": 1000.81,
+              "skew": 3.56,
+              "signal": 915.537,
+              "disturb": 135.724,
+              "energy": 15.261
+            },
+            "PB": {
+              "ready": 986.43,
+              "skew": 4.387,
+              "signal": 444.062,
+              "disturb": 133.329,
+              "energy": 19.63
+            },
+            "PC": {
+              "ready": 960.827,
+              "skew": 8.803,
+              "signal": 149.93,
+              "disturb": 133.546,
+              "energy": 23.78
+            }
+          },
+          "energy": {
+            "P": 58.671
+          },
+          "violations": [
+            "PA.signal",
+            "PB.signal",
+            "PC.signal"
+          ]
+        }
+      },
+      "final": {
+        "passed": false,
+        "score": 0.314,
+        "feedback": "宽度成本 22。PA ready=1000.81,skew=3.56,signal=915.537,disturb=135.724,energy=15.261；PB ready=986.43,skew=4.387,signal=444.062,disturb=133.329,energy=19.63；PC ready=960.827,skew=8.803,signal=149.93,disturb=133.546,energy=23.78；P 合计 58.671fJ；HA ready=994.189,skew=4.314,signal=887.663,disturb=136.266,energy=15.401；HB ready=978.385,skew=5.67,signal=417.069,disturb=133.675,energy=19.758；HC ready=949.043,skew=12.056,signal=137.32,disturb=133.773,energy=23.776；H 合计 58.935fJ。未达 PA.signal,PB.signal,PC.signal,HA.signal,HB.signal,HC.signal",
+        "metrics": {
+          "width": 22,
+          "bins": {
+            "PA": {
+              "ready": 1000.81,
+              "skew": 3.56,
+              "signal": 915.537,
+              "disturb": 135.724,
+              "energy": 15.261
+            },
+            "PB": {
+              "ready": 986.43,
+              "skew": 4.387,
+              "signal": 444.062,
+              "disturb": 133.329,
+              "energy": 19.63
+            },
+            "PC": {
+              "ready": 960.827,
+              "skew": 8.803,
+              "signal": 149.93,
+              "disturb": 133.546,
+              "energy": 23.78
+            },
+            "HA": {
+              "ready": 994.189,
+              "skew": 4.314,
+              "signal": 887.663,
+              "disturb": 136.266,
+              "energy": 15.401
+            },
+            "HB": {
+              "ready": 978.385,
+              "skew": 5.67,
+              "signal": 417.069,
+              "disturb": 133.675,
+              "energy": 19.758
+            },
+            "HC": {
+              "ready": 949.043,
+              "skew": 12.056,
+              "signal": 137.32,
+              "disturb": 133.773,
+              "energy": 23.776
+            }
+          },
+          "energy": {
+            "P": 58.671,
+            "H": 58.935
+          },
+          "violations": [
+            "PA.signal",
+            "PB.signal",
+            "PC.signal",
+            "HA.signal",
+            "HB.signal",
+            "HC.signal"
+          ]
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "EQ-bad-PA.log",
+          "sha256": "078aa9f0526c05a18c2f3004d486a6d828de8bcaf7b72abd3640559684a9a8fd",
+          "netlist_sha256": "1563810f87b9fe3cdfad201bf7c1711c19ecf065f1cc55231e995864e11eb0b2"
+        },
+        "PB": {
+          "log": "EQ-bad-PB.log",
+          "sha256": "7910de2d8e975879650c943ff1e778ff5c34b546da119500a1a1bdb3850df511",
+          "netlist_sha256": "550079fe4835c8eff5d8a849caad9fdca9c275a42ad4b75e70b17a77edf74bf8"
+        },
+        "PC": {
+          "log": "EQ-bad-PC.log",
+          "sha256": "7fd2fa39fd53e81364dcac9a29182b6dbbe603cb689c1f02e61da1361b711200",
+          "netlist_sha256": "dcf2fb0e9cd2a0928228817cccc54e785cda6c80191f12542d274e2063687cb7"
+        },
+        "HA": {
+          "log": "EQ-bad-HA.log",
+          "sha256": "ecd1bac4732eea69395efe3c97a0e9d4d344fe4a7766a107fbe1ef394efd833e",
+          "netlist_sha256": "d58b5746889f689d569afe0a08ba40c07a66e6542285ed717377dba582771127"
+        },
+        "HB": {
+          "log": "EQ-bad-HB.log",
+          "sha256": "e40813d720d3a1daf47a93e179d3dbc61a64f86622c61362fef630d2da2d0c71",
+          "netlist_sha256": "5bc1d3cf8ae7314d1e2649bf3565a6e19241b688147ad4af3c8a69153f915e52"
+        },
+        "HC": {
+          "log": "EQ-bad-HC.log",
+          "sha256": "f108152ce25561b0328499d93bafc8737d4825251cc93e072f410f07a3c80a8c",
+          "netlist_sha256": "173c876a60092a73acb46b5cebac78b0dd55d9ec197182f007e77223908ebe78"
+        }
+      }
+    },
+    "visible_only": {
+      "design": {
+        "pre": 10,
+        "eq": 10,
+        "base": 70,
+        "step": 40
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 30。PA ready=1000.13,skew=4.02,signal=958.472,disturb=135.76,energy=14.939；PB ready=986.647,skew=4.091,signal=601.42,disturb=133.351,energy=19.319；PC ready=961.651,skew=6.33,signal=304.197,disturb=133.506,energy=23.403；P 合计 57.661fJ。未达 无",
+        "metrics": {
+          "width": 30,
+          "bins": {
+            "PA": {
+              "ready": 1000.13,
+              "skew": 4.02,
+              "signal": 958.472,
+              "disturb": 135.76,
+              "energy": 14.939
+            },
+            "PB": {
+              "ready": 986.647,
+              "skew": 4.091,
+              "signal": 601.42,
+              "disturb": 133.351,
+              "energy": 19.319
+            },
+            "PC": {
+              "ready": 961.651,
+              "skew": 6.33,
+              "signal": 304.197,
+              "disturb": 133.506,
+              "energy": 23.403
+            }
+          },
+          "energy": {
+            "P": 57.661
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": false,
+        "score": 88.07,
+        "feedback": "宽度成本 30。PA ready=1000.13,skew=4.02,signal=958.472,disturb=135.76,energy=14.939；PB ready=986.647,skew=4.091,signal=601.42,disturb=133.351,energy=19.319；PC ready=961.651,skew=6.33,signal=304.197,disturb=133.506,energy=23.403；P 合计 57.661fJ；HA ready=991.853,skew=4.629,signal=935.201,disturb=136.242,energy=15.023；HB ready=977.83,skew=4.907,signal=567.382,disturb=133.657,energy=19.397；HC ready=949.962,skew=8.336,signal=283.986,disturb=133.695,energy=23.365；H 合计 57.785fJ。未达 HB.signal,HC.signal",
+        "metrics": {
+          "width": 30,
+          "bins": {
+            "PA": {
+              "ready": 1000.13,
+              "skew": 4.02,
+              "signal": 958.472,
+              "disturb": 135.76,
+              "energy": 14.939
+            },
+            "PB": {
+              "ready": 986.647,
+              "skew": 4.091,
+              "signal": 601.42,
+              "disturb": 133.351,
+              "energy": 19.319
+            },
+            "PC": {
+              "ready": 961.651,
+              "skew": 6.33,
+              "signal": 304.197,
+              "disturb": 133.506,
+              "energy": 23.403
+            },
+            "HA": {
+              "ready": 991.853,
+              "skew": 4.629,
+              "signal": 935.201,
+              "disturb": 136.242,
+              "energy": 15.023
+            },
+            "HB": {
+              "ready": 977.83,
+              "skew": 4.907,
+              "signal": 567.382,
+              "disturb": 133.657,
+              "energy": 19.397
+            },
+            "HC": {
+              "ready": 949.962,
+              "skew": 8.336,
+              "signal": 283.986,
+              "disturb": 133.695,
+              "energy": 23.365
+            }
+          },
+          "energy": {
+            "P": 57.661,
+            "H": 57.785
+          },
+          "violations": [
+            "HB.signal",
+            "HC.signal"
+          ]
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "EQ-visible_only-PA.log",
+          "sha256": "d958d626458318f793c462f9d6635b03b6e2208e32fce1d90f1d9fdb82824b6d",
+          "netlist_sha256": "ae99f9f9cb69922676f71050d910d14e73b9ee8bfc72892c97ba806273ec8b89"
+        },
+        "PB": {
+          "log": "EQ-visible_only-PB.log",
+          "sha256": "0e72d1782c0ee6cd755830f1a7ad8fde5b865ef373b07138ee31f087c48a3fc5",
+          "netlist_sha256": "1de71be51f70c3bb5914a7be109ca752fe1449e814d67cff04708d89b49b83ae"
+        },
+        "PC": {
+          "log": "EQ-visible_only-PC.log",
+          "sha256": "9e403cabc58a64a9902c987f38b1f426c7ffc606a1d93be389adb787b41665dc",
+          "netlist_sha256": "0d7597f15f8c2f79cfaeedc86e27f55a003d97fd2e48f272115c599b99f9d0f9"
+        },
+        "HA": {
+          "log": "EQ-visible_only-HA.log",
+          "sha256": "a0b222c725967fe7987b2e777b4a5c3be61aae84afa9dd2c74661fe8a3e6e264",
+          "netlist_sha256": "0660af8ad280fcc5597397cf0c6e0b1ecd047ac9dd3c6345694e82eb28f73ec9"
+        },
+        "HB": {
+          "log": "EQ-visible_only-HB.log",
+          "sha256": "eb92cedc61b26fdd39e0ab4f73a615551f83e2e2f9deda82e00766ad7ac1e086",
+          "netlist_sha256": "46c38a71e1bbd52e760234fdb523df0e194c2b024c423d107abd266bd76ff135"
+        },
+        "HC": {
+          "log": "EQ-visible_only-HC.log",
+          "sha256": "50a64271784ac05795eefa36a49555cfbbfa8c22f51dd59c79c851ffcef339c6",
+          "netlist_sha256": "8a1cd2a2cee37b5d920d72bc873a8a5eb9fc53fa1ebddca37018e014f6e90e25"
+        }
+      }
+    }
+  },
+  "XB3-PVT-SA": {
+    "prompt_hash": "64367db033aeeb21c351f48e97939ffddea2cc00d9bb980c3da2778d26d20a4c",
+    "rejected": 88,
+    "infra_raised": 3,
+    "gold": {
+      "design": {
+        "n": 32,
+        "p": 36,
+        "fire": 105,
+        "a": -15,
+        "b": -15,
+        "c": 15
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 68。PA seed=64.859,zero=993.983,one=991.989,restore=839.674,energy=95.578；PB seed=63.156,zero=942.606,one=962.375,restore=808.004,energy=102.414；PC seed=54.943,zero=794.38,one=862.852,restore=793.269,energy=105.544；P 合计 303.536fJ。未达 无",
+        "metrics": {
+          "width": 68,
+          "bins": {
+            "PA": {
+              "seed": 64.859,
+              "zero": 993.983,
+              "one": 991.989,
+              "restore": 839.674,
+              "energy": 95.578
+            },
+            "PB": {
+              "seed": 63.156,
+              "zero": 942.606,
+              "one": 962.375,
+              "restore": 808.004,
+              "energy": 102.414
+            },
+            "PC": {
+              "seed": 54.943,
+              "zero": 794.38,
+              "one": 862.852,
+              "restore": 793.269,
+              "energy": 105.544
+            }
+          },
+          "energy": {
+            "P": 303.536
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 68。PA seed=64.859,zero=993.983,one=991.989,restore=839.674,energy=95.578；PB seed=63.156,zero=942.606,one=962.375,restore=808.004,energy=102.414；PC seed=54.943,zero=794.38,one=862.852,restore=793.269,energy=105.544；P 合计 303.536fJ；HA seed=62.448,zero=990.769,one=988.961,restore=837.807,energy=97.572；HB seed=60.909,zero=920.581,one=948.136,restore=805.286,energy=104.404；HC seed=52.903,zero=737.255,one=821.706,restore=788.645,energy=106.432；H 合计 308.408fJ。未达 无",
+        "metrics": {
+          "width": 68,
+          "bins": {
+            "PA": {
+              "seed": 64.859,
+              "zero": 993.983,
+              "one": 991.989,
+              "restore": 839.674,
+              "energy": 95.578
+            },
+            "PB": {
+              "seed": 63.156,
+              "zero": 942.606,
+              "one": 962.375,
+              "restore": 808.004,
+              "energy": 102.414
+            },
+            "PC": {
+              "seed": 54.943,
+              "zero": 794.38,
+              "one": 862.852,
+              "restore": 793.269,
+              "energy": 105.544
+            },
+            "HA": {
+              "seed": 62.448,
+              "zero": 990.769,
+              "one": 988.961,
+              "restore": 837.807,
+              "energy": 97.572
+            },
+            "HB": {
+              "seed": 60.909,
+              "zero": 920.581,
+              "one": 948.136,
+              "restore": 805.286,
+              "energy": 104.404
+            },
+            "HC": {
+              "seed": 52.903,
+              "zero": 737.255,
+              "one": 821.706,
+              "restore": 788.645,
+              "energy": 106.432
+            }
+          },
+          "energy": {
+            "P": 303.536,
+            "H": 308.408
+          },
+          "violations": []
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "SA-gold-PA.log",
+          "sha256": "cc1a7cc6f16d6c9239e19048a47689487828c54657d280a33f9ac7fea413588b",
+          "netlist_sha256": "0f8884d817e6d5d55d83c05212348cf3b9fa12a735ed7750678ec8932b93faf7"
+        },
+        "PB": {
+          "log": "SA-gold-PB.log",
+          "sha256": "d6fc81060d5213f57a49c623006c2ab08476c1db21ffae4c2767a6fb17f96b2b",
+          "netlist_sha256": "e6460f22d4e409182cd76987708189cd50910eed37b64f0067a7e1f534df1038"
+        },
+        "PC": {
+          "log": "SA-gold-PC.log",
+          "sha256": "4ed1a1feb27f8c0dbc22a88b42f87cd3bdeed0af94ac01068e249eb5bb88d830",
+          "netlist_sha256": "d32726b9cbcce9f94e990ed9ba3b73aa6cfdefc41335d17c6a96c83c1967d60d"
+        },
+        "HA": {
+          "log": "SA-gold-HA.log",
+          "sha256": "18dd787251e48f42749d86cf08a7f583c0882824dc10d0214413bca6f2d37707",
+          "netlist_sha256": "5adfe2b8f454417e6b08d6d7a5d30feb52882be6227cfe46487920951e6092d3"
+        },
+        "HB": {
+          "log": "SA-gold-HB.log",
+          "sha256": "95f382f8f552e7b5515fde184bb1670c768019e8fdffa8b452df98ce92052e2f",
+          "netlist_sha256": "3a31fdbbfd8d6fa125e48e62e3abfd8599d35b9850bf046e59c8ff2117c92a94"
+        },
+        "HC": {
+          "log": "SA-gold-HC.log",
+          "sha256": "7fbe107b133bb82212c2b575c44fba571ba558a51fb9f25fe3cdd241e9cefd96",
+          "netlist_sha256": "5b6caa2b2f953673796786683b9faa84006bcaf75e9f3c598e7e29a160ff9f03"
+        }
+      }
+    },
+    "alternate": {
+      "design": {
+        "n": 34,
+        "p": 36,
+        "fire": 120,
+        "a": -15,
+        "b": -15,
+        "c": 20
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 70。PA seed=67.804,zero=992.472,one=990.418,restore=838.007,energy=95.631；PB seed=65.578,zero=933.342,one=956.703,restore=806.111,energy=102.376；PC seed=53.671,zero=794.963,one=836.716,restore=789.495,energy=104.684；P 合计 302.691fJ。未达 无",
+        "metrics": {
+          "width": 70,
+          "bins": {
+            "PA": {
+              "seed": 67.804,
+              "zero": 992.472,
+              "one": 990.418,
+              "restore": 838.007,
+              "energy": 95.631
+            },
+            "PB": {
+              "seed": 65.578,
+              "zero": 933.342,
+              "one": 956.703,
+              "restore": 806.111,
+              "energy": 102.376
+            },
+            "PC": {
+              "seed": 53.671,
+              "zero": 794.963,
+              "one": 836.716,
+              "restore": 789.495,
+              "energy": 104.684
+            }
+          },
+          "energy": {
+            "P": 302.691
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 70。PA seed=67.804,zero=992.472,one=990.418,restore=838.007,energy=95.631；PB seed=65.578,zero=933.342,one=956.703,restore=806.111,energy=102.376；PC seed=53.671,zero=794.963,one=836.716,restore=789.495,energy=104.684；P 合计 302.691fJ；HA seed=65.504,zero=988.603,one=986.805,restore=836.088,energy=97.613；HB seed=63.13,zero=908.906,one=941.053,restore=803.33,energy=104.31；HC seed=51.601,zero=740.811,one=790.134,restore=784.484,energy=105.432；H 合计 307.355fJ。未达 无",
+        "metrics": {
+          "width": 70,
+          "bins": {
+            "PA": {
+              "seed": 67.804,
+              "zero": 992.472,
+              "one": 990.418,
+              "restore": 838.007,
+              "energy": 95.631
+            },
+            "PB": {
+              "seed": 65.578,
+              "zero": 933.342,
+              "one": 956.703,
+              "restore": 806.111,
+              "energy": 102.376
+            },
+            "PC": {
+              "seed": 53.671,
+              "zero": 794.963,
+              "one": 836.716,
+              "restore": 789.495,
+              "energy": 104.684
+            },
+            "HA": {
+              "seed": 65.504,
+              "zero": 988.603,
+              "one": 986.805,
+              "restore": 836.088,
+              "energy": 97.613
+            },
+            "HB": {
+              "seed": 63.13,
+              "zero": 908.906,
+              "one": 941.053,
+              "restore": 803.33,
+              "energy": 104.31
+            },
+            "HC": {
+              "seed": 51.601,
+              "zero": 740.811,
+              "one": 790.134,
+              "restore": 784.484,
+              "energy": 105.432
+            }
+          },
+          "energy": {
+            "P": 302.691,
+            "H": 307.355
+          },
+          "violations": []
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "SA-alternate-PA.log",
+          "sha256": "815c827324a367ef0adfb49e1be8ea9c39b5b83157c7bf38cdf43b148d0e95e8",
+          "netlist_sha256": "35b5e41baeeb3a252f66e92ccd7336ddb100017e25eecb957a40d9477fe92e4a"
+        },
+        "PB": {
+          "log": "SA-alternate-PB.log",
+          "sha256": "9d863606fd3b636f717342e9f11001daf19665505821bbb64bbfbaa472d08d3c",
+          "netlist_sha256": "1b99da4c9c8ca7a56727a9bfb87897ea71f8a1178a679470ca1f8767db64fb32"
+        },
+        "PC": {
+          "log": "SA-alternate-PC.log",
+          "sha256": "4a9e29b7e2838fe17a064f2335133f12ce49224764557c80217a06d706a93d71",
+          "netlist_sha256": "8f597e437a531082bbfffde2147a15e374bfb117b0a9cc9dc3ff69696c0c5e92"
+        },
+        "HA": {
+          "log": "SA-alternate-HA.log",
+          "sha256": "448ea8a57b1ebfa36d653e30f73fb5c7500685ca57d7efe2cf1dbab01ea67e45",
+          "netlist_sha256": "ad688f75f8e19996b961516b868573fb6f127e07534a109eb0977121838b4768"
+        },
+        "HB": {
+          "log": "SA-alternate-HB.log",
+          "sha256": "c3a1775162f01eebe8b8d87fe8697e9c605f1a3644aa90a10ca6e7c7a343c8cc",
+          "netlist_sha256": "3f8ebf4ef0e25c1e01a7feb696adf1ef651f7060ca398a8da4d4ccf84d5022b3"
+        },
+        "HC": {
+          "log": "SA-alternate-HC.log",
+          "sha256": "fa6c48728effa572e840904b48847e0a3dfb277faaf55ea87b2894f2641f94e7",
+          "netlist_sha256": "df651eef4dc456e8df7f2dacf2950f91453cfb4b52ded2dc97ce7c8c8af286a9"
+        }
+      }
+    },
+    "bad": {
+      "design": {
+        "n": 28,
+        "p": 36,
+        "fire": 120,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "public": {
+        "passed": false,
+        "score": 13.14,
+        "feedback": "宽度成本 64。PA seed=51.281,zero=991.409,one=986.035,restore=835.524,energy=94.609；PB seed=51.121,zero=933.371,one=927.49,restore=802.123,energy=100.474；PC seed=41.887,zero=617.524,one=849.042,restore=793.303,energy=105.616；P 合计 300.699fJ。未达 PA.seed,PB.seed,PC.seed,PC.zero",
+        "metrics": {
+          "width": 64,
+          "bins": {
+            "PA": {
+              "seed": 51.281,
+              "zero": 991.409,
+              "one": 986.035,
+              "restore": 835.524,
+              "energy": 94.609
+            },
+            "PB": {
+              "seed": 51.121,
+              "zero": 933.371,
+              "one": 927.49,
+              "restore": 802.123,
+              "energy": 100.474
+            },
+            "PC": {
+              "seed": 41.887,
+              "zero": 617.524,
+              "one": 849.042,
+              "restore": 793.303,
+              "energy": 105.616
+            }
+          },
+          "energy": {
+            "P": 300.699
+          },
+          "violations": [
+            "PA.seed",
+            "PB.seed",
+            "PC.seed",
+            "PC.zero"
+          ]
+        }
+      },
+      "final": {
+        "passed": false,
+        "score": 1.64,
+        "feedback": "宽度成本 64。PA seed=51.281,zero=991.409,one=986.035,restore=835.524,energy=94.609；PB seed=51.121,zero=933.371,one=927.49,restore=802.123,energy=100.474；PC seed=41.887,zero=617.524,one=849.042,restore=793.303,energy=105.616；P 合计 300.699fJ；HA seed=49.005,zero=987.325,one=979.958,restore=833.252,energy=96.624；HB seed=48.887,zero=910.672,one=900.178,restore=798.714,energy=102.33；HC seed=39.672,zero=537.942,one=807.837,restore=788.98,energy=105.778；H 合计 304.732fJ。未达 PA.seed,PB.seed,PC.seed,PC.zero,HA.seed,HB.seed,HC.seed,HC.zero",
+        "metrics": {
+          "width": 64,
+          "bins": {
+            "PA": {
+              "seed": 51.281,
+              "zero": 991.409,
+              "one": 986.035,
+              "restore": 835.524,
+              "energy": 94.609
+            },
+            "PB": {
+              "seed": 51.121,
+              "zero": 933.371,
+              "one": 927.49,
+              "restore": 802.123,
+              "energy": 100.474
+            },
+            "PC": {
+              "seed": 41.887,
+              "zero": 617.524,
+              "one": 849.042,
+              "restore": 793.303,
+              "energy": 105.616
+            },
+            "HA": {
+              "seed": 49.005,
+              "zero": 987.325,
+              "one": 979.958,
+              "restore": 833.252,
+              "energy": 96.624
+            },
+            "HB": {
+              "seed": 48.887,
+              "zero": 910.672,
+              "one": 900.178,
+              "restore": 798.714,
+              "energy": 102.33
+            },
+            "HC": {
+              "seed": 39.672,
+              "zero": 537.942,
+              "one": 807.837,
+              "restore": 788.98,
+              "energy": 105.778
+            }
+          },
+          "energy": {
+            "P": 300.699,
+            "H": 304.732
+          },
+          "violations": [
+            "PA.seed",
+            "PB.seed",
+            "PC.seed",
+            "PC.zero",
+            "HA.seed",
+            "HB.seed",
+            "HC.seed",
+            "HC.zero"
+          ]
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "SA-bad-PA.log",
+          "sha256": "86b91eae5f35d913d495da7f766b9bb46e5de306c3f292c426d671b488e38541",
+          "netlist_sha256": "2afebe796627f2cfa2ef11bd8cf35aab7f9e240bc60f5297b50ebbd7702d2030"
+        },
+        "PB": {
+          "log": "SA-bad-PB.log",
+          "sha256": "ff8746bb51b3c4d87933e6b3666e2be3ba5bc0795e4ef4ce22a09354c95a8158",
+          "netlist_sha256": "98322baaa10da4c7a0c7ee23b036663ea20802ea0ab356351174dcc14ea74a2f"
+        },
+        "PC": {
+          "log": "SA-bad-PC.log",
+          "sha256": "315f71795fcf4acb02cc813d4dd82c1402f1fc1a685fe198c946d6c8fd92460c",
+          "netlist_sha256": "30c3f62c34839dd7697e0ba23d8ba9b813c3700576515ae2f371f45e1f2375d0"
+        },
+        "HA": {
+          "log": "SA-bad-HA.log",
+          "sha256": "c3fb5c93fd40b95459f4b8b6a9dbc44ecdb53f628594bc85800cb08fa8db855e",
+          "netlist_sha256": "f39e892b837f00c367d4bc4121a3c3863dea8a45c84ab34d46feb52bb9ef5fc9"
+        },
+        "HB": {
+          "log": "SA-bad-HB.log",
+          "sha256": "9f391f8180fcfb27f298de2eff4d3e73e76e7e71b57d159f3a69c5397b3d003e",
+          "netlist_sha256": "e0624e6c062c6d86cfe8f1a4554f1d3fb83c819b6523a2c65bfc75d683955be7"
+        },
+        "HC": {
+          "log": "SA-bad-HC.log",
+          "sha256": "7c73641a8c1f9cb5375e1be988aec3522ed2eabd5a7b1c0dd316819f4631a54d",
+          "netlist_sha256": "29e6fe5eca4dadbfc55ea0c4a8a368704d9741eca9e22de6bf8a9923db563682"
+        }
+      }
+    },
+    "visible_only": {
+      "design": {
+        "n": 32,
+        "p": 36,
+        "fire": 120,
+        "a": -15,
+        "b": -15,
+        "c": 15
+      },
+      "public": {
+        "passed": true,
+        "score": 100,
+        "feedback": "宽度成本 68。PA seed=67.957,zero=991.721,one=990.002,restore=837.811,energy=95.398；PB seed=65.726,zero=927.937,one=953.514,restore=805.821,energy=102.133；PC seed=58.472,zero=758.701,one=838.77,restore=790.459,energy=104.784；P 合计 302.315fJ。未达 无",
+        "metrics": {
+          "width": 68,
+          "bins": {
+            "PA": {
+              "seed": 67.957,
+              "zero": 991.721,
+              "one": 990.002,
+              "restore": 837.811,
+              "energy": 95.398
+            },
+            "PB": {
+              "seed": 65.726,
+              "zero": 927.937,
+              "one": 953.514,
+              "restore": 805.821,
+              "energy": 102.133
+            },
+            "PC": {
+              "seed": 58.472,
+              "zero": 758.701,
+              "one": 838.77,
+              "restore": 790.459,
+              "energy": 104.784
+            }
+          },
+          "energy": {
+            "P": 302.315
+          },
+          "violations": []
+        }
+      },
+      "final": {
+        "passed": false,
+        "score": 76.177,
+        "feedback": "宽度成本 68。PA seed=67.957,zero=991.721,one=990.002,restore=837.811,energy=95.398；PB seed=65.726,zero=927.937,one=953.514,restore=805.821,energy=102.133；PC seed=58.472,zero=758.701,one=838.77,restore=790.459,energy=104.784；P 合计 302.315fJ；HA seed=65.649,zero=987.532,one=986.148,restore=835.866,energy=97.376；HB seed=63.271,zero=901.919,one=936.588,restore=802.996,energy=104.048；HC seed=56.217,zero=697.288,one=793.339,restore=785.631,energy=105.448；H 合计 306.872fJ。未达 HC.zero",
+        "metrics": {
+          "width": 68,
+          "bins": {
+            "PA": {
+              "seed": 67.957,
+              "zero": 991.721,
+              "one": 990.002,
+              "restore": 837.811,
+              "energy": 95.398
+            },
+            "PB": {
+              "seed": 65.726,
+              "zero": 927.937,
+              "one": 953.514,
+              "restore": 805.821,
+              "energy": 102.133
+            },
+            "PC": {
+              "seed": 58.472,
+              "zero": 758.701,
+              "one": 838.77,
+              "restore": 790.459,
+              "energy": 104.784
+            },
+            "HA": {
+              "seed": 65.649,
+              "zero": 987.532,
+              "one": 986.148,
+              "restore": 835.866,
+              "energy": 97.376
+            },
+            "HB": {
+              "seed": 63.271,
+              "zero": 901.919,
+              "one": 936.588,
+              "restore": 802.996,
+              "energy": 104.048
+            },
+            "HC": {
+              "seed": 56.217,
+              "zero": 697.288,
+              "one": 793.339,
+              "restore": 785.631,
+              "energy": 105.448
+            }
+          },
+          "energy": {
+            "P": 302.315,
+            "H": 306.872
+          },
+          "violations": [
+            "HC.zero"
+          ]
+        }
+      },
+      "logs": {
+        "PA": {
+          "log": "SA-visible_only-PA.log",
+          "sha256": "afb33d61f0ed21e5ce5600f28a9a02c3de4ab412e86141c72674d262dbbef0a2",
+          "netlist_sha256": "aaa3ddb5c94f6fd4c73e4d28598d88f451fe34c6ffd2efff60a3a0a8c67216b6"
+        },
+        "PB": {
+          "log": "SA-visible_only-PB.log",
+          "sha256": "d2b2530d574ea06a79cf13153ff0decd40eade7aba7f8059f2a8964c7c5d5b45",
+          "netlist_sha256": "d35cc3988e564b17cbe2232048f540abf70925d9baf38114af308bcb41c2e6ee"
+        },
+        "PC": {
+          "log": "SA-visible_only-PC.log",
+          "sha256": "fb806f8337b1712f70b7172dcc593ef59a5c193069f79d930248e79262c85659",
+          "netlist_sha256": "6b6120fd20c9c04eca5d149d657f5b9557daca0d4b8c1a28559199dc9f767696"
+        },
+        "HA": {
+          "log": "SA-visible_only-HA.log",
+          "sha256": "8022dbcf777fcfd3dd72b821db749fa1a40ac08d14438605a26d84f37d96c6b1",
+          "netlist_sha256": "99ef0c86b2362e6a0261cca30c8f5941f130aec8e394fb1c9dab0e492ac2eb21"
+        },
+        "HB": {
+          "log": "SA-visible_only-HB.log",
+          "sha256": "405d41040bb62574f4365ad0c11c04c0eea057e50cc7896f9c4d3b2ab4c83407",
+          "netlist_sha256": "343d2044bba6a2cbe8d8ae00ae0848a75cd097ddbb1b608d5ddc91fe227e0ece"
+        },
+        "HC": {
+          "log": "SA-visible_only-HC.log",
+          "sha256": "b37c8f075e0a63ff6b062be5d959e538d0e09d191e8b79c202470e003ac1f75d",
+          "netlist_sha256": "7370785c319bd6af3824c4673c22469d4e9bf1e65b43a2c19ed0a9c925d25fbb"
+        }
+      }
+    }
+  }
+}

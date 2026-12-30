@@ -1,0 +1,1102 @@
+{
+  "entries": [
+    {
+      "answer_sha256": "493465060397fc416c0db76968f12d655c3be55bd2b77d2ef68d07b0a874333a",
+      "edit": {
+        "field": "safe0",
+        "kind": "operator",
+        "new": "|",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "3804a860aaadbd3b403e9ecd99c75cf1dc3f7761a8e413b892eb81f2fadd9763",
+      "tag": "XB3-RTL-DRAM-01"
+    },
+    {
+      "answer_sha256": "c0f944ca68c2b20b8bc7511100d28f0a1630b05b7b9ffefe02b422278f36667b",
+      "edit": {
+        "field": "safe1",
+        "kind": "operator",
+        "new": "&",
+        "offset": 44,
+        "old": "|"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "b4c3993d6bad353c94b79a1ff6eecd8d8cebb719a22e6b348d400a27bba6846a",
+      "tag": "XB3-RTL-DRAM-02"
+    },
+    {
+      "answer_sha256": "40629859e26b55b71cc588ae71e113ace29f13636a12bbc4afc7305904700923",
+      "edit": {
+        "field": "pick1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 18,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "452702679858f3d82821bd70dc99b7521a301e8f8041bcc403f27b3ce4399148",
+      "tag": "XB3-RTL-DRAM-03"
+    },
+    {
+      "answer_sha256": "b5919df7900f40180a2c56d5cdb0d3b3bf7945144f89b8ba01d0e8d9039dffe5",
+      "edit": {
+        "field": "service",
+        "kind": "operator",
+        "new": "|",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "dbb166497347dc58894795c2c1639ebaf72b78e189c33728756419a9090cc9e3",
+      "tag": "XB3-RTL-DRAM-04"
+    },
+    {
+      "answer_sha256": "d54dacbc3ec7c0ad388c30d422323a2f376fc01e8603af015bc365a4aa5dd4d4",
+      "edit": {
+        "field": "safe0",
+        "kind": "operator",
+        "new": "^",
+        "offset": 29,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "e6dd3e0ea3020f382ed62f2466162091ca9419ede134b9d1208a4da8e26483f9",
+      "tag": "XB3-RTL-DRAM-05"
+    },
+    {
+      "answer_sha256": "5f3079f03b97e63b559f8bce64a05a6699d1080e110aae79b7daea9574779125",
+      "edit": {
+        "field": "safe1",
+        "kind": "operator",
+        "new": "^",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "8b24192806369dbecec7512c2235f5f981e16d334f831df94cdb289814d95187",
+      "tag": "XB3-RTL-DRAM-06"
+    },
+    {
+      "answer_sha256": "2440a0b8c98f3ed1b930e811fddab60f44091a1dc523c8b211737d1a28e2b0cd",
+      "edit": {
+        "field": "pick1",
+        "kind": "operator",
+        "new": "&",
+        "offset": 62,
+        "old": "|"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "57e21e550bf664d2e02c9c63da3fede373668c3acec89d37cd5842f67fee9c5b",
+      "tag": "XB3-RTL-DRAM-07"
+    },
+    {
+      "answer_sha256": "d0304ad5eaf2b620581f45c95f94467a70d1c8a9c1d9518ff870f8e607da7228",
+      "edit": {
+        "field": "service",
+        "kind": "operator",
+        "new": "^",
+        "offset": 10,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "7c599d8a72899d237855896d64d6a25c30b017dac3048311eae9ac1b48a8374b",
+      "tag": "XB3-RTL-DRAM-08"
+    },
+    {
+      "answer_sha256": "9967d202dc0e4c34f271ff26e625d3c91cf128473336311ae3fdc9dd8b442f77",
+      "edit": {
+        "field": "safe0",
+        "kind": "operator",
+        "new": "^",
+        "offset": 44,
+        "old": "|"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "41aee2b6be920b19438f1281b4e9b6228985442cdebb0ff0675dbb085277b397",
+      "tag": "XB3-RTL-DRAM-09"
+    },
+    {
+      "answer_sha256": "5ddccec8f6d304159780059291ff216b3e63e72a144985ffb3dd911ce171bb45",
+      "edit": {
+        "field": "safe1",
+        "kind": "operator",
+        "new": "^",
+        "offset": 44,
+        "old": "|"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "a5476588eda84eeaa74a7ded2389fd250010ddf0ee641d51ea81651d3880970e",
+      "tag": "XB3-RTL-DRAM-10"
+    },
+    {
+      "answer_sha256": "5e90bd6ee0cb14d759d3f8b88c49aaefceaf9e3b48fcb73900d102bee4c3023f",
+      "edit": {
+        "field": "pick1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 3,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "1e2702922c075a9633bc016d7ade0a5fb635fffca2e3d7bf572077a1b00c4bc0",
+      "tag": "XB3-RTL-DRAM-11"
+    },
+    {
+      "answer_sha256": "21e0dc406a9dd4593b29c41a9e4bbdeca403801e096875078d0781230ae7c65d",
+      "edit": {
+        "field": "service",
+        "kind": "operator",
+        "new": "^",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "ca56cd2b725d53dd2a49b9a2e7ac89f8d28ddd86afa8d556fbf0fc510acd128b",
+      "tag": "XB3-RTL-DRAM-12"
+    },
+    {
+      "answer_sha256": "736c242bfdb41ce5f4691fc40d3b8dea906f4c5b2030794404f54d01ebf20a3a",
+      "edit": {
+        "field": "safe0",
+        "kind": "operator",
+        "new": "^",
+        "offset": 33,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "a8ec7dcc6f6d88a931b09fb536721c72ee934f28f9d3a8a36b4166683dfcee8f",
+      "tag": "XB3-RTL-DRAM-13"
+    },
+    {
+      "answer_sha256": "9c1d8304650970276a75b067d2849f67b070264de14d06e6bd9004c92daecd04",
+      "edit": {
+        "field": "safe1",
+        "kind": "operator",
+        "new": "",
+        "offset": 10,
+        "old": "!"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 50,
+      "rtl_sha256": "ee50e1acc93f684df90b15a19bb10b5cf62547db632b703c8724ee6a3d760b2c",
+      "tag": "XB3-RTL-DRAM-14"
+    },
+    {
+      "answer_sha256": "77875243b4a7157f99ebc3706c1343459d25d1900b26c5317d96cf5187169c3e",
+      "edit": {
+        "field": "pick1",
+        "kind": "operator",
+        "new": "&",
+        "offset": 8,
+        "old": "|"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "7b1a6c5f5629de6f5454547e5825676f804ca51642b9c5e12ed65d994bfd0b3f",
+      "tag": "XB3-RTL-DRAM-15"
+    },
+    {
+      "answer_sha256": "201c9d3163e9a279e238fd40dc25e84c754fd6650780a59ea3d712bedddf0646",
+      "edit": {
+        "field": "service",
+        "kind": "operator",
+        "new": "|",
+        "offset": 16,
+        "old": "&"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 51,
+      "rtl_sha256": "74d5cbe59a8d80ffbddbfd1ba032fa097fb48cb3ccb81183376c2380dd238682",
+      "tag": "XB3-RTL-DRAM-16"
+    },
+    {
+      "answer_sha256": "105635b0841fbae84e0be1939118c4c371fba17acc8a43ec8e1809432af225f1",
+      "edit": {
+        "condition": "hit0&!same0&ge3&!ge4",
+        "field": "safe0",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 58,
+      "rtl_sha256": "84a01e6d9860d37bd29950e94031b8a66b7420edf20128a53e1fd9504c5b7159",
+      "tag": "XB3-RTL-DRAM-17"
+    },
+    {
+      "answer_sha256": "7b5669671cfa49e5558f65f61420023d4e47f37ea38d8ac3077d07c5f763eb1a",
+      "edit": {
+        "condition": "u0&u1&hit0&hit1&w0",
+        "field": "safe1",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 57,
+      "rtl_sha256": "b17bd67fecb70685790ec7452d25a867c22943877585a2e8d7d5b5ff593361e7",
+      "tag": "XB3-RTL-DRAM-18"
+    },
+    {
+      "answer_sha256": "32c24d42f59750e8514caefa6dba696c948699e0a3566249ee03be42f17efdf9",
+      "edit": {
+        "condition": "u0&u1&hit1&hit0&!same1",
+        "field": "pick1",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 58,
+      "rtl_sha256": "cf92cf68269127c083d686bc9fc5094cd2f0521e808ff9ed64f3ff85776d4695",
+      "tag": "XB3-RTL-DRAM-19"
+    },
+    {
+      "answer_sha256": "79da4fcf4e31ab37625096dce383f8f69d84fe212781a56bc9fbf16bb52422f6",
+      "edit": {
+        "condition": "ge2&!ge3&!v0&!v1",
+        "field": "service",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-DRAM",
+      "operations": 59,
+      "rtl_sha256": "6d97edc83a5f593fdff77a894acd48896f1fa9f4ef2a9a764c3a28a230d17b3c",
+      "tag": "XB3-RTL-DRAM-20"
+    },
+    {
+      "answer_sha256": "2c7874f0276ea1629b11c728ffdab9cb7119e5eafc87f75319b381c14991520e",
+      "edit": {
+        "field": "room1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 12,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "3f0ce187b0f145dbea5a78092ca3cb0ab62dec71c561e4ef665899a7326a0acd",
+      "tag": "XB3-RTL-FIFO-01"
+    },
+    {
+      "answer_sha256": "60756850e9589b06421992a5ff041595008ae313e6568410995fd6e42f95eaf4",
+      "edit": {
+        "field": "room2",
+        "kind": "operator",
+        "new": "^",
+        "offset": 11,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "1373975705ab06667e1612c7b6e09fac050a3b7c5d43582692c15bddfabd6431",
+      "tag": "XB3-RTL-FIFO-02"
+    },
+    {
+      "answer_sha256": "3e7b4fdf8cfae540ce97c698c013bd27e4527b33cd2ef23d343637b2f090be40",
+      "edit": {
+        "field": "lead1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "5e8585bc39fb2884a64b410de739e0954811632e43aa8896963ff563d666dc78",
+      "tag": "XB3-RTL-FIFO-03"
+    },
+    {
+      "answer_sha256": "d6b82b5712b5604286dbcc7a30c26bd226ad261a775cc5ff6daf14361c39e217",
+      "edit": {
+        "field": "a0",
+        "kind": "operator",
+        "new": "&",
+        "offset": 16,
+        "old": "|"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "33866a39c0e43fe249977208d89da10a921734e10fe78bda9810adba205c280b",
+      "tag": "XB3-RTL-FIFO-04"
+    },
+    {
+      "answer_sha256": "e3606b5c964572e33ed661a90681a3d71bc679b15ab81234009adfa11e6f32e5",
+      "edit": {
+        "field": "a1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 8,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "81c564445a0a03cb5d63df1418a97c6340ac7e428c75e6870791503cf9132e14",
+      "tag": "XB3-RTL-FIFO-05"
+    },
+    {
+      "answer_sha256": "ddc0b16f0e882f967198fdc7d72fe533ba21b83b95c3a24cbe82bc2cf51afbe3",
+      "edit": {
+        "field": "take",
+        "kind": "operator",
+        "new": "&",
+        "offset": 11,
+        "old": "|"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "30faaeba0309fe6f407807d9327f9fba227dbd0d5ec8cf23035b7f8dadbc0411",
+      "tag": "XB3-RTL-FIFO-06"
+    },
+    {
+      "answer_sha256": "f2c92f97f828f4810c03676d14b4768daf90e550d532c82651df7db4ac5bd162",
+      "edit": {
+        "field": "bypass",
+        "kind": "operator",
+        "new": "|",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "9940ef9865c4f51af3414e27b71655bfd22a9508f4388071dc84b3ad0b991e6a",
+      "tag": "XB3-RTL-FIFO-07"
+    },
+    {
+      "answer_sha256": "56622c31d81e197fded46db6856ab54f20e5578ea810bf708e1872a0fdbcd020",
+      "edit": {
+        "field": "room1",
+        "kind": "operator",
+        "new": "^",
+        "offset": 5,
+        "old": "|"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "21276b7fbed15eddb858bf07a8fbb350c7f7b851661bf426ac69e309ecc1ed27",
+      "tag": "XB3-RTL-FIFO-08"
+    },
+    {
+      "answer_sha256": "f3422e44d89d725e197ff35d4376f093eaf13d2e5c37dd99fe33d28c6ca8bac5",
+      "edit": {
+        "field": "room2",
+        "kind": "operator",
+        "new": "",
+        "offset": 13,
+        "old": "!"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 25,
+      "rtl_sha256": "c0ea49d02141107cadbaf76833e5a7bb36dff3e462241f647b7a634ad953294b",
+      "tag": "XB3-RTL-FIFO-09"
+    },
+    {
+      "answer_sha256": "8decee05c0cfc036c437f5500e5baba7b343175a0b96f0209915b14b90b2c4c3",
+      "edit": {
+        "field": "lead1",
+        "kind": "operator",
+        "new": "",
+        "offset": 4,
+        "old": "!"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 25,
+      "rtl_sha256": "83d127fcff47a494a143e589e28cb97d117875165a0b464b63769a32ad3db281",
+      "tag": "XB3-RTL-FIFO-10"
+    },
+    {
+      "answer_sha256": "7626245ef9cfe305e15a92011ee0404b3575452bbd863e1f267b67c3abd47a74",
+      "edit": {
+        "field": "a0",
+        "kind": "operator",
+        "new": "^",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "c5d8dcdf2b03722ddcd2b79576904fdbc7a1df4c75986c20ffba7530d270c404",
+      "tag": "XB3-RTL-FIFO-11"
+    },
+    {
+      "answer_sha256": "84076dc4806958376ec19290c4766a768c59164bca75811cab68dd84b8b3e7af",
+      "edit": {
+        "field": "a1",
+        "kind": "operator",
+        "new": "^",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "c98d0a61e7a532c00c3680fb2dea5e48467b1249641052522fdd4093361fb557",
+      "tag": "XB3-RTL-FIFO-12"
+    },
+    {
+      "answer_sha256": "0c29725143bce731b6e770e46298b3943b0d037e93eb4c3af56e48c8f8bc0cba",
+      "edit": {
+        "field": "take",
+        "kind": "operator",
+        "new": "|",
+        "offset": 3,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "416b8f7160c84fbae33be988449148efe1919c74fa940504087761853ca01e16",
+      "tag": "XB3-RTL-FIFO-13"
+    },
+    {
+      "answer_sha256": "2dad817cf83b42653ce6c0ddc2270b593f47feb7df74821389338e8f8cd8cf1d",
+      "edit": {
+        "field": "bypass",
+        "kind": "operator",
+        "new": "^",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "f12e9513bfa7a3ff440445532c71187d01f9dc670f0402df912131091de7b8de",
+      "tag": "XB3-RTL-FIFO-14"
+    },
+    {
+      "answer_sha256": "9a19a2dfbd902614cecc6a5b2c27b20aaa46ef241b719edde1d91707b5b6ada1",
+      "edit": {
+        "field": "room1",
+        "kind": "operator",
+        "new": "&",
+        "offset": 5,
+        "old": "|"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "780ee19716ac127a7193a143d04f8606290e2539d2b6b1e791e31e9c888e0875",
+      "tag": "XB3-RTL-FIFO-15"
+    },
+    {
+      "answer_sha256": "a41a05ce357ff89f47621259192e92c0d73ce130b69cebd8e7597c808e9cc3ec",
+      "edit": {
+        "field": "room2",
+        "kind": "operator",
+        "new": "^",
+        "offset": 5,
+        "old": "&"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 26,
+      "rtl_sha256": "20c84cf693c886a5ca0594586a8c64b757344dd2142a23d8026b7340f016e604",
+      "tag": "XB3-RTL-FIFO-16"
+    },
+    {
+      "answer_sha256": "aa1a86124f91753b8e30fad6b7e5574c5b6a402aea126e69e2aa858c2d72335a",
+      "edit": {
+        "condition": "last&pop&v1&!rr",
+        "field": "a0",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 32,
+      "rtl_sha256": "9a928e28fb8b735ad8554d915978d2b337910e613d16faab02c7681fd1a82d2b",
+      "tag": "XB3-RTL-FIFO-17"
+    },
+    {
+      "answer_sha256": "702b41a9a275edbe583209d08674a7bb1869b43912be358a3c1ac51f4a357666",
+      "edit": {
+        "condition": "last&pop&!v0&!rr",
+        "field": "a1",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 33,
+      "rtl_sha256": "d446464f38d01cdffe6c3e8e5aff399fd10aafb605f88cdd08213ca6656475a5",
+      "tag": "XB3-RTL-FIFO-18"
+    },
+    {
+      "answer_sha256": "a94719c7ce6a436431cd75dd69a6530939e1a306b2cf4f4e662c47b6b5a99e8f",
+      "edit": {
+        "condition": "empty&rr&!v0&v1",
+        "field": "take",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 32,
+      "rtl_sha256": "988d4c3978139845a97ce11b4841a724caeaa8ecf7a93d6daeda475377fb3c89",
+      "tag": "XB3-RTL-FIFO-19"
+    },
+    {
+      "answer_sha256": "228ccb9c24561c8bbc40c57ff42fe5842d166268e6889d22072a4e74916ba375",
+      "edit": {
+        "condition": "empty&pop&v0&v1&rr",
+        "field": "lead1",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-FIFO",
+      "operations": 32,
+      "rtl_sha256": "1973cc9570b3a00509c5c17685786de606fc40bff6dfaa340ad05b58f03a58d1",
+      "tag": "XB3-RTL-FIFO-20"
+    },
+    {
+      "answer_sha256": "9a4e57809abcd3c5c856c1f6a041b057f8ca31b0abc85d85ec9ee0049b5b9159",
+      "edit": {
+        "field": "fix",
+        "kind": "operator",
+        "new": "",
+        "offset": 4,
+        "old": "!"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 31,
+      "rtl_sha256": "86b6bb70132c0182ade51e602ee39707fbf87eaf31e5ec3f078a11588743a1c5",
+      "tag": "XB3-RTL-ECC-01"
+    },
+    {
+      "answer_sha256": "0d06e4d3a4c47043785c794c2f8cca2f258957e2622511acc9ccc499a84819f3",
+      "edit": {
+        "field": "badword",
+        "kind": "operator",
+        "new": "|",
+        "offset": 3,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "bca81ba518986b4cb28b019bec71d9dec2a9905bc8fbc4e8271bcab7d1f26e2e",
+      "tag": "XB3-RTL-ECC-02"
+    },
+    {
+      "answer_sha256": "1e8934d084b85f211697a6c8237eb59355718a901ff98a4aee3d51ae5cf1665a",
+      "edit": {
+        "field": "commit",
+        "kind": "operator",
+        "new": "|",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "70e49df1c439606c690cda4e4085c585491943698a2c8a97841599fa1ee0487f",
+      "tag": "XB3-RTL-ECC-03"
+    },
+    {
+      "answer_sha256": "f2ec7138b674b13aa51345a026296d86917d557d5de4e89b484f102674dff30f",
+      "edit": {
+        "field": "scrub",
+        "kind": "operator",
+        "new": "|",
+        "offset": 15,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "3da113136e67416029eb5a5a824627b3e35b27b1f27700b07a058992d6154fce",
+      "tag": "XB3-RTL-ECC-04"
+    },
+    {
+      "answer_sha256": "1be9617b1f3e678c52bd594e6ee2c9e42cee9c8d7cf5bdac6c83b2b26aa060ba",
+      "edit": {
+        "field": "poison",
+        "kind": "operator",
+        "new": "",
+        "offset": 11,
+        "old": "!"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 31,
+      "rtl_sha256": "a1d6f12a995c8a6595c115002a8520775d5043c01c3c9a6eaf53681deae922ff",
+      "tag": "XB3-RTL-ECC-05"
+    },
+    {
+      "answer_sha256": "c507d02483cc1f0f7622e10f749cca387e9f4d88113240d93cc3f7c0a1025d97",
+      "edit": {
+        "field": "p1",
+        "kind": "operator",
+        "new": "|",
+        "offset": 8,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "d2633e0030027e51e9051424868980c66f5a7715fb644db93531680f97ce04a0",
+      "tag": "XB3-RTL-ECC-06"
+    },
+    {
+      "answer_sha256": "9a94c090eb0e05c15f3f766cbb75dabf07c2e4e1928f495170423881593bcb87",
+      "edit": {
+        "field": "p2",
+        "kind": "operator",
+        "new": "|",
+        "offset": 11,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "79ee0eeb753b575c5dc184d88559de354aac1fcd7327ca724d0dd0e12107a819",
+      "tag": "XB3-RTL-ECC-07"
+    },
+    {
+      "answer_sha256": "a56182d0b8082d151afc7d55d8b6b56ec52461e606f93b6f931581a9ebc7902b",
+      "edit": {
+        "field": "p4",
+        "kind": "operator",
+        "new": "&",
+        "offset": 8,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "491ab71ebad2e87ca5005d049a424f8b9aa5cf93352ae60094d362a8843b6fe0",
+      "tag": "XB3-RTL-ECC-08"
+    },
+    {
+      "answer_sha256": "41105fba0c88024760695ab28fe185bc810b2c1b68f1053c8ff55e1534c5ccf0",
+      "edit": {
+        "field": "p8",
+        "kind": "operator",
+        "new": "&",
+        "offset": 2,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "a8f1c759efc373321ca72afcf0efad14fbbdd475d257b21e4ec888e7c7ca68bc",
+      "tag": "XB3-RTL-ECC-09"
+    },
+    {
+      "answer_sha256": "7c3aab561f05e2a4eef6016af3736da62dc98dc027553dd5be3f5e49668de53b",
+      "edit": {
+        "field": "fix",
+        "kind": "operator",
+        "new": "|",
+        "offset": 3,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "71c026f3aa45b491a690dcc35e0bb697e23e46433cc376b817b43bce621b6f1d",
+      "tag": "XB3-RTL-ECC-10"
+    },
+    {
+      "answer_sha256": "8c0ae5e59a4aa93d2a5b52aa88e80d8fa3dfdf2d756868d1b78dbf6cedf0f921",
+      "edit": {
+        "field": "badword",
+        "kind": "operator",
+        "new": "&",
+        "offset": 9,
+        "old": "|"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "1d4c08f4931c411891777c0e1ad222f0e7511183db516ba1608623949dc75d6b",
+      "tag": "XB3-RTL-ECC-11"
+    },
+    {
+      "answer_sha256": "04524aa2851cd2ed30ba69a553c3389aeac4f8344c8c6cb9a945445d379c6eb8",
+      "edit": {
+        "field": "commit",
+        "kind": "operator",
+        "new": "",
+        "offset": 20,
+        "old": "!"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 31,
+      "rtl_sha256": "696755783082735c08887ca40dc93a0ce09c3e23a3caa4cf151f8c3e518cc21d",
+      "tag": "XB3-RTL-ECC-12"
+    },
+    {
+      "answer_sha256": "b4c45991e4e95394fd90adece6d9e09f1be77271365ea1cc85a1c1fd8cdfe330",
+      "edit": {
+        "field": "scrub",
+        "kind": "operator",
+        "new": "|",
+        "offset": 6,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "2f765fbfc531d47b965404c71c116e8814409c6a5c23fd945fe0b230bc32bf78",
+      "tag": "XB3-RTL-ECC-13"
+    },
+    {
+      "answer_sha256": "ec7a2618334a13680dca0f019935c8c95c1bacceb6a99178d4bf007d05565929",
+      "edit": {
+        "field": "poison",
+        "kind": "operator",
+        "new": "|",
+        "offset": 10,
+        "old": "&"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "9d6e369f5942426481e1195efdd84eeb4a4426e0282f074147f4cc8b631413b5",
+      "tag": "XB3-RTL-ECC-14"
+    },
+    {
+      "answer_sha256": "255f55eb6d4145b279fe9d006bc7d874e064a015a8324f2ba816a24c1888f177",
+      "edit": {
+        "field": "p1",
+        "kind": "operator",
+        "new": "&",
+        "offset": 5,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "2e1c95f8f26127ceec54a3684a697f439cac1f1a5297ba7cf1e0024e513405df",
+      "tag": "XB3-RTL-ECC-15"
+    },
+    {
+      "answer_sha256": "5b6ede3265c6b8e218bf83fdc94d396dfafa4b7f87b6aa37ab17f4da1d6f3705",
+      "edit": {
+        "field": "p2",
+        "kind": "operator",
+        "new": "|",
+        "offset": 5,
+        "old": "^"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 32,
+      "rtl_sha256": "8f7224218d269072095f4f4c3fd3ddfe7e3d6294ccaf17e5e898d9f61d5a3ec4",
+      "tag": "XB3-RTL-ECC-16"
+    },
+    {
+      "answer_sha256": "41fbd92455d51f7d54cba9b7349e34a3238782fa68f19d0b291d4661eb025007",
+      "edit": {
+        "condition": "!nz&odd&rd&protect&anyw",
+        "field": "fix",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 39,
+      "rtl_sha256": "2cdf60a3c81baaec83c30640e65b59420e64d951ec4ac63bae9403a7a042b88d",
+      "tag": "XB3-RTL-ECC-17"
+    },
+    {
+      "answer_sha256": "f6a90c5689c99dfc732fa1e4fc79ae9880ec5773f00d481cb8bcbcf8c24e7cca",
+      "edit": {
+        "condition": "badword&full&high&!rd",
+        "field": "commit",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 38,
+      "rtl_sha256": "04cd3cd1d84c54dfb31bbac00387d22d612527ac128eec79735e5b98e0ac6428",
+      "tag": "XB3-RTL-ECC-18"
+    },
+    {
+      "answer_sha256": "d0a2c0c539f8e4999a329c5b617184013ba90601583ef3e84b1237b8804e1391",
+      "edit": {
+        "condition": "!anyw&!nz&odd",
+        "field": "scrub",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 38,
+      "rtl_sha256": "2714384e619378068becc1c63852cb4ace1f51faf5153d422e667f8680d7c46b",
+      "tag": "XB3-RTL-ECC-19"
+    },
+    {
+      "answer_sha256": "95359030bdedab7663c83a65b6b009054e85acbfb631e1cffa898a44483c8271",
+      "edit": {
+        "condition": "high&odd&protect&!anyw",
+        "field": "poison",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-ECC",
+      "operations": 38,
+      "rtl_sha256": "16dc94d13e4676223130f6e2ebebea3972866e29fa33e1d5e9d99f7a4330cd9c",
+      "tag": "XB3-RTL-ECC-20"
+    },
+    {
+      "answer_sha256": "91a23296694742e4fa8992a4d560e77640c8574f79ea016e825547fb29c5c343",
+      "edit": {
+        "field": "launch",
+        "kind": "operator",
+        "new": "",
+        "offset": 9,
+        "old": "!"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 40,
+      "rtl_sha256": "88dbb1cbe187765d28c0edf5bc115cd39e6302e3abfa90716fd88ff0bdeeec74",
+      "tag": "XB3-RTL-NAND-01"
+    },
+    {
+      "answer_sha256": "d0f8584fb5c11cb0ee02537b6a84cc6677a0adff16b28a31b3eb2828f9d32caf",
+      "edit": {
+        "field": "denied",
+        "kind": "operator",
+        "new": "",
+        "offset": 12,
+        "old": "!"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 40,
+      "rtl_sha256": "10ddb25b46701428d2bca8aac0efb802be2ce780c5bd4a4f1f84e35d4e9551f8",
+      "tag": "XB3-RTL-NAND-02"
+    },
+    {
+      "answer_sha256": "a309825c05678201cab054cf1481e85308c65498a78d5373b2fda5049be7f0b8",
+      "edit": {
+        "field": "qualified",
+        "kind": "operator",
+        "new": "^",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "d33fb9a7d7681f6a8188afed1bb7a87b12ef848cb7962435c8b7c8db38870eb8",
+      "tag": "XB3-RTL-NAND-03"
+    },
+    {
+      "answer_sha256": "b99f432af971b0a31ece84094eca5b4be7e4f0cccf9a60e0963f55713cc08247",
+      "edit": {
+        "field": "ack",
+        "kind": "operator",
+        "new": "^",
+        "offset": 9,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "3e242ebe8ecc9b123396e467691eaa83114662143598a6decefc21cd75b449d4",
+      "tag": "XB3-RTL-NAND-04"
+    },
+    {
+      "answer_sha256": "a13f2cd67065823aa0b4ecdd15d9c0c3e5e2c8bf7eaa0569ad721e02c2eb15f3",
+      "edit": {
+        "field": "expire",
+        "kind": "operator",
+        "new": "|",
+        "offset": 27,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "a59eca25c6092e3fd520251de14b3238149cd3c97435ff04da2bed2ad29d577e",
+      "tag": "XB3-RTL-NAND-05"
+    },
+    {
+      "answer_sha256": "18580b27dab93a6b8b76dae57f0f3630fda131251360a7760e220ed91b6ae83b",
+      "edit": {
+        "field": "retry",
+        "kind": "operator",
+        "new": "&",
+        "offset": 28,
+        "old": "|"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "55cfd977790ae1d95f20874ff4216c76ba3cf3cb597ae849112a4da41bdf2635",
+      "tag": "XB3-RTL-NAND-06"
+    },
+    {
+      "answer_sha256": "267ea5c75bba8d2dcff6422eb4138643c4e7054e8b5a74d73c08c96842eb9941",
+      "edit": {
+        "field": "fail",
+        "kind": "operator",
+        "new": "^",
+        "offset": 22,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "25cc07d4c47b4ad46093efe974cc19bbb0049eab1d8077ec064f15bcec8a8d5b",
+      "tag": "XB3-RTL-NAND-07"
+    },
+    {
+      "answer_sha256": "549dbb4cd654309f580d7a5c3a5bb8c8973d8e6158ee13219cbb20409cbc0a0c",
+      "edit": {
+        "field": "launch",
+        "kind": "operator",
+        "new": "^",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "370ddb065cd5a95ec056ee1d1145bdf49d72184747cc0de5184fbe2a1a3d6e4c",
+      "tag": "XB3-RTL-NAND-08"
+    },
+    {
+      "answer_sha256": "21f935dd40ef3e6161ba6bf123160e05e559260e4f87493e816367f95790b187",
+      "edit": {
+        "field": "denied",
+        "kind": "operator",
+        "new": "|",
+        "offset": 11,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "23555fb28a09fc986db009f305da5c2a88472fd63c1eac9194c2e0184b9554a7",
+      "tag": "XB3-RTL-NAND-09"
+    },
+    {
+      "answer_sha256": "f63b43c3acbd7bb61ae96cc6cbd1007afc0fcf86a78c0c97ba377c4c29d76b3e",
+      "edit": {
+        "field": "qualified",
+        "kind": "operator",
+        "new": "|",
+        "offset": 2,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "b6d359f02dcccd0e062166cf6ca23ebd67c0d14ab61459352c43f4922e8f5f97",
+      "tag": "XB3-RTL-NAND-10"
+    },
+    {
+      "answer_sha256": "bf9e0445cf6948800a85c0e06338cfedd295ee4f7b39e4a2f74a8861de7debf3",
+      "edit": {
+        "field": "ack",
+        "kind": "operator",
+        "new": "^",
+        "offset": 16,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "c9e3af1dcc0f391d2d8119fd72d48d0780b9c2c6c3d7c3728c3d006e43106227",
+      "tag": "XB3-RTL-NAND-11"
+    },
+    {
+      "answer_sha256": "bb278cf456838af5af2315f03993718be7e00794d488e350766eb6a8efa44c8b",
+      "edit": {
+        "field": "expire",
+        "kind": "operator",
+        "new": "^",
+        "offset": 5,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "6586bcacf21920e6672c8370af07a51a6390722a5d15d34a8057a3d3db98eabc",
+      "tag": "XB3-RTL-NAND-12"
+    },
+    {
+      "answer_sha256": "4e010fec9164c63529f25e6a1b38ed1b91313efd7cd9983eba46c8cda0cfbd7f",
+      "edit": {
+        "field": "retry",
+        "kind": "operator",
+        "new": "|",
+        "offset": 20,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "2fce1c37f080d33521476ddb7797369526c0811489874fd6e666625dba9b4448",
+      "tag": "XB3-RTL-NAND-13"
+    },
+    {
+      "answer_sha256": "e36850dfd8df5d2414f7b1e2a0c9d2ce3a31fa70eaa3fb76c4dc70f941604d07",
+      "edit": {
+        "field": "fail",
+        "kind": "operator",
+        "new": "|",
+        "offset": 6,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "505507ab149a57396de1a4270361f7776f3d60343ba40cdea4d89ffffb1138fc",
+      "tag": "XB3-RTL-NAND-14"
+    },
+    {
+      "answer_sha256": "b78f2027443f8ac200669aa4a4913137e7c7783f2bbed6189b9f673bd090caa8",
+      "edit": {
+        "field": "launch",
+        "kind": "operator",
+        "new": "^",
+        "offset": 12,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "a17f92a9d553085b0c3441f48cb210fea56fa0f73613340b134405d7a8ea076a",
+      "tag": "XB3-RTL-NAND-15"
+    },
+    {
+      "answer_sha256": "d0eedd936342d1b684f8586c562820d2003b50e802018ae47d5603532ade80a5",
+      "edit": {
+        "field": "denied",
+        "kind": "operator",
+        "new": "^",
+        "offset": 4,
+        "old": "&"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 41,
+      "rtl_sha256": "0a72f18c45050a710d3eb4aa20978726723547c1370933b34cf4ff54742364b3",
+      "tag": "XB3-RTL-NAND-16"
+    },
+    {
+      "answer_sha256": "660a3c24de1781f6f018ba2d0cca1b612d43cd0bbad6a9798e580c8e0715ce06",
+      "edit": {
+        "condition": "limit&wp&hi1&sv",
+        "field": "ack",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 46,
+      "rtl_sha256": "2e0eba00a9ce2128313c04b4efc4ee26177e751655b8b1ffbe0bac5d22d1ef70",
+      "tag": "XB3-RTL-NAND-17"
+    },
+    {
+      "answer_sha256": "76a79713ea46345f4a74a78ddba02f4f3ad762e3ec81ba802f48f9b0a0a620a3",
+      "edit": {
+        "condition": "lasttry&rb&sv&!wp",
+        "field": "expire",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 47,
+      "rtl_sha256": "b4aa0346e406bcbbae825038364e207dc2c7d5cb49ebc958ce7c11d7abca4b1a",
+      "tag": "XB3-RTL-NAND-18"
+    },
+    {
+      "answer_sha256": "f1aa1e86edcce94f2a7656592b1c3fcd48844fe672a9bc1769ea0e8389598ff8",
+      "edit": {
+        "condition": "req&rb&sv&sf&!limit",
+        "field": "retry",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 48,
+      "rtl_sha256": "42914d5620abae59f03072fbb846a57caee0ad5aa2f6d408fa2cf37fdc79f8d6",
+      "tag": "XB3-RTL-NAND-19"
+    },
+    {
+      "answer_sha256": "abcd23ab9a18e6a917d1bbe9ab3a13027a2d5522b47e2c22106a83c236184cfd",
+      "edit": {
+        "condition": "limit&cancel&highwait",
+        "field": "fail",
+        "kind": "guard"
+      },
+      "id": "XB3-RTL-NAND",
+      "operations": 45,
+      "rtl_sha256": "8a621f56f81742cbd456e9e5ffea162d8ebddbf0834f4f851965907eec441938",
+      "tag": "XB3-RTL-NAND-20"
+    }
+  ],
+  "freeze_sha256": "6c57ff546b7c937e5f18d4a74cb847ce298ebe143a97959842ece30b44ba9f63",
+  "producer_sha256": "ff0d5a5a2190f7a111a83bf247a6beffbf8c47f9049946ad3d9f4fe7cfc3e036",
+  "rtl_files": {
+    "dram.sv": "7d358e3537436b3bcde1df9c554ad08ac830200bfebf22c03a9e50c73e7f4b6e",
+    "ecc.sv": "18b01814af3e26eb876fdfa6399dd07f4469e00f9e28a3b5d56aac2910d01092",
+    "fifo.sv": "d70307fd5cdd4f1cd16143be5f9fd9922172db8bf1b173076081446a1706d010",
+    "nand.sv": "bd93492a23cbbd961da94c147e0e20b9995fabfeeb449d237c61e5a69d22b46b",
+    "suite.py": "074cd3e8a80d0de80052926cf2396f99e503499581079b19efae7f8eea3486b1"
+  },
+  "schema": 1
+}

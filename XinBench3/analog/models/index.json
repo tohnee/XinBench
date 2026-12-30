@@ -1,0 +1,42 @@
+{
+  "models/LICENSE": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/LICENSE",
+    "blob": "6fdf3ae073610a72eaffc5774c97d092b26a125c",
+    "sha256": "c69f58c01ba06780d2f90ada5d199b61482724723f1ee2f036e19fc14db1f3f9"
+  },
+  "models/APACHE-LICENSE-2.0.txt": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/APACHE-LICENSE-2.0.txt",
+    "blob": "2bb9ad240fa04c8cf706a4901c4807878e90c2dc",
+    "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+  },
+  "models/ff_NMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ff/NMOS_VTG.inc",
+    "blob": "bdb3e16519a66aad5f9f5624187a0c0d7c28dd00",
+    "sha256": "a65b3b53f062fcbf29ae2ce3775c7871f7bd37bbbb5766487833cb06eeb82580"
+  },
+  "models/ff_PMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ff/PMOS_VTG.inc",
+    "blob": "3ec27aca51d508993404480530461e06885d7e92",
+    "sha256": "72d1223a4ecb4ab8c66687eb9d2a248d9b1c8753b237a01e24edf9ccd32daad6"
+  },
+  "models/nom_NMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/NMOS_VTG.inc",
+    "blob": "72a1e072ccbf034af4111ce11b45042ce5d3a15d",
+    "sha256": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197"
+  },
+  "models/nom_PMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/PMOS_VTG.inc",
+    "blob": "420ccf155efaa10427ffa357e8226a010d84b0bc",
+    "sha256": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1"
+  },
+  "models/ss_NMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ss/NMOS_VTG.inc",
+    "blob": "73b0e36b8ae0aa6288addf54c0da386bf3702fea",
+    "sha256": "ff8ed69bf40da2e87ae27fc671838b6bb9dd2e7ea6f9307ec678c6d5f294a97c"
+  },
+  "models/ss_PMOS_VTG.inc": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ss/PMOS_VTG.inc",
+    "blob": "43fa96c71fcc15bd0bd11c634e75d1c3fef4e6b7",
+    "sha256": "29eba16e9e2900ebe2b397f0852e57da93eeacfde7a2d9fa6e35dc7edb9331a5"
+  }
+}

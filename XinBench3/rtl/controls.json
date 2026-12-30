@@ -1,0 +1,541 @@
+{
+  "model_requests": 0,
+  "schema": 1,
+  "source_sha256": {
+    "dram.sv": "7d358e3537436b3bcde1df9c554ad08ac830200bfebf22c03a9e50c73e7f4b6e",
+    "ecc.sv": "18b01814af3e26eb876fdfa6399dd07f4469e00f9e28a3b5d56aac2910d01092",
+    "fifo.sv": "d70307fd5cdd4f1cd16143be5f9fd9922172db8bf1b173076081446a1706d010",
+    "nand.sv": "bd93492a23cbbd961da94c147e0e20b9995fabfeeb449d237c61e5a69d22b46b",
+    "suite.py": "074cd3e8a80d0de80052926cf2396f99e503499581079b19efae7f8eea3486b1",
+    "validate.py": "5dbf5e861b21afcf40b0fcaaaf37128fce9c0211ba94e064ded229e3892d1d9a"
+  },
+  "tasks": {
+    "XB3-RTL-DRAM": {
+      "controls": {
+        "bad": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 1061,
+              "episodes": 18,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "f8fd012189b22619c6a14d4a8b40876492b5fd1cb47d829a58998996dd359e84",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 1610
+            },
+            "passed": false,
+            "score": 31.7784
+          },
+          "public": {
+            "feedback": "首个错误样本 8（从 0 开始）。x=0x0，due=4,locks=[0, 0],rows=[None, None],lastw=0,turn=0,rr=0。y 期望 0x84，得到 0x4。",
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 31,
+              "episodes": 2,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "f8fd012189b22619c6a14d4a8b40876492b5fd1cb47d829a58998996dd359e84",
+              "synthesis_run": false,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 111
+            },
+            "passed": false,
+            "score": 17.4648
+          }
+        },
+        "gold": {
+          "final": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2671,
+              "episodes": 18,
+              "flip_flops": 19,
+              "generic_cells": 187,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "8b25eb8ded23e9c0554d393f088a13c40510721c5067e9100883a1925afd8e4b",
+              "synthesis_run": true,
+              "useful_events": 690,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 142,
+              "episodes": 2,
+              "flip_flops": 19,
+              "generic_cells": 187,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 51,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "8b25eb8ded23e9c0554d393f088a13c40510721c5067e9100883a1925afd8e4b",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        },
+        "rare": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2671,
+              "cycles_match": 2618,
+              "episodes": 18,
+              "operations": 57,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "052c7b820bf4ded613b6a446a332058a00aaedb4750bbcd665479df9e9770a8a",
+              "synthesis_run": false,
+              "vector_sha256": "62e0367d02333a868cf1d0371b8da19ae91a00d709e67b6aad6e1ebfb689ab68",
+              "wrong": 53
+            },
+            "passed": false,
+            "score": 78.4126
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 142,
+              "cycles_match": 142,
+              "episodes": 2,
+              "flip_flops": 19,
+              "generic_cells": 193,
+              "latches": 0,
+              "max_cells": 210,
+              "operations": 57,
+              "operations_limit": 68,
+              "public_cycles": 142,
+              "rtl_sha256": "052c7b820bf4ded613b6a446a332058a00aaedb4750bbcd665479df9e9770a8a",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "16dec9b4b70f3ff52f62be3e50aac5e6b0cf50722eb47f4edae56eddadf09f8a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        }
+      },
+      "prompt_sha256": "68f3d74d04eea04736921558b22aee52c1caa831e08f6c7d885a8fe1172cd03e"
+    },
+    "XB3-RTL-ECC": {
+      "controls": {
+        "bad": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 1651,
+              "episodes": 104,
+              "operations": 30,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "c2fa1113faee3006147ec29dffab58c52e01d1ad840d8c14af7b125634ceb5ad",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 411
+            },
+            "passed": false,
+            "score": 64.0543
+          },
+          "public": {
+            "feedback": "首个错误样本 1（从 0 开始）。x=0x1200004，raw=0958,syndrome=3,odd=1。y 期望 0x2136958，得到 0x253695c。",
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 58,
+              "episodes": 2,
+              "operations": 30,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "c2fa1113faee3006147ec29dffab58c52e01d1ad840d8c14af7b125634ceb5ad",
+              "synthesis_run": false,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 32
+            },
+            "passed": false,
+            "score": 51.5556
+          }
+        },
+        "gold": {
+          "final": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 2062,
+              "episodes": 104,
+              "flip_flops": 52,
+              "generic_cells": 316,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "7a7a7a2cbb84031512ad17fd248595a7b1ea03280a453c66b67ea7cb0265a521",
+              "synthesis_run": true,
+              "useful_events": 851,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 316,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 32,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "7a7a7a2cbb84031512ad17fd248595a7b1ea03280a453c66b67ea7cb0265a521",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        },
+        "rare": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2062,
+              "cycles_match": 2058,
+              "episodes": 104,
+              "operations": 37,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "876f508d818d7d5d3f48b9bcbfdc0dccdfca1e90dad98ec2f3863a7d27989bf5",
+              "synthesis_run": false,
+              "vector_sha256": "0eaa010ad53af26313ea6747e7a43025b79686f5ea1f613217f5894abd5f9b25",
+              "wrong": 4
+            },
+            "passed": false,
+            "score": 79.8448
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 90,
+              "cycles_match": 90,
+              "episodes": 2,
+              "flip_flops": 52,
+              "generic_cells": 321,
+              "latches": 0,
+              "max_cells": 332,
+              "operations": 37,
+              "operations_limit": 48,
+              "public_cycles": 90,
+              "rtl_sha256": "876f508d818d7d5d3f48b9bcbfdc0dccdfca1e90dad98ec2f3863a7d27989bf5",
+              "synthesis_run": true,
+              "useful_events": 29,
+              "vector_sha256": "b5110db8adceee0b521812c03f5f09d999302803804e08f4f22e7352db737f6a",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        }
+      },
+      "prompt_sha256": "6bbfa967645e8ab40eb77ebe8cdeefa6c59cbbf2b5e439bad372def64038f76b"
+    },
+    "XB3-RTL-FIFO": {
+      "controls": {
+        "bad": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 1322,
+              "episodes": 83,
+              "operations": 22,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "7967e0dce6654a43173f8f3db0e2b30dfe18871fae844b03efd0a1d198343d04",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 1303
+            },
+            "passed": false,
+            "score": 40.2895
+          },
+          "public": {
+            "feedback": "首个错误样本 50（从 0 开始）。x=0x46ed5，count=4,head=5,rr=0。y 期望 0x29484，得到 0xa9494。",
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 55,
+              "episodes": 2,
+              "operations": 22,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "7967e0dce6654a43173f8f3db0e2b30dfe18871fae844b03efd0a1d198343d04",
+              "synthesis_run": false,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 50
+            },
+            "passed": false,
+            "score": 41.9048
+          }
+        },
+        "gold": {
+          "final": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2625,
+              "episodes": 83,
+              "flip_flops": 77,
+              "generic_cells": 333,
+              "latches": 0,
+              "max_cells": 350,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "f2d053430b03ce3f621b4046e616239e0c0a22434ca4ea1d965e3d5a2c1d12a6",
+              "synthesis_run": true,
+              "useful_events": 1313,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 105,
+              "episodes": 2,
+              "flip_flops": 77,
+              "generic_cells": 333,
+              "latches": 0,
+              "max_cells": 350,
+              "operations": 26,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "f2d053430b03ce3f621b4046e616239e0c0a22434ca4ea1d965e3d5a2c1d12a6",
+              "synthesis_run": true,
+              "useful_events": 63,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        },
+        "rare": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 2625,
+              "cycles_match": 2446,
+              "episodes": 83,
+              "operations": 33,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "fb99919ab45f13b3ff44abcda1662140df60bb3284efc28fdd76b149811213ae",
+              "synthesis_run": false,
+              "vector_sha256": "56086ed3b0a6bef02a10972c0fecb6c81b4e2c878ed75143ba15cc7c44fa7da1",
+              "wrong": 179
+            },
+            "passed": false,
+            "score": 74.5448
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 105,
+              "cycles_match": 105,
+              "episodes": 2,
+              "flip_flops": 77,
+              "generic_cells": 340,
+              "latches": 0,
+              "max_cells": 350,
+              "operations": 33,
+              "operations_limit": 40,
+              "public_cycles": 105,
+              "rtl_sha256": "fb99919ab45f13b3ff44abcda1662140df60bb3284efc28fdd76b149811213ae",
+              "synthesis_run": true,
+              "useful_events": 63,
+              "vector_sha256": "58a8db64da33f43dc26a271c077ff40f4a8e56d80af98e98e38fa8d814c4fb03",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        }
+      },
+      "prompt_sha256": "bef8b9e0965913a57f50006d4d4846e754b2d390fce80274e50642bf24af190b"
+    },
+    "XB3-RTL-NAND": {
+      "controls": {
+        "bad": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 4044,
+              "episodes": 525,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a473dd8061876b2a79e830cf698487bb87a4742dbb5e573b99d011248ec330bf",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 1459
+            },
+            "passed": false,
+            "score": 58.7898
+          },
+          "public": {
+            "feedback": "首个错误样本 3（从 0 开始）。x=0xc，st=2,attempt=0,age=2,hi1=0。y 期望 0x82，得到 0x1882。",
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 63,
+              "episodes": 2,
+              "operations": 40,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a473dd8061876b2a79e830cf698487bb87a4742dbb5e573b99d011248ec330bf",
+              "synthesis_run": false,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 52
+            },
+            "passed": false,
+            "score": 43.8261
+          }
+        },
+        "gold": {
+          "final": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5503,
+              "episodes": 525,
+              "flip_flops": 9,
+              "generic_cells": 84,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a457cf88eedef26f1f90ce2e11b3918bb9f4e7c86304e196c21916b68b2820b2",
+              "synthesis_run": true,
+              "useful_events": 48,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 115,
+              "episodes": 2,
+              "flip_flops": 9,
+              "generic_cells": 84,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 41,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "a457cf88eedef26f1f90ce2e11b3918bb9f4e7c86304e196c21916b68b2820b2",
+              "synthesis_run": true,
+              "useful_events": 4,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        },
+        "rare": {
+          "final": {
+            "feedback": "最终轨迹不匹配，隐藏样本不披露。",
+            "metrics": {
+              "cycles": 5503,
+              "cycles_match": 5485,
+              "episodes": 525,
+              "operations": 47,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "c65c0282134dfcd606b538ffdbc4e1cbb839ab22886e93098317164b2bfc3410",
+              "synthesis_run": false,
+              "vector_sha256": "24e92fccd323560ebfa3c96186bb66cec5f2d376e097892916ba311e38bad228",
+              "wrong": 18
+            },
+            "passed": false,
+            "score": 79.7383
+          },
+          "public": {
+            "feedback": "全部向量与综合结构通过。",
+            "metrics": {
+              "cycles": 115,
+              "cycles_match": 115,
+              "episodes": 2,
+              "flip_flops": 9,
+              "generic_cells": 90,
+              "latches": 0,
+              "max_cells": 100,
+              "operations": 47,
+              "operations_limit": 50,
+              "public_cycles": 115,
+              "rtl_sha256": "c65c0282134dfcd606b538ffdbc4e1cbb839ab22886e93098317164b2bfc3410",
+              "synthesis_run": true,
+              "useful_events": 4,
+              "vector_sha256": "fe2c564bee12e4ef711eee3a2a3e77a84590be1e74e6a12cbc63f34693c25dea",
+              "wrong": 0
+            },
+            "passed": true,
+            "score": 100
+          }
+        }
+      },
+      "prompt_sha256": "faffc4bf000d5ccb8a0df77f7f254d0c86c50f3dfbe399a99276784c2486389f"
+    }
+  },
+  "tools": {
+    "iverilog": {
+      "sha256": "9ef7463c91ae7045fe1a1f93e9a9a57c37bde96b9501ed962e4acad5a923011a",
+      "version": "Icarus Verilog version 13.0 (stable) (v13_0)"
+    },
+    "vvp": {
+      "sha256": "b5887b691e5ddacedeb05719e07803b853a8ed98328f540f066179021ec20e6d",
+      "version": "Icarus Verilog runtime version 13.0 (stable) (v13_0)"
+    },
+    "yosys": {
+      "binary_sha256": "2943ccfd0499639a70ff04c89867793eb653fa0a190b8142418a4b4e51bc8c6d",
+      "sha256": "8a6175ee88d6412c3d792c47d0750b8707a8e12cc2222c1322546d47cd85edb9",
+      "version": "Yosys 0.70+286 (git sha1 63eecf3dd, Release, Clang /usr/local/osxcross/target/bin/aarch64-apple-darwin25.5-clang++ 21.1.8)"
+    }
+  }
+}

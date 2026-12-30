@@ -1,0 +1,13 @@
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+******
+
+platform=macOS-26.5.1-arm64-arm-64bit
+python=3.11.7
+ngspice_sha256=5845b18cd68781daf9c7bd5bbce6b1b3e212eafe58f98861199dca2cba8e2511

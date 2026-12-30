@@ -1,0 +1,1 @@
+{"area":32,"arrival":4,"cells":{"XOR":32},"fanout":2,"limits":{"area":34,"arrival":4,"fanout":2,"toggles":3450},"output_arrival":[4,4,4,4,4,4,4,4],"over":{},"rtl_sha256":"6386a73c530253e4021f2b9898a3bd59520e06ce06ed528f937ad4ba3e2dbe3f","stimulus_sha256":"2250fda5b05cc0f3e17cc8c046ebc87d772206087f8071244cbe9c0f50f0b059","toggles":3318,"vectors":922,"wrong":0}
