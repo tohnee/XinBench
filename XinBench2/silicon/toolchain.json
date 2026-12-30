@@ -1,0 +1,84 @@
+{
+  "binaries": {
+    "bin/openroad": {
+      "bytes": 114364112,
+      "path": "dram-bench/vault/v20/eda/openroad_bin/openroad",
+      "sha256": "9c30e282e4b4779da4a76096de696c248b0471f6f4e1dfa1ba0cc31d5a58ee02"
+    },
+    "iverilog-v13/bin/iverilog": {
+      "bytes": 94968,
+      "path": "tmp/tools7/icarus-verilog/13.0/bin/iverilog",
+      "sha256": "9ef7463c91ae7045fe1a1f93e9a9a57c37bde96b9501ed962e4acad5a923011a"
+    },
+    "iverilog-v13/bin/vvp": {
+      "bytes": 1237120,
+      "path": "tmp/tools7/icarus-verilog/13.0/bin/vvp",
+      "sha256": "b5887b691e5ddacedeb05719e07803b853a8ed98328f540f066179021ec20e6d"
+    },
+    "oss-cad-suite/bin/iverilog": {
+      "bytes": 382,
+      "path": "dram-bench/vault/v20/oss-cad-suite/bin/iverilog",
+      "sha256": "8de905f21f15a875807196b7bd7a29dfc6f5250aa90696e40850370da1677ffd"
+    },
+    "oss-cad-suite/bin/vvp": {
+      "bytes": 414,
+      "path": "dram-bench/vault/v20/oss-cad-suite/bin/vvp",
+      "sha256": "0be7cf5374b78d3e8c8044338b3a2b4998f66c07cf8f6075e623b1e0001f596d"
+    },
+    "oss-cad-suite/bin/yosys": {
+      "bytes": 116,
+      "path": "dram-bench/vault/v20/isolated-tools/external-abc/oss-cad-suite/bin/yosys",
+      "sha256": "aaf484c8f185a191c35e1df62a8e512dd902fde1f8f1b8a881383d814a3565f5"
+    },
+    "oss-cad-suite/bin/yosys-abc": {
+      "bytes": 120,
+      "path": "dram-bench/vault/v20/isolated-tools/external-abc/oss-cad-suite/bin/yosys-abc",
+      "sha256": "4398e215ee15fc72573a241dd5549fc7ab970caede65da1811d5844c567f4a4e"
+    },
+    "oss-cad-suite/libexec/yosys": {
+      "bytes": 25908624,
+      "path": "dram-bench/vault/v20/oss-cad-suite/libexec/yosys",
+      "sha256": "2943ccfd0499639a70ff04c89867793eb653fa0a190b8142418a4b4e51bc8c6d"
+    },
+    "oss-cad-suite/libexec/yosys-abc": {
+      "bytes": 22900992,
+      "path": "dram-bench/vault/v20/oss-cad-suite/libexec/yosys-abc",
+      "sha256": "8446a3909c83c88ce0c6c2a3b01dc2e5e0d5fbdb7861a998e6245a71229c2d30"
+    },
+    "verilator-v5.038/bin/verilator": {
+      "bytes": 27030,
+      "path": "dram-bench/vault/v20/isolated-tools/private-tmp/verilator-v5.038/share/verilator/bin/verilator",
+      "sha256": "d63cbbaf4090eb558c24ec459477ca9d00edec93b7f01bf239d44f326becc0f3"
+    },
+    "verilator-v5.038/bin/verilator_bin": {
+      "bytes": 12311696,
+      "path": "dram-bench/vault/v20/isolated-tools/private-tmp/verilator-v5.038/share/verilator/bin/verilator_bin",
+      "sha256": "6b4b71647373abab405573956fa293131e005d4c2bdf694382c52fb982c2c7b8"
+    }
+  },
+  "cpu_env": {
+    "MAKEFLAGS": "-j1",
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1
+  },
+  "guest": {
+    "scope": "OpenROAD only, QEMU x86_64 on arm64, no simultaneous connection to model endpoints",
+    "version": "26Q2-1164-g08f67ee5ec"
+  },
+  "machine": "arm64",
+  "macos": "26.5.1",
+  "platform": "Darwin",
+  "python": "3.12.1",
+  "upstream_runtime": {
+    "tools/external_run/dram.py": "6a14b02a7a5096fe36ce1f9d02706f9b8d6e81bccff9c3d4bed7485119e9679b",
+    "tools/external_run/engine.py": "4dfa575e62185ce762fece6dcf63095d44ebe5428135d20f9c29fd8db6b78293",
+    "tools/external_run/guard.py": "4c0eab004c4da1833a76a6466d99840bf3c4b05c89f547ef2bf60533209fa4ea",
+    "tools/external_run/physical.py": "8d4c61b6c1a559017a6d5f7e9dc27aaff2cc6a096656dec8689e4c8c392979b0",
+    "tools/external_run/runtime_check.py": "de055d996b43ef949250bcc562f707d0f18c2c0698934a83ba83661d8dbb64cf",
+    "tools/external_run/workspace.py": "dbecdd234c30c872d369a5bb52c71eac904d7a4f7d40032a6f4023ef6f765bef",
+    "tools/v20/native.py": "057d71f87a36ab8ae1a9de3a192ca7811d21cb73ec4d0635add8e78ce38e194b",
+    "tools/v20/panel.py": "1cca17dc37d14e1a84c50cccf28956a55fdccd46b5c6cd427ce3be16f04599ca",
+    "tools/v20/source.py": "d3ec000e38be7f736891e2a981e4d70938f297026e1b443d61fe508c59c71748"
+  }
+}

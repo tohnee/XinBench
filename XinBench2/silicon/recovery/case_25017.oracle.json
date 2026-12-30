@@ -1,0 +1,36 @@
+{
+  "backend": "native",
+  "controls": {
+    "starter": {
+      "path": "records/case_25017/original.recovery.starter.json",
+      "sha256": "d1549839efb39cf814ee589463aa79c8b73c75c6bb63b70c195ea372753c4bde"
+    }
+  },
+  "id": "case_25017",
+  "input_sha256": "6df3ae83602cd47fe3d0aa1b62d49821d9a845ec4f38575ca1db208ef2f7257d",
+  "loadavg": [
+    172.111328125,
+    213.91796875,
+    319.47607421875
+  ],
+  "original_runner": {
+    "path": "replay.py",
+    "sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49"
+  },
+  "outer_seconds": 1200,
+  "prior_timeout": {
+    "path": "records/case_25017/original.native.starter.json",
+    "sha256": "51dcf83875d43bca43fbb6037cf9daedfc7060044844cf63c26d51e898d7af2d"
+  },
+  "profile": "original",
+  "recovery_runner": {
+    "path": "recovery.py",
+    "sha256": "efaa5da80892a9068d116d62c9aeab659aa5d3d2dbf9110f712ac8b179981fcd"
+  },
+  "role": "oracle",
+  "started": "2026-12-30T07:48:25+08:00",
+  "toolchain": {
+    "path": "toolchain.json",
+    "sha256": "7d260c10b446df763c0aeec317fd48bbfb92715a2dfd65b219bb01fc0d6e8186"
+  }
+}

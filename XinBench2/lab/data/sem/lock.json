@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-12-29T22:53:36.169581+00:00",
+  "digest": "97f70b428c1e670da61a5735cc53ba072d23d8656b17a8d74ff23d0923d337da",
+  "binding": {
+    "stage": "sem",
+    "model": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "extension": {
+      "protocol.py": "06a12660741db03b277c345572b5041b9fbf85f55b5b725f5b53efb8e2f75b05",
+      "run.py": "a53666729efb0741645fd4257519ec5846fa417cd3c830d1f932f5c3d4c395ae"
+    },
+    "key": "d5c4b1537db54f32f3cc3b2b4256f0a892871ff4845d14fc8eaefbaa0644163f",
+    "public": "f38633be06a72c8394ec3d8b044583801072905fda10db3f3c73df601ff1c376",
+    "ids": [
+      "XB2-PIXEL-01",
+      "XB2-PIXEL-02",
+      "XB2-PIXEL-03",
+      "XB2-PIXEL-04",
+      "XB2-PIXEL-05",
+      "XB2-PIXEL-06"
+    ]
+  }
+}

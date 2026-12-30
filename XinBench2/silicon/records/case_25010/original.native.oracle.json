@@ -1,0 +1,64 @@
+{
+  "answer_sha256": "898f7d89c4e6b1144bd1e47706436a70fd33709aa7f86d5d06df58536962c179",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 7,
+  "edits_sha256": "e8adb0a68e9b7896744e3ddadec4e24583e04a260f4b9a7d26bff1f64b921437",
+  "exit": 0,
+  "finished": "2026-12-30T06:23:02+08:00",
+  "grader_passed": true,
+  "grader_sha256": "379afa805b4d8296e56cbb625d9abe4c26ba92ad519872d97ce7d1818d07efdf",
+  "harness_sha256": "f499fd6088ecd9642fc2b6f2e8a54d39d399b229c4857b0eda86e1f4916d0587",
+  "id": "case_25010",
+  "input_sha256": "4115dcca4750922921024995a1e289dbd90fb8a2d275fb7cfe5a2a86913dfe47",
+  "log_sha256": "c747212ce3c290854fc513820ddcd4ea60ce3cb0d7c69ac75c23feb0ca91b45d",
+  "original_grader_sha256": "379afa805b4d8296e56cbb625d9abe4c26ba92ad519872d97ce7d1818d07efdf",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "f39dbd37fac84aa04ca1e706c9a6c358f3de7e2d37bac02d19f76560002e116c",
+  "receipt_sha256": "51b3c41b609e37d2b542adf05b713f473e465ee4ee4d5453231818651b4dff9a",
+  "reward": {
+    "reward": 1.0,
+    "score": 1.0,
+    "seed_results": [
+      {
+        "detail": "All RTL, synthesis, PDN, GRT (ovf=0, wl=1402348um), and post-GRT STA (WNS=0.0000ns, hold=0.3046ns) checks passed",
+        "metrics": {
+          "grt_overflow": 0,
+          "grt_wirelength_um": 1402348.0,
+          "hold_slack_ns": 0.3046,
+          "setup_slack_ns": 0.9665,
+          "tns_ns": 0.0,
+          "wns_ns": 0.0
+        },
+        "stage": "physical",
+        "verdict": "PASS"
+      },
+      {
+        "detail": "RTL functional simulation, SDC/floorplan checks, and synthesis passed for seed=202",
+        "metrics": {
+          "pnr_skipped": true,
+          "sram_macros": 6
+        },
+        "stage": "functional",
+        "verdict": "PASS"
+      }
+    ],
+    "task_id": "case_25010",
+    "verdict": "PASS"
+  },
+  "reward_sha256": "73f765018c351c1aed5cd9e5d061c566d0ecbecb6f0c6a9e9d0664099ea396f2",
+  "role": "oracle",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 290.119,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25010/receipt.json",
+  "stage": "done",
+  "started": "2026-12-30T06:18:12+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "df78507e73707352193977e3e1cf08fae8731a2aa1d7187f4c1273bd2ecde682",
+  "timeouts": []
+}

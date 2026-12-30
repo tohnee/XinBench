@@ -1,0 +1,18 @@
+{
+  "6t": {
+    "url": "https://raw.githubusercontent.com/ShenShan123/OpenYield/05f34cdb6840a72201be6339323ebac77c876b2d/size_optimization/openyield_v2/datasets/train_6t.csv",
+    "sha256": "9112ac1c96e457dd2c3e2bd5e15132e4970dcf54df689a666cbbd3fc5f0b042b"
+  },
+  "10t": {
+    "url": "https://raw.githubusercontent.com/ShenShan123/OpenYield/05f34cdb6840a72201be6339323ebac77c876b2d/size_optimization/openyield_v2/datasets/train_10t.csv",
+    "sha256": "e20d7806062969cb0623964bab082631e8f73a1d7e41b9d7a690fd5186194b8b"
+  },
+  "bank_group_measurements": {
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/HBM-Power/4642c61f856cbd9d5d3f37d56214e5dbfa663703/data/bank_group_measurements.csv",
+    "sha256": "66683e3315de23fd0aff1ac21ce67d7623a568fe2fcd5d2538151b7063609070"
+  },
+  "bank_offset_measurements": {
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/HBM-Power/4642c61f856cbd9d5d3f37d56214e5dbfa663703/data/bank_offset_measurements.csv",
+    "sha256": "f335b045a9de46edb27d740df10b3d772beb3e0a8a6e572d40527e88724515b6"
+  }
+}

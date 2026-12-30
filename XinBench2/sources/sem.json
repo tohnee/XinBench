@@ -1,0 +1,26 @@
+{
+  "phase1_scores": {
+    "sha256": "514a7149368fe5b39fa3b22df4fe286ed5c850e473fe61328888d9cebd09d988",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/phase1_scores.csv"
+  },
+  "phase2_scores": {
+    "sha256": "b256b6fb6c417215abc1ca47fb272b32fd7caddb6cc76d3b369d37bd70656b8d",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/phase2_scores.csv"
+  },
+  "splits": {
+    "sha256": "99abdc96c08d4f5de7bf8392ac86e71f1fa356150c0dcf8745b286d029a45dee",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/splits.csv"
+  },
+  "phase3_measurements": {
+    "sha256": "3feeb2d8ed883be73551171f3f3164c83b78cfd022643d029101cede32a92b82",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/phase3_measurements.csv"
+  },
+  "phase4_predictions": {
+    "sha256": "48e7b03961bbb489d2d02e257ca196c23d16b8afdfa510a84ccfb0037e1bc5e9",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/phase4_predictions.csv"
+  },
+  "audit": {
+    "sha256": "ab504deab6dbafd510b8e317ebb096d5d56c0dc1c550920519cf741dc136856b",
+    "url": "https://raw.githubusercontent.com/JShi12/sem-wafer-defects/f47c564069af56c6e758c2927186cd904094222b/data/processed/audit.csv"
+  }
+}

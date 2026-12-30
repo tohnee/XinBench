@@ -1,0 +1,70 @@
+{
+  "id": "cvdp_copilot_sram_fd_0028",
+  "baseline": {
+    "build": 0,
+    "source_sha256": "80b80a210ad5762b8d5430d92b64d81ce7d1acc0bfffb7b29950c2723858ec68",
+    "cases": [
+      {
+        "fault": 0,
+        "rc": 0,
+        "log": "MON_RESULT cycles=505\n- test.sv:30: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 5us; walltime 0.001 s; speed 3.894 ms/s\n- Verilator: cpu 0.001 s on 1 threads; alloced 0 MB\n"
+      }
+    ]
+  },
+  "challenge": {
+    "build": 0,
+    "source_sha256": "8a53f3a1cbab6a671f3e220fc1fe7d42448261678f0fa0c120ea08366d630afa",
+    "cases": [
+      {
+        "fault": 0,
+        "rc": 0,
+        "log": "MON_RESULT cycles=505\n- test.sv:30: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 5us; walltime 0.019 s; speed 2.312 ms/s\n- Verilator: cpu 0.002 s on 1 threads; alloced 0 MB\n"
+      },
+      {
+        "fault": 1,
+        "rc": -6,
+        "log": "[45000] %Error: unit.sv:75: Assertion failed in test.dut.ap_a_read_first: Port A read-first failure: output differs from the previous memory contents\n%Error: unit.sv:75: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 2,
+        "rc": -6,
+        "log": "[45000] %Error: unit.sv:80: Assertion failed in test.dut.ap_b_read_first: Port B read-first failure: output differs from the previous memory contents\n%Error: unit.sv:80: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 3,
+        "rc": -6,
+        "log": "[15000] %Error: unit.sv:93: Assertion failed in test.dut.ap_chip_disabled: Chip disable failure: both read outputs must be zero\n%Error: unit.sv:93: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 4,
+        "rc": -6,
+        "log": "[15000] %Error: unit.sv:93: Assertion failed in test.dut.ap_chip_disabled: Chip disable failure: both read outputs must be zero\n%Error: unit.sv:93: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 5,
+        "rc": -6,
+        "log": "[25000] %Error: unit.sv:100: Assertion failed in test.dut.ap_a_output_hold: Port A read output changed while output enable was low\n%Error: unit.sv:100: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 6,
+        "rc": -6,
+        "log": "[25000] %Error: unit.sv:105: Assertion failed in test.dut.ap_b_output_hold: Port B read output changed while output enable was low\n%Error: unit.sv:105: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 7,
+        "rc": -6,
+        "log": "[25000] %Error: unit.sv:123: Assertion failed in test.dut.g_memory_assertions[0].ap_a_write: Port A write failure at memory address 0\n%Error: unit.sv:123: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 8,
+        "rc": -6,
+        "log": "[25000] %Error: unit.sv:129: Assertion failed in test.dut.g_memory_assertions[1].ap_b_write: Port B write failure at memory address 1\n%Error: unit.sv:129: Verilog $stop\nAborting...\n"
+      },
+      {
+        "fault": 9,
+        "rc": -6,
+        "log": "[45000] %Error: unit.sv:136: Assertion failed in test.dut.g_memory_assertions[0].ap_memory_hold: Memory address 0 changed without an enabled write\n%Error: unit.sv:136: Verilog $stop\nAborting...\n"
+      }
+    ]
+  }
+}

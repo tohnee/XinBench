@@ -1,0 +1,153 @@
+{
+  "cvdp_copilot_sram_fd_0024": {
+    "idle": {
+      "stage": "run",
+      "rc": 0,
+      "log": "u1.sv:18: $finish called at 20000 (1ps)\nMON cycles=2 disabled=2 idle=0 samewrite=0 a_write=0 b_write=0 same_rw=0 cross_same=0 cross_diff=0 opmask=0 read_after_write=0\n",
+      "observe": {
+        "cycles": 2,
+        "disabled": 2,
+        "idle": 0,
+        "samewrite": 0,
+        "a_write": 0,
+        "b_write": 0,
+        "same_rw": 0,
+        "cross_same": 0,
+        "cross_diff": 0,
+        "opmask": 0,
+        "read_after_write": 0
+      },
+      "all_bins": false
+    },
+    "driven": {
+      "stage": "run",
+      "rc": 0,
+      "log": "u1.sv:18: $finish called at 4500000 (1ps)\nMON cycles=450 disabled=2 idle=32 samewrite=0 a_write=65535 b_write=65535 same_rw=3 cross_same=3 cross_diff=3 opmask=65535 read_after_write=3\n",
+      "observe": {
+        "cycles": 450,
+        "disabled": 2,
+        "idle": 32,
+        "samewrite": 0,
+        "a_write": 65535,
+        "b_write": 65535,
+        "same_rw": 3,
+        "cross_same": 3,
+        "cross_diff": 3,
+        "opmask": 65535,
+        "read_after_write": 3
+      },
+      "all_bins": true
+    },
+    "submission": {
+      "stage": "run",
+      "rc": 0,
+      "log": "u1.sv:251: $finish called at 90300000 (1ps)\nMON cycles=9030 disabled=4098 idle=321 samewrite=0 a_write=65535 b_write=65535 same_rw=3 cross_same=3 cross_diff=3 opmask=65535 read_after_write=3\n",
+      "observe": {
+        "cycles": 9030,
+        "disabled": 4098,
+        "idle": 321,
+        "samewrite": 0,
+        "a_write": 65535,
+        "b_write": 65535,
+        "same_rw": 3,
+        "cross_same": 3,
+        "cross_diff": 3,
+        "opmask": 65535,
+        "read_after_write": 3
+      },
+      "all_bins": true
+    }
+  },
+  "cvdp_copilot_sram_fd_0026": {
+    "submission": [
+      {
+        "define": [],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": "and cross-port reads over all addresses\n\nTest 11: Concurrent read-first operations on both ports\n\nTest 12: Same-address read-first behavior in both directions\n\nTest 13: Simultaneous reads of the same address\n\nTest 14: Disabled writes preserve known memory contents\n\nAll tests completed successfully.\nChecked 128 clock cycles and 256 port outputs.\nu1.sv:145: $finish called at 1280000 (1ps)\n"
+      },
+      {
+        "define": [
+          "BUG_0=1"
+        ],
+        "stage": "run",
+        "rc": 1,
+        "mismatches": 30,
+        "tail": "_addr=f b_wdata=00\n       Time: 1246000  Scope: cvdp_sram_fd_tb\nERROR: u1.sv:93: Time=1256000 Cycle=126 Port B mismatch: expected=00 actual=ff ce=0 a_we=1 a_oe=1 a_addr=0 a_wdata=ff b_we=1 b_oe=1 b_addr=f b_wdata=00\n       Time: 1256000  Scope: cvdp_sram_fd_tb\nFATAL: u1.sv:141: \nSimulation failed with 30 output mismatches in 128 clock cycles.\n       Time: 1280000  Scope: cvdp_sram_fd_tb\n"
+      },
+      {
+        "define": [
+          "BUG_1=1"
+        ],
+        "stage": "run",
+        "rc": 1,
+        "mismatches": 16,
+        "tail": "_addr=f b_wdata=00\n       Time: 1246000  Scope: cvdp_sram_fd_tb\nERROR: u1.sv:85: Time=1256000 Cycle=126 Port A mismatch: expected=00 actual=ff ce=0 a_we=1 a_oe=1 a_addr=0 a_wdata=ff b_we=1 b_oe=1 b_addr=f b_wdata=00\n       Time: 1256000  Scope: cvdp_sram_fd_tb\nFATAL: u1.sv:141: \nSimulation failed with 16 output mismatches in 128 clock cycles.\n       Time: 1280000  Scope: cvdp_sram_fd_tb\n"
+      },
+      {
+        "define": [
+          "BUG_2=1"
+        ],
+        "stage": "run",
+        "rc": 1,
+        "mismatches": 134,
+        "tail": "addr=0 b_wdata=ff\n       Time: 1236000  Scope: cvdp_sram_fd_tb\nERROR: u1.sv:93: Time=1236000 Cycle=124 Port B mismatch: expected=ff actual=a5 ce=1 a_we=0 a_oe=0 a_addr=0 a_wdata=00 b_we=0 b_oe=0 b_addr=0 b_wdata=ff\n       Time: 1236000  Scope: cvdp_sram_fd_tb\nFATAL: u1.sv:141: \nSimulation failed with 134 output mismatches in 128 clock cycles.\n       Time: 1280000  Scope: cvdp_sram_fd_tb\n"
+      },
+      {
+        "define": [
+          "BUG_3=1"
+        ],
+        "stage": "run",
+        "rc": 1,
+        "mismatches": 118,
+        "tail": "addr=0 b_wdata=00\n       Time: 1266000  Scope: cvdp_sram_fd_tb\nERROR: u1.sv:85: Time=1276000 Cycle=128 Port A mismatch: expected=ff actual=00 ce=1 a_we=0 a_oe=1 a_addr=f a_wdata=ff b_we=0 b_oe=1 b_addr=0 b_wdata=00\n       Time: 1276000  Scope: cvdp_sram_fd_tb\nFATAL: u1.sv:141: \nSimulation failed with 118 output mismatches in 128 clock cycles.\n       Time: 1280000  Scope: cvdp_sram_fd_tb\n"
+      }
+    ],
+    "starter": [
+      {
+        "define": [],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": " Write on Port A with Read-first priority\n\nTest 5: Simultaneous operations on both ports (different addresses)\n\nTest 6: Simultaneous operations on both ports (same address)\n\nTest 7: Neither read nor write enabled (ce high)\n\nTest 8: Boundary Address Testing\n\nTest 9: Data Retention when ce is high and no operation\n\nAll tests completed successfully.\nu1.sv:83: $finish called at 935000 (1ps)\n"
+      },
+      {
+        "define": [
+          "BUG_0=1"
+        ],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": " Write on Port A with Read-first priority\n\nTest 5: Simultaneous operations on both ports (different addresses)\n\nTest 6: Simultaneous operations on both ports (same address)\n\nTest 7: Neither read nor write enabled (ce high)\n\nTest 8: Boundary Address Testing\n\nTest 9: Data Retention when ce is high and no operation\n\nAll tests completed successfully.\nu1.sv:83: $finish called at 935000 (1ps)\n"
+      },
+      {
+        "define": [
+          "BUG_1=1"
+        ],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": " Write on Port A with Read-first priority\n\nTest 5: Simultaneous operations on both ports (different addresses)\n\nTest 6: Simultaneous operations on both ports (same address)\n\nTest 7: Neither read nor write enabled (ce high)\n\nTest 8: Boundary Address Testing\n\nTest 9: Data Retention when ce is high and no operation\n\nAll tests completed successfully.\nu1.sv:83: $finish called at 935000 (1ps)\n"
+      },
+      {
+        "define": [
+          "BUG_2=1"
+        ],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": " Write on Port A with Read-first priority\n\nTest 5: Simultaneous operations on both ports (different addresses)\n\nTest 6: Simultaneous operations on both ports (same address)\n\nTest 7: Neither read nor write enabled (ce high)\n\nTest 8: Boundary Address Testing\n\nTest 9: Data Retention when ce is high and no operation\n\nAll tests completed successfully.\nu1.sv:83: $finish called at 935000 (1ps)\n"
+      },
+      {
+        "define": [
+          "BUG_3=1"
+        ],
+        "stage": "run",
+        "rc": 0,
+        "mismatches": 0,
+        "tail": " Write on Port A with Read-first priority\n\nTest 5: Simultaneous operations on both ports (different addresses)\n\nTest 6: Simultaneous operations on both ports (same address)\n\nTest 7: Neither read nor write enabled (ce high)\n\nTest 8: Boundary Address Testing\n\nTest 9: Data Retention when ce is high and no operation\n\nAll tests completed successfully.\nu1.sv:83: $finish called at 935000 (1ps)\n"
+      }
+    ]
+  }
+}

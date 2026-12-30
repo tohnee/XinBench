@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "83cec08a1ab5f678eed388e43ece77f22b198aecdea8e41e9f893636775992b5",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[3,102,108,473,118,138,203,159,187,8227,57,8903]",
+  "answer_sha256": "580b1e63d9a3dd65ab88c71ce86f4ed0fde929ea9e17251df9f3da4dd78f70d0",
+  "usage": {
+    "input_tokens": 17055,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 921,
+    "reasoning_output_tokens": 888
+  },
+  "status": "complete",
+  "id": "XB2-NAND-03",
+  "ticket": "fa26dd93f57d520c62e016db78b309640e6c9d7433cca0d3d988e87b9d51de4c",
+  "end": "2026-12-29T22:30:39.105067+00:00",
+  "seconds": 35.143,
+  "receipt_sha256": "693b3c6ef9e2b34570422c8fd49e826895f8796ccc72afe3c9600ac11d01aecc"
+}

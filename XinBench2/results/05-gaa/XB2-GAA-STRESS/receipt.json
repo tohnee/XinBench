@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "ba7b7bedeb4e2e54a8cf57e32d3c98a1edc025bba5b4dd77f3cd6d3a4e5ca476",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[8,12,14,17]",
+  "answer_sha256": "110d7ccf1484bb0d35cf8875889493086f2c8e05aa218977dcd0833214249229",
+  "usage": {
+    "input_tokens": 17002,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11591,
+    "reasoning_output_tokens": 11576
+  },
+  "status": "complete",
+  "id": "XB2-GAA-STRESS",
+  "ticket": "ce6267dbcdaecba323efd03d4d1538642c751ed8da198a88d91eb524f063c1f5",
+  "end": "2026-12-29T22:37:56.285423+00:00",
+  "seconds": 245.942,
+  "receipt_sha256": "8b8083f0a9829c88b7157344abb6c17b561fa25fb3b3f49807629b0f32c7c3be"
+}

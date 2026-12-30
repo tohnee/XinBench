@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "41199c5e400cfdadfd093b47b827f976f4f14ee69db9dd0bf1d0e61241dcf449",
+  "stderr_digest": "3e75d28a6681c31400a3f0fcb564c7613fd42796fb83294e4d53fea86bcbd401",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[13,384,430,34]",
+  "answer_sha256": "f6bc26e1f8c4c9952ee29fa792730e42d3b881fa0754f38353c018dff408a335",
+  "usage": {
+    "input_tokens": 17227,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2497,
+    "reasoning_output_tokens": 2482
+  },
+  "status": "complete",
+  "id": "XB2-PIXEL-05",
+  "ticket": "b91e58ee5eb3566ae37f56eec6013c1d41fad5b2b8ff105a0d7edddccb3ed088",
+  "end": "2026-12-29T22:56:12.882066+00:00",
+  "seconds": 77.485,
+  "receipt_sha256": "72e8feb7610720f2c2d1a06a88e7aa74332010d72cc955448e8c77104d9667ad"
+}

@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-29T22:26:41.963730+00:00",
+  "binding": {
+    "version": "XinBench-2.0",
+    "stage": "01-sram",
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "1a83cebefa2437baceecde355be127574c2d34090f7a8e2ce759740dd190eef1",
+    "private": "dc9a1efdd45de9a0657fec3925ebbc3250b503b3f03051622b5c80d788d92993",
+    "ids": [
+      "XB2-SRAM-6t-LIB",
+      "XB2-SRAM-6t-BLIND",
+      "XB2-SRAM-10t-LIB",
+      "XB2-SRAM-10t-BLIND"
+    ]
+  },
+  "digest": "829eeac8a81be893e2301aac5670fba669d2d993e4b840c91c48bcde01480ee3"
+}

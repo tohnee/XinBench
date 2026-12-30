@@ -1,0 +1,8 @@
+{
+  "binary_sha256": "bac3bafe2b1a29ca4893aaa78254f512fb05a6ed785967078bebd17a8f1e8d79",
+  "bytes": 114364112,
+  "github": "https://github.com/librelane/openroad-wheels/releases/tag/vv26.4.post6",
+  "pypi": "https://pypi.org/pypi/lln-openroad/26.4.post6/json",
+  "url": "https://files.pythonhosted.org/packages/2e/8f/d9f3674f2fca33c1e927c9767abcd56785fc612bc3e5bf66f90aff7b6980/lln_openroad-26.4.post6-cp310-abi3-macosx_15_0_arm64.whl",
+  "wheel_sha256": "de3831c30fb15ad2738cb2569adcd16888761a594c3377816f6cb987bcfd453e"
+}

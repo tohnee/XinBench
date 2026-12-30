@@ -1,0 +1,49 @@
+{
+  "answer_sha256": "c4dc4828c99e3a52b93b362bf40633193654972e1dbef11c9d530fe4debd9f91",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 6,
+  "edits_sha256": "7d357cbd435573541d635e5116e32b9adff3d46080469279b79eb3fb763fa51f",
+  "exit": 0,
+  "finished": "2026-12-30T06:40:34+08:00",
+  "grader_passed": null,
+  "grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "harness_sha256": "743bb8ccbb7b2ce22e10b9a1d003b3e1eb05e9414fc581daa3971041f28e4062",
+  "id": "case_25017",
+  "input_sha256": "0e99c0796b200bba15d2487e4d4f140a7660562925a94d076688b99dc1923bfa",
+  "log_sha256": "6c90c8688dad100a78a86c8efdc343a9e5c2fa4ad9fe796cbd1ba2207a35c084",
+  "original_grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+  "receipt_sha256": "f8d6981ea94de176290012c0e59dd5c3d01d7320e29236a55c45b8ca48593375",
+  "reward": {
+    "reason": "Grader step timed out: Command '['/workspace/dram-bench/vault/v20/isolated-tools/external-abc/verilator-v5.038/bin/verilator', '--binary', '--timing', '-Wno-fatal', '-Wno-UNOPTFLAT', \"-DTB_SEED=32'h253f1bb3\", '-I/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code', '-top-module', 'tb_ro_cache', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/pdk/core.v', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/pdk/256.v', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/cf_math_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/cc_onehot.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/lzc.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/onehot_to_bin.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/rr_arb_tree.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/counter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/delta_counter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/spill_register_flushable.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/spill_register.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/fall_through_register.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/fifo_v3.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_arbiter_flushable.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_arbiter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_demux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/addr_decode.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/id_queue.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_id_prepend.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_demux_simple.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_demux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_mux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/tc_sram_impl.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_lfsr.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_handler.sv', '/workspace",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Grader step timed out: Command '['/workspace/dram-bench/vault/v20/isolated-tools/external-abc/verilator-v5.038/bin/verilator', '--binary', '--timing', '-Wno-fatal', '-Wno-UNOPTFLAT', \"-DTB_SEED=32'h253f1bb3\", '-I/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code', '-top-module', 'tb_ro_cache', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/pdk/core.v', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/pdk/256.v', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/cf_math_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_pkg.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/cc_onehot.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/lzc.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/onehot_to_bin.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/rr_arb_tree.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/counter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/delta_counter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/spill_register_flushable.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/spill_register.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/fall_through_register.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/fifo_v3.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_arbiter_flushable.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_arbiter.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/stream_demux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/addr_decode.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/id_queue.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_id_prepend.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_demux_simple.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_demux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/axi_mux.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/tc_sram_impl.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_lfsr.sv', '/workspace/XinBench2/silicon/.work/case_25017-5cmaj4nk/solution/case_25017_grade_uryiaqvt/code/snitch_icache_handler.sv', '/workspace",
+        "stage": "timeout",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "timeout",
+    "task_id": "case_25017",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "ff9ae91545c6c40962788d00b5d9bc66de6cf1bfc7d89ba9374db91b63c9ff0f",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 122.009,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25017/receipt.json",
+  "stage": "timeout",
+  "started": "2026-12-30T06:38:32+08:00",
+  "status": "timeout",
+  "task_tree_sha256": "7078434c80396aaf4fc47820e2ab76ffadf3164c0dc175e3696434b95cbc559f",
+  "timeouts": []
+}

@@ -1,0 +1,54 @@
+{
+  "answer_sha256": "353eaa595640a27be2d4dbff5a6803b08f42ae08d98e55aa9bfc0fc5fd60b653",
+  "backend": "other",
+  "backend_sha256": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+  "contract": "valid",
+  "driver_sha256": "4a6c2c2e421bfa1c92db18a38ca8262956f52242ae1aefc4a59e17d2e1049a97",
+  "edit_count": 2,
+  "edits_sha256": "245b7d6b88fa67d436b9bba098ad80241987d58841f5ff99cf7dbe29a3848d43",
+  "exit": 0,
+  "finished": "2026-12-30T06:32:08+08:00",
+  "grader_passed": false,
+  "grader_sha256": "a1af0a12940f2592c1bd2d30014ac68fd09e5022e674fbd32c4e2ca6fa1b605b",
+  "harness_sha256": "c574175107c640f85dffba68e48a0a50fd9ca30815ca8095ac7ebb3931bab933",
+  "id": "case_9014",
+  "input_sha256": "ebba177277983250c1c2a69fd7c8e4be431eca07dba45c7aa6214bbbd014abb0",
+  "log_sha256": "c216ca44d3ade79d0fb8def3ad7840284d5356d3c44479ffb7bea5a11ecefa12",
+  "openroad_sha256": "17f597fbbff13c3b2d261273349b32b448ae2ffa6dd1b43b61ea52fb0acd1249",
+  "original_grader_sha256": "a1af0a12940f2592c1bd2d30014ac68fd09e5022e674fbd32c4e2ca6fa1b605b",
+  "outer_seconds": 1200,
+  "physical_calls": [],
+  "profile": "original",
+  "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+  "receipt_sha256": "257abf3e7f6a71e0b323b327a62db1c808480c794b93b6d093f351feb5ea67da",
+  "reward": {
+    "reason": "RTL functional verification failed: FATAL: /workspace/dram-bench/vault/v3/si/tasks/case_9014/tests/private/tests/tb.sv:103: FAIL [init_parallel_read] addr=10 req=1111 we=0000 relay=0000 swap=00 be=0000 got=00000000000000008c032fa4048ba72c exp=00000000000000000000000000000000\n       Time: 30000  Scope: tb.step_and_check\n",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "message": "RTL functional verification failed: FATAL: /workspace/dram-bench/vault/v3/si/tasks/case_9014/tests/private/tests/tb.sv:103: FAIL [init_parallel_read] addr=10 req=1111 we=0000 relay=0000 swap=00 be=0000 got=00000000000000008c032fa4048ba72c exp=00000000000000000000000000000000\n       Time: 30000  Scope: tb.step_and_check\n",
+        "stage": "behavior",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "behavior",
+    "task_id": "case_9014",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "04c4eb5487f23ef44002fae7c6066b317a79f385cb05e19d2f3354f1d4756863",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 2.546,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_9014/receipt.json",
+  "stage": "behavior",
+  "started": "2026-12-30T06:32:06+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "f67b8685891597571c51999abdb1b969358ce4e779dd8fddc866ad75cc534d26",
+  "timeouts": [],
+  "tool_path": "vault/v20/or4/openroad_bin/openroad"
+}

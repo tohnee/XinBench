@@ -1,0 +1,77 @@
+{
+  "answer_sha256": "55a2529ee38addff2d48f1defdf89318f006108b57137028ba67dbe95fa29f49",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 5,
+  "edits_sha256": "1de6d033e4e909e69d342db5b7c942db25d8e429d23c62eee0de8a1d20d2218b",
+  "exit": 0,
+  "finished": "2026-12-30T07:23:31+08:00",
+  "grader_passed": false,
+  "grader_sha256": "3089a632412a3e17b6655f2db6cb4b5eeedee7f9f5560476b4955e77c14f08a8",
+  "harness_sha256": "46a25fb54c1673d5496675d824a557c9d0df4cd57f1bcbc0d8ce416b5a03a166",
+  "id": "case_23014",
+  "input_sha256": "1de6d033e4e909e69d342db5b7c942db25d8e429d23c62eee0de8a1d20d2218b",
+  "log_sha256": "43fd0623a647f1943ac2b1a927e383cdd04bfde778e839a540a1732699b90459",
+  "original_grader_sha256": "9297a42bf5dd66326bb6f9b0b64b19c0172c64c4297783651fa38f9b07c4f1ae",
+  "outer_seconds": 7200,
+  "profile": "extended",
+  "prompt_sha256": "379514fe0462c25f647e7147b74e19ddca213d21ea8f9392f34cda80c61befef",
+  "receipt_sha256": "202b43cf982f1a3cf49a89a800fa6936183e7935d4878e32d66f30562d3f46a6",
+  "reward": {
+    "reason": "GRT wirelength 7595311 um > 6200000 um",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "GRT wirelength 7595311 um > 6200000 um",
+        "metrics": {
+          "grt_overflow": 0,
+          "grt_wirelength_um": 7595311.0,
+          "hold_slack_ns": 0.2985,
+          "tns_ns": 0.0,
+          "wns_ns": 0.0
+        },
+        "stage": "physical",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "physical",
+    "task_id": "case_23014",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "4acce74448029d0d812d4ed65377984c3fec2fbe43272ec507cd709da7e4ef78",
+  "role": "submission",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 771.759,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_23014/receipt.json",
+  "stage": "physical",
+  "started": "2026-12-30T07:10:40+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "da3547628ceaefb7f146f84b6c4ce5d31525a2f21b3ba5f109eb0fb466f84dd7",
+  "timeouts": [
+    [
+      332,
+      180,
+      720
+    ],
+    [
+      337,
+      120,
+      600
+    ],
+    [
+      362,
+      300,
+      1200
+    ],
+    [
+      469,
+      600,
+      2400
+    ]
+  ]
+}

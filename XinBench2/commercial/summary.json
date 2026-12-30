@@ -1,0 +1,219 @@
+{
+  "task_count": 5,
+  "official_graded": 0,
+  "official_blocked": 5,
+  "independent_only": true,
+  "include_in_official_score": false,
+  "source": "NVIDIA CVDP 1.1.0",
+  "original_model_receipts": "XinBench/results/00-commercial",
+  "environment": "inventory.json",
+  "rows": [
+    {
+      "id": "cvdp_agentic_dram_controller_0001",
+      "answer_sha256": "0500e83b8d9d85bb5d2defebbc96550336f050fff08b9b5a891beacdcbcd1ed5",
+      "record_sha256": "d08d68c61d8b10054ff0cd194674706a9785b825c5b35c07960e5c4cda84e647",
+      "harness_sha256": "ea9729379cd5facb5e13cbe8d741fc5f15f1edec0209dc198dbc8e1b5a6b532c",
+      "official_score": null,
+      "official_status": "blocked_no_xcelium",
+      "diagnostic": "incompatible_with_original_fixture",
+      "measurements": {
+        "address_hex": "0xAAAAAA",
+        "address_bits_submitted": 22,
+        "address_bits_original": 24,
+        "original_accepted_probe": true,
+        "submitted_accepted_probe": false,
+        "original_cocotb_script_against_submission": "failed_width",
+        "own_dut_and_tb": "ran",
+        "undefined_named_parameters": [
+          "CAS_LATENCY",
+          "POWERUP_CYCLES",
+          "REFRESH_CYCLES",
+          "T_MRD",
+          "T_RAS",
+          "T_RCD",
+          "T_RFC",
+          "T_RP",
+          "T_WR"
+        ],
+        "paths_as_submitted": [
+          "dramcntrl.sv",
+          "dramcntrl_tb.sv"
+        ],
+        "paths_in_fixture": [
+          "rtl/dramcntrl.sv",
+          "verif/dramcntrl_tb.sv"
+        ],
+        "full_reference_returncode": 0,
+        "full_reference_check_counts": [
+          [
+            "4",
+            "0"
+          ]
+        ]
+      },
+      "limits": "按内容识别两个 basename。原 direct 分支测试代码未改动，重定向了本地路径。Xcelium 覆盖率分支未执行。",
+      "evidence": [
+        "direct.json",
+        "width.json",
+        "reference.json"
+      ]
+    },
+    {
+      "id": "cvdp_agentic_dram_controller_0004",
+      "answer_sha256": "50e5cbe8fb694397ba6f9a1e6699b6d5d73bed5dfd3315095110e7dd6a42345b",
+      "record_sha256": "2a9e163b5752b0ae3334e7620be78982e5395e9d99db8f2d4aeb05cc5b1c4f3e",
+      "harness_sha256": "3ab8afe33fa6ae1c937d2c7339029543031e6a8f8a6bb34626bd61825675623e",
+      "official_score": null,
+      "official_status": "blocked_no_xcelium",
+      "diagnostic": "full_stimulus_observed",
+      "measurements": {
+        "icarus_prefix": {
+          "cycles": 65000,
+          "init": 1,
+          "debt": 41,
+          "busy": 5,
+          "concurrent": 35,
+          "cmd": 254,
+          "boundaries": 3,
+          "resets": 1,
+          "term_edges": 590
+        },
+        "verilator_full": {
+          "cycles": 2314582,
+          "init": 4,
+          "debt": 1023,
+          "busy": 227,
+          "concurrent": 502,
+          "cmd": 254,
+          "boundaries": 3,
+          "resets": 4,
+          "term_edges": 1674
+        },
+        "verilator_points": {
+          "v_line": {
+            "covered": 65,
+            "count": 71
+          },
+          "v_branch": {
+            "covered": 32,
+            "count": 36
+          }
+        }
+      },
+      "limits": "只统计外部监视器可见的事件，不能重建 IMC 的 92% 综合覆盖率门槛。",
+      "evidence": [
+        "dram.json",
+        "coverage_0004.json"
+      ]
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0024",
+      "answer_sha256": "eddb6ed950480d9c51f01560d4b8844512035f31e6eed62656eca0a76d4f2f58",
+      "record_sha256": "5ec0fd605eebfc78b53d1fc50f382aa4df2bb48bbd54ca29672f29e9d48f9142",
+      "harness_sha256": "8cc5694e1fbbe116816867d3ed3fab2eb68e8b65413f40fd13e7fbc249104122",
+      "official_score": null,
+      "official_status": "blocked_no_xcelium",
+      "diagnostic": "observed_bins_met",
+      "measurements": {
+        "cycles": 9030,
+        "disabled": 4098,
+        "idle": 321,
+        "samewrite": 0,
+        "a_write": 65535,
+        "b_write": 65535,
+        "same_rw": 3,
+        "cross_same": 3,
+        "cross_diff": 3,
+        "opmask": 65535,
+        "read_after_write": 3,
+        "verilator_points": {
+          "v_toggle": {
+            "covered": 174,
+            "count": 174
+          },
+          "v_line": {
+            "covered": 2,
+            "count": 2
+          },
+          "v_branch": {
+            "covered": 12,
+            "count": 12
+          }
+        }
+      },
+      "limits": "检测使能组合、边界、同异址读写和冲突等自定义观察项。无法判断 IMC 综合覆盖率是否达到 100%。",
+      "evidence": [
+        "sram.json",
+        "coverage_0024.json"
+      ]
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0026",
+      "answer_sha256": "6d085420aa80fb470ef6a1dd82581538130e94ac78650cf4e911036c44ebf8c6",
+      "record_sha256": "c1a57ccf6285ddb64645c505651de66530947864f5ba1eb96fef09e9ed805ca1",
+      "harness_sha256": "75e8aeb75afd8db6938f1cb68ba4924a761b3a61a3d4cd1b81800896cb84e386",
+      "official_score": null,
+      "official_status": "blocked_no_xcelium",
+      "diagnostic": "all_original_mutations_detected",
+      "measurements": {
+        "clean_cycles": 128,
+        "clean_port_checks": 256,
+        "starter_detected": 0,
+        "detected": 4,
+        "total_mutations": 4,
+        "port_mismatches_by_bug": [
+          30,
+          16,
+          134,
+          118
+        ]
+      },
+      "limits": "使用原始 DUT 和 BUG_0 至 BUG_3 宏，在 Icarus 上重现原测试的退出码要求。",
+      "evidence": [
+        "sram.json"
+      ]
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0028",
+      "answer_sha256": "80b80a210ad5762b8d5430d92b64d81ce7d1acc0bfffb7b29950c2723858ec68",
+      "record_sha256": "03f8a9c7c09db9075d28234566e60d0cde7f918c5a921364c83f3305917ebd83",
+      "harness_sha256": "3bd28602077cca91b7856f55c19b3ac2a6525ae5f7c4d0ea1e4c6f26a7458d35",
+      "official_score": null,
+      "official_status": "blocked_no_xcelium",
+      "diagnostic": "all_independent_mutations_detected",
+      "measurements": {
+        "cycles": 505,
+        "addr_width": 2,
+        "data_width": 4,
+        "detected": 9,
+        "total_mutations": 9,
+        "triggered_assertions": [
+          "a_read_first",
+          "b_read_first",
+          "chip_disabled",
+          "chip_disabled",
+          "a_output_hold",
+          "b_output_hold",
+          "a_write",
+          "b_write",
+          "memory_hold"
+        ]
+      },
+      "limits": "Verilator 二态仿真，尺寸来自原上游。激励与九种数据通路注错为独立构造，不等同原 cocotb 与 Xcelium 断言覆盖率。",
+      "evidence": [
+        "sva.json"
+      ]
+    }
+  ],
+  "evidence_sha256": {
+    "coverage_0004.json": "58040791b5645f9ce469fa51f25c43e36e1b268e963afb802068d52889d0547f",
+    "coverage_0024.json": "484199ac8ff8ca86f776495544d74123a339c284d0aafed36dd1a82e1b85c50c",
+    "direct.json": "458827d4a29ecb284f778efbe01059601e7a01c9ef60241256ce0aeaf1c51970",
+    "dram.json": "f51469b093d7a3f898b9c5aaf3f932607ad1dec9f287eb9213503aa6aeae7049",
+    "inventory.json": "19b687cc35905f679a089fe0a94e8e00fc03b62cac134219efccb31969a2a4ce",
+    "reference.json": "d04b90f02aafbdc308efcc99a20c7e00f659c173dadf801c95ae0cff3847c372",
+    "sram.json": "3894f55f13420d2fbdbf4087ffac7846ed03483eb0441744305ed2d673b19d8f",
+    "sva.json": "2c8efdea92cbb0b92b09597e4e4e4743ec0d4d295c0273a34282c8a7fcdaead7",
+    "width.json": "8bc06130f02357b31ce2222f8597accb439c2fa91fd9aabba0159a735ac6ef0f"
+  }
+}

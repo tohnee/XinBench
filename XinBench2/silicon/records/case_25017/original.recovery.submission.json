@@ -1,0 +1,59 @@
+{
+  "answer_sha256": "c4dc4828c99e3a52b93b362bf40633193654972e1dbef11c9d530fe4debd9f91",
+  "backend": "recovery",
+  "contract": "valid",
+  "edit_count": 6,
+  "edits_sha256": "7d357cbd435573541d635e5116e32b9adff3d46080469279b79eb3fb763fa51f",
+  "execution_backend": "native",
+  "exit": 0,
+  "finish_loadavg": [
+    206.958984375,
+    211.9287109375,
+    304.10400390625
+  ],
+  "finished": "2026-12-30T07:50:30+08:00",
+  "grader_passed": false,
+  "grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "harness_sha256": "743bb8ccbb7b2ce22e10b9a1d003b3e1eb05e9414fc581daa3971041f28e4062",
+  "id": "case_25017",
+  "input_sha256": "7d357cbd435573541d635e5116e32b9adff3d46080469279b79eb3fb763fa51f",
+  "log_sha256": "f9d912cf38b49c66f382a3c8c78a03057e74e8104ae6104d3b985b3a52745be0",
+  "original_grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+  "receipt_sha256": "f8d6981ea94de176290012c0e59dd5c3d01d7320e29236a55c45b8ca48593375",
+  "reservation": {
+    "path": "recovery/case_25017.submission.json",
+    "sha256": "785fdddc146fbbf68854d9b0174d04e7f28d5d8c96619022d54308c4a9e25e14"
+  },
+  "reward": {
+    "reason": "Expected module `axi_burst_splitter_table` in code/snitch_axi_to_cache.sv",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Expected module `axi_burst_splitter_table` in code/snitch_axi_to_cache.sv",
+        "stage": "structural",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "structural",
+    "task_id": "case_25017",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "a71ad6b5ec6296a63ea79f1bc8e5013658274944e24eeb463ed470194ec88c90",
+  "role": "submission",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 0.616,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25017/receipt.json",
+  "stage": "structural",
+  "started": "2026-12-30T07:50:30+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "7078434c80396aaf4fc47820e2ab76ffadf3164c0dc175e3696434b95cbc559f",
+  "timeouts": []
+}

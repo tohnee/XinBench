@@ -1,0 +1,44 @@
+{
+  "8863391": {
+    "name": "8863391_80E.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/GAA/8863391_80E/8863391_80E.json",
+    "sha256": "17d7bc5bc43948d9a84d072ea40edeb5810217b70edc1c4d9ec37a09cd53126d",
+    "git_blob": "8bf1ac5b82e79bdec41a1ce125325bb102820dd1"
+  },
+  "8894119": {
+    "name": "8894119_86I.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/GAA/8894119_86I/8894119_86I.json",
+    "sha256": "aaa1e618fc511ec473c81c3f7ca40b9fb2252f5eb33fee58332759205ab3c44b",
+    "git_blob": "72b7332015be8881368c70b100621eb41b68bbf5"
+  },
+  "6897955": {
+    "name": "6897955_31B.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/GAA/6897955_31B/6897955_31B.json",
+    "sha256": "383aaccc7a5a2c6a7e7a85a03e78f9d84ffe2b7fc8f1f3a161fe09dd26ae1023",
+    "git_blob": "a89e1bdbc52ac971489608f2e92184ae3bb5daa1"
+  },
+  "10413891": {
+    "name": "10413891_65B.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/GAA/10413891_65B/10413891_65B.json",
+    "sha256": "22f00475ab711a36f83003a60d02a0765306d04cbaf08c8125a63d6d83498589",
+    "git_blob": "5908fbcf0d0bb482afb535574d4a302a8f6df080"
+  },
+  "10631393": {
+    "name": "10631393_15B.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/CFET/10631393_15B/10631393_15B.json",
+    "sha256": "90272ec41fbc0c029c53b6c1337f6b68ea6ca97fd39742fa18b4ffc4b4b28d12",
+    "git_blob": "44c2abd8cc68ac8721dc1be8965a461c2126a154"
+  },
+  "8489968": {
+    "name": "8489968_19A.json",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/GAA/8489968_19A/8489968_19A.json",
+    "sha256": "e1cfa1e701dba6330114162d4e5662c81551cf8e0abe4b7f427e9baea2e4c91e",
+    "git_blob": "2b064448428f6cf179933b46e05cb81717676196"
+  },
+  "LICENSE": {
+    "name": "LICENSE",
+    "url": "https://raw.githubusercontent.com/SJTU-YONGFU-RESEARCH-GRP/ESDED-Emerging-Semiconductor-Device-Electrical-Dataset/1330af095a3ac240da9760a26cedd30acf44b798/LICENSE",
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "git_blob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec"
+  }
+}

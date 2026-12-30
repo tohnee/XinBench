@@ -1,0 +1,57 @@
+{
+  "sha256": "701cdf3820cfd90536dcd43e2f6e69300712bc19c9a13f884d1e137a3e77ddf8",
+  "tasks": [
+    {
+      "id": "XB2-NAND-B1",
+      "actions": 1800,
+      "distinct_utilities": 1492,
+      "best": 37318,
+      "optimal_actions": 1,
+      "passing_actions": 181,
+      "cutoff": 35524,
+      "cutoff_ties": 1,
+      "random_pass": 0.10055555555555555,
+      "tie_probability_two_distinct_actions": 0.0002069050707183003,
+      "calibration_best_action": [
+        1,
+        2,
+        7,
+        8,
+        13
+      ],
+      "calibration_best_hidden_strictly_better": 1,
+      "calibration_best_hidden_percentile": 99.94444444444444,
+      "pearson_utility": 0.7688055068112445,
+      "spearman_utility": 0.7586278925471645,
+      "engine_controls": 9
+    },
+    {
+      "id": "XB2-NAND-B2",
+      "actions": 6946,
+      "distinct_utilities": 3960,
+      "best": 23732,
+      "optimal_actions": 1,
+      "passing_actions": 695,
+      "cutoff": 21193,
+      "cutoff_ties": 2,
+      "random_pass": 0.1000575871004895,
+      "tie_probability_two_distinct_actions": 0.00020352417300425354,
+      "calibration_best_action": [
+        3,
+        1,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "calibration_best_hidden_strictly_better": 11,
+      "calibration_best_hidden_percentile": 99.8416354736539,
+      "pearson_utility": 0.9650984035969659,
+      "spearman_utility": 0.9608742010210416,
+      "engine_controls": 9
+    }
+  ]
+}

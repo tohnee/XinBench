@@ -1,0 +1,76 @@
+{
+  "id": "694c0e15195d261fbbe14dd0",
+  "dataBaoShiMap": {
+    "cstr": "CSTR:16666.11.nbsdc.wzS4sbaY",
+    "doi": ""
+  },
+  "dataStrategyMap": {
+    "shareRange": "完全共享",
+    "agreement": 1,
+    "strategyType": 1
+  },
+  "dataStorageSizeMap": {
+    "filesNum": "320",
+    "storageCapacity": "885.05",
+    "storageCapacityUnit": "MB",
+    "recordsNum": null
+  },
+  "dataInfoMap": {
+    "keywordCn": "3D NAND阵列；工艺开发；电学特性",
+    "dataSetEnName": "Dataset for Novel-Structure 3D NAND Arrays",
+    "dataFormat": "tif；jpg；txt；csv；png；PNG；raw；RAW；db",
+    "subject": [
+      {
+        "subjectCode": "5103030",
+        "subjectName": "半导体器件与技术"
+      },
+      {
+        "subjectCode": "5103040",
+        "subjectName": "集成电路技术"
+      },
+      {
+        "subjectCode": "1405045",
+        "subjectName": "薄膜物理学"
+      }
+    ],
+    "contentCn": "本数据集来源于国家重点研发计划项目“3DNAND闪存未来技术（项目编号：2023YFB4402500）”。该数据集旨在系统研究三维结构阵列器件工艺开发及电学特性分析，内容涵盖三维工艺阵列制备优化、存储性能测试分析评估等方面。实验数据包括新结构3D NAND存储单元的物相结构分析、存储窗口指标。本数据集可为新结构3D NAND阵列器件的性能分析与优化研究提供重要数据支撑。",
+    "dataSetCnName": "新结构的3D NAND阵列数据集",
+    "dataProduction": ""
+  },
+  "updateTime": "2025-12-24T23:12:42.000+0000",
+  "page": "https://nbsdc.cn/general/dataDetail?id=694c0e15195d261fbbe14dd0&type=1",
+  "checked": "2026-12-29T22:16:41.442576+00:00",
+  "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=694c0e15195d261fbbe14dd0&pid=112&pageOffset=0&pageSize=12",
+  "list": [
+    {
+      "fileName": "125度保持特性 ERS态.csv",
+      "isFile": true,
+      "size": 60389
+    },
+    {
+      "fileName": "125度保持特性 PGM态.csv",
+      "isFile": true,
+      "size": 101931
+    },
+    {
+      "fileName": "存储窗口 ERS态.csv",
+      "isFile": true,
+      "size": 12006
+    },
+    {
+      "fileName": "存储窗口 PGM态.csv",
+      "isFile": true,
+      "size": 21060
+    },
+    {
+      "fileName": "循环耐久性 ERS态.csv",
+      "isFile": true,
+      "size": 239079
+    },
+    {
+      "fileName": "循环耐久性 PGM态.csv",
+      "isFile": true,
+      "size": 417755
+    }
+  ]
+}

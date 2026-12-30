@@ -1,0 +1,88 @@
+{
+  "sem": {
+    "id": "687cedcd195d26269b0d2630",
+    "name": "晶圆缺陷数据集",
+    "public": "https://nbsdc.cn/general/dataDetail?id=687cedcd195d26269b0d2630&type=1",
+    "source_sha256": "ccbeded358c7e4ae80f71a4158b61f5cec9b1567d233a41e523a63e06853c764",
+    "listed_total_files": 1151,
+    "scope": null,
+    "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=687cedcd195d26269b0d2630&pid=11&pageOffset=0&pageSize=12",
+    "required": {
+      "label.csv": 20604
+    },
+    "other_listed": {},
+    "images": {
+      "folder": "images",
+      "count": 1150,
+      "extension": "jpg"
+    }
+  },
+  "gaa": {
+    "id": "6a15c38ef175604afc64c641",
+    "name": "8英寸GAA SRAM原型电路集成研制数据集",
+    "public": "https://nbsdc.cn/general/dataDetail?id=6a15c38ef175604afc64c641&type=1",
+    "source_sha256": "07176aa85088294507c42da5c3950a598310304c9875390a369276bb52b20f6b",
+    "listed_total_files": 14,
+    "scope": "2-原始数据",
+    "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=6a15c38ef175604afc64c641&pid=13&pageOffset=0&pageSize=12",
+    "required": {
+      "17号die-保持噪声容限.csv": 60481,
+      "17号die-写噪声容限.csv": 55228,
+      "17号die-读噪声容限.csv": 60047,
+      "33号die-保持噪声容限.csv": 59671,
+      "33号die-写噪声容限.csv": 54936,
+      "33号die-读噪声容限.csv": 59691,
+      "35号die-保持噪声容限.csv": 59472,
+      "35号die-写噪声容限.csv": 55168,
+      "35号die-读噪声容限.csv": 59665
+    },
+    "other_listed": {
+      "1-8英寸GAA SRAM原型电路集成研制数据集论文.docx": 387232,
+      "1-DGS-SRAM 1.5批次工艺流程单.pdf": 85754938
+    }
+  },
+  "nand": {
+    "id": "694c0e15195d261fbbe14dd0",
+    "name": "新结构的3D NAND阵列数据集",
+    "public": "https://nbsdc.cn/general/dataDetail?id=694c0e15195d261fbbe14dd0&type=1",
+    "source_sha256": "0c41df2247632a4ea5e1dbe37f3ea601c24190fee06f8f0c69168fcb6ed734bd",
+    "listed_total_files": 320,
+    "scope": "电学性能",
+    "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=694c0e15195d261fbbe14dd0&pid=112&pageOffset=0&pageSize=12",
+    "required": {
+      "125度保持特性 ERS态.csv": 60389,
+      "125度保持特性 PGM态.csv": 101931,
+      "存储窗口 ERS态.csv": 12006,
+      "存储窗口 PGM态.csv": 21060,
+      "循环耐久性 ERS态.csv": 239079,
+      "循环耐久性 PGM态.csv": 417755
+    },
+    "other_listed": {}
+  },
+  "amr": {
+    "id": "69da701bf175606608eb24bf",
+    "name": "半导体晶圆制造与封装测试环节落地应用数据集",
+    "public": "https://nbsdc.cn/general/dataDetail?id=69da701bf175606608eb24bf&type=1",
+    "source_sha256": "a2790a3e8bc6f9eb586a5ab2f9c7c826f767c5a90db9b135540f41971de0aa03",
+    "listed_total_files": 13,
+    "scope": "AMR稼动率数据",
+    "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=69da701bf175606608eb24bf&pid=11&pageOffset=0&pageSize=12",
+    "required": {
+      "OEE.png": 191258,
+      "agv.sql": 30270,
+      "agv_status_log.sql": 162611897,
+      "agv_status_log_statistic.sql": 23298495,
+      "agv_type.sql": 2414,
+      "charge_time_log.sql": 404756,
+      "exception_time_log.sql": 76891,
+      "free_time_log.sql": 11645903,
+      "park_time_log.sql": 1439,
+      "work_time_log.sql": 12055227
+    },
+    "other_listed": {
+      "2022YFB3305005-002半导体晶圆制造与封装测试环节落地应用数据集-数据说明文档.docx": 40900,
+      "2023104394196-自主移动机器人作业的控制方法及相关设备-发明专利申请受理通知书.pdf": 260263,
+      "用户使用报告-芯联集成-签章扫描件.pdf": 4868145
+    }
+  }
+}

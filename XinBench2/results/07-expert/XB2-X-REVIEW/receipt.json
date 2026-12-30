@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "51429456d618aa269246a23abc638cb93a25d666d3a023128d3cf9f36e30bbb8",
+  "stderr_digest": "1263242330dddbd9ca412a025b26bb192ba2a5c4edeb113e419e12b8916f60fc",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[0,1,5,5,0,0,26,0,13,10,2,2,80]",
+  "answer_sha256": "820385f0ba11a72f9994f0b35f37767d3d71572c1ece30fe555a5a41b8d08ab8",
+  "usage": {
+    "input_tokens": 17279,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 410,
+    "reasoning_output_tokens": 377
+  },
+  "status": "complete",
+  "id": "XB2-X-REVIEW",
+  "ticket": "fb2c25ad6b4d50c1005a5e5d38d0f5e6b520478ca36382a598ec4fb0dddac226",
+  "end": "2026-12-29T22:38:59.927853+00:00",
+  "seconds": 24.203,
+  "receipt_sha256": "5806c79c5d932a30f042752bfbccd433a89dab2c7be055be5aebf96fc2b47358"
+}

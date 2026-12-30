@@ -1,0 +1,82 @@
+{
+  "answer_sha256": "368dc19087d83889e9d9cc73bc591a718156f749df2d1616ea1f2653c0926aec",
+  "backend": "telemetry",
+  "backend_sha256": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+  "contract": "valid",
+  "diagnosis": "entered_physical",
+  "diagnostic_runner_sha256": "61e4ae12f06873e3a7f86bab04ab8b28c4155796faad9b1f2eb0a1e7452cca4e",
+  "driver_sha256": "edf2e723296791b4836b910050a486c23a8f6cb2af0e517a61192d30200882b7",
+  "edit_count": 4,
+  "edits_sha256": "aae43c4df1facbd5a091ea178114d666aa04df83f7fb691fdc32c09fa0af906a",
+  "evidence_controls": {
+    "oracle": {
+      "path": "records/case_2001/original.telemetry.oracle.json",
+      "sha256": "f8a3c298619840173fe2cb02c38f7fa2601a9936577e79950d3e72122aa065f4",
+      "stage": "physical"
+    },
+    "starter": {
+      "path": "records/case_2001/original.telemetry.starter.json",
+      "sha256": "4f55ba031e23ca7b46625ad51863bea5d00fec02f95eca945331986ad3f9629f",
+      "stage": "behavior"
+    }
+  },
+  "exit": 0,
+  "finished": "2026-12-30T06:33:04+08:00",
+  "grader_passed": false,
+  "grader_sha256": "c7ebd14eea5ef41f0b3a456862ef529947df8c1fea333b9cb7f01d4f389ca29f",
+  "harness_sha256": "7d11fa0daa378cc489c042d30064c3ac7cfbd1b5eebfad0875a7f6cea4e72068",
+  "id": "case_2001",
+  "input_sha256": "aae43c4df1facbd5a091ea178114d666aa04df83f7fb691fdc32c09fa0af906a",
+  "log_sha256": "5a884f708265db57aa76a488fafd2a84867d511296ff7daa0a9452b0efdacfeb",
+  "openroad_sha256": "9c30e282e4b4779da4a76096de696c248b0471f6f4e1dfa1ba0cc31d5a58ee02",
+  "original_grader_sha256": "c7ebd14eea5ef41f0b3a456862ef529947df8c1fea333b9cb7f01d4f389ca29f",
+  "outer_seconds": 1200,
+  "passed": null,
+  "physical_calls": [
+    {
+      "errors": [
+        "[ERROR PDN-0008] sram - cluster\\[1\\].mem.gen_256x128xBx1.i_cut_high halo overlaps row ROW_97 (and 0 other row(s)); reduce the halo to at most \"1.0000 0.7100 1.0000 1.0000\"."
+      ],
+      "sha256": "b78fc51c60535a0a8b67c0e0b5ed10df4471e33e3dcbdd768a12cb6bccd1cfc9",
+      "tail": "\"pdn::run_pdngen $trim $add_pins $failed_via_report\"\n    (procedure \"pdngen\" line 49)\n    invoked from within\n\"pdngen\"\n    (file \"/workspace/XinBench2/silicon/.work/case_2001-0gn4mlav/solution/case_2001_gyb9v52u/flow.tcl\" line 42)",
+      "version": "OpenROAD e1af4a192d "
+    }
+  ],
+  "profile": "original",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "receipt_sha256": "e2003e137ac932a6b7f55590f3f69831ffefdbed7652d11aa6b098cb37727da3",
+  "reward": {
+    "reason": "placement, power, route or relay path coverage violation",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "placement, power, route or relay path coverage violation",
+        "message": "placement, power, route or relay path coverage violation",
+        "reason": "placement, power, route or relay path coverage violation",
+        "stage": "physical",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "physical",
+    "task_id": "case_2001",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "55371c6c6504dfbfc3cd00c823d86cccee240b9912bf586cdfae50119a7beba7",
+  "role": "submission",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "scope": "front_end_diagnostic_only",
+  "score": null,
+  "seconds": 22.461,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_2001/receipt.json",
+  "stage": "physical",
+  "started": "2026-12-30T06:32:41+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "02e7f0f76666ba637991c8d544be51a577b444f7a98821195ff5e4736728dc3e",
+  "timeouts": [],
+  "tool_path": "vault/v20/eda/openroad_bin/openroad"
+}

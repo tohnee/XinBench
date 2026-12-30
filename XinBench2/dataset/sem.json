@@ -1,0 +1,48 @@
+{
+  "id": "687cedcd195d26269b0d2630",
+  "dataBaoShiMap": {
+    "cstr": "CSTR:16666.11.nbsdc.twzAClVm",
+    "doi": ""
+  },
+  "dataStrategyMap": {
+    "shareRange": "完全共享",
+    "agreement": 1,
+    "strategyType": 1
+  },
+  "dataStorageSizeMap": {
+    "filesNum": "1151",
+    "storageCapacity": "14.13",
+    "storageCapacityUnit": "MB",
+    "recordsNum": null
+  },
+  "dataInfoMap": {
+    "keywordCn": "扫描电子显微镜图像；缺陷；动态随机存取存储器",
+    "dataSetEnName": "Wafer defect dataset",
+    "dataFormat": "jpg；csv",
+    "subject": [
+      {
+        "subjectCode": "52020",
+        "subjectName": "人工智能"
+      }
+    ],
+    "contentCn": "本研究展示了一套从DRAM生产线后端工艺线阶段采集的缺陷复查扫描电镜图像数据集，使用SEM机台拍摄。数据集包含1150张SEM图像，涵盖100多种不同缺陷类别。这些于2023至2024年间采集的图像经专家精心分类，确保缺陷归类的准确性与可靠性。该数据集作为缺陷分析的宝贵资源，对推动半导体产业研发具有重大潜力。通过公开该数据集，促进半导体缺陷检测与分析专用算法的开发，推动该专业领域与更广泛图像处理研究的融合",
+    "dataSetCnName": "晶圆缺陷数据集",
+    "dataProduction": ""
+  },
+  "updateTime": "2025-07-16T21:07:09.000+0000",
+  "page": "https://nbsdc.cn/general/dataDetail?id=687cedcd195d26269b0d2630&type=1",
+  "checked": "2026-12-29T22:16:41.446083+00:00",
+  "tree_url": "https://nbsdc.cn/api/general/v1/getFileTree?dataId=687cedcd195d26269b0d2630&pid=11&pageOffset=0&pageSize=12",
+  "list": [
+    {
+      "fileName": "images",
+      "isFile": false,
+      "size": 1150
+    },
+    {
+      "fileName": "label.csv",
+      "isFile": true,
+      "size": 20604
+    }
+  ]
+}

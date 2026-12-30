@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "4158eed6f474cb927a10ed5b27b030f34fa36dc782caa7c639ae6706b520a475",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[0,21,0,7,2,125,11]",
+  "answer_sha256": "1a471550f7fc1ee3d2999a120d4d7fdac40afae4dfd1b1f95ed4e6b4b4a6621d",
+  "usage": {
+    "input_tokens": 17269,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1857,
+    "reasoning_output_tokens": 1836
+  },
+  "status": "complete",
+  "id": "XB2-SEM-ECD",
+  "ticket": "d664086b78a95bb83f6f4bc78396cc1b7c5cfd58225e68e5f73382ae948ddc4a",
+  "end": "2026-12-29T22:30:48.329317+00:00",
+  "seconds": 54.241,
+  "receipt_sha256": "b4a7b276c01e2f954213cedf267aa35238c595a06fc25c72cfa174267f378f2f"
+}

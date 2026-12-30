@@ -1,0 +1,38 @@
+{
+  "frozen_at": "2026-12-29T22:54:27.889619+00:00",
+  "digest": "d82d7dc961034ff9d8966ebea671e31b744d90cdd9f18cfab89913bc2ec35e22",
+  "binding": {
+    "stage": "bram",
+    "model": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "extension": {
+      "protocol.py": "06a12660741db03b277c345572b5041b9fbf85f55b5b725f5b53efb8e2f75b05",
+      "run.py": "a53666729efb0741645fd4257519ec5846fa417cd3c830d1f932f5c3d4c395ae"
+    },
+    "key": "28445b1e232c003e0ce4f3537c8876eacc881b8c4b5820bdafea8ed05be3093c",
+    "public": "950c668b11b0f572c0e2814010ccc3d7a50bd39d7707ea98ba48aa35d9894fda",
+    "ids": [
+      "XB2-BRAM-PIPE",
+      "XB2-BRAM-ECC",
+      "XB2-BRAM-B1",
+      "XB2-BRAM-B2"
+    ]
+  }
+}

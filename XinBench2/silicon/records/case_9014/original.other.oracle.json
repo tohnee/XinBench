@@ -1,0 +1,63 @@
+{
+  "answer_sha256": "353eaa595640a27be2d4dbff5a6803b08f42ae08d98e55aa9bfc0fc5fd60b653",
+  "backend": "other",
+  "backend_sha256": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+  "contract": "valid",
+  "driver_sha256": "4c056a10b75864d235fb41f7e023ccd4ecd003101821402768e5be440233d2be",
+  "edit_count": 2,
+  "edits_sha256": "245b7d6b88fa67d436b9bba098ad80241987d58841f5ff99cf7dbe29a3848d43",
+  "exit": 0,
+  "finished": "2026-12-30T06:32:17+08:00",
+  "grader_passed": false,
+  "grader_sha256": "a1af0a12940f2592c1bd2d30014ac68fd09e5022e674fbd32c4e2ca6fa1b605b",
+  "harness_sha256": "c574175107c640f85dffba68e48a0a50fd9ca30815ca8095ac7ebb3931bab933",
+  "id": "case_9014",
+  "input_sha256": "44ee9ac0550104abc0472b4a61990fd51bc611e9e08311b9dfc5e4fbcc5d7b07",
+  "log_sha256": "6b39bc4cdc9e8f6bbdaf7951a1e4e18c373e5f36ea1686c663b039fca5d29390",
+  "openroad_sha256": "17f597fbbff13c3b2d261273349b32b448ae2ffa6dd1b43b61ea52fb0acd1249",
+  "original_grader_sha256": "a1af0a12940f2592c1bd2d30014ac68fd09e5022e674fbd32c4e2ca6fa1b605b",
+  "outer_seconds": 1200,
+  "physical_calls": [
+    {
+      "errors": [
+        "[ERROR PDN-0008] sram - cluster\\[1\\].mem.gen_256x128xBx1.i_cut_high halo overlaps row ROW_59 (and 0 other row(s)); reduce the halo to at most \"1.0000 0.2900 1.0000 1.0000\"."
+      ],
+      "sha256": "6f63376bf6c1d7a8997eeed0a2a9c4e547b8618f7ba0d45037bdd2f8b22d7453",
+      "tail": "\"pdn::run_pdngen $trim $add_pins $failed_via_report\"\n    (procedure \"pdngen\" line 49)\n    invoked from within\n\"pdngen\"\n    (file \"/workspace/XinBench2/silicon/.work/case_9014-l1cg8ipy/solution/case_9014_f7cle0bv/flow.tcl\" line 42)",
+      "version": "OpenROAD 26Q4 "
+    }
+  ],
+  "profile": "original",
+  "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+  "receipt_sha256": "257abf3e7f6a71e0b323b327a62db1c808480c794b93b6d093f351feb5ea67da",
+  "reward": {
+    "reason": "placement, power, route or relay path coverage violation",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "message": "placement, power, route or relay path coverage violation",
+        "stage": "physical",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "physical",
+    "task_id": "case_9014",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "c99cd44fe335b0fd0532d4ad177ad235001e3d0003671c2a01e840b7d5c56098",
+  "role": "oracle",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 8.694,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_9014/receipt.json",
+  "stage": "physical",
+  "started": "2026-12-30T06:32:08+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "f67b8685891597571c51999abdb1b969358ce4e779dd8fddc866ad75cc534d26",
+  "timeouts": [],
+  "tool_path": "vault/v20/or4/openroad_bin/openroad"
+}

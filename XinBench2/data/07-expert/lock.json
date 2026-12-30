@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-29T22:38:31.725754+00:00",
+  "binding": {
+    "version": "XinBench-2.0",
+    "stage": "07-expert",
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "f1e8876905f76d635344757c8ed5550d20ce5c86c3c3c9397a3115942571b0b2",
+    "private": "99e72af190d9423fca7b0e397bfbfa8adc2b54653df38cf741a849e00ff3f337",
+    "ids": [
+      "XB2-X-INTERLEAVE",
+      "XB2-X-ASSIGN",
+      "XB2-X-REVIEW",
+      "XB2-X-MONITOR"
+    ]
+  },
+  "digest": "8f7bfff91028d52ffee0ab445c4120470af0d1b116f263bd41083508c63fdf68"
+}

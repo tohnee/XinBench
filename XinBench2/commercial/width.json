@@ -1,0 +1,22 @@
+{
+  "original": {
+    "rc": 0,
+    "summary": [],
+    "lines": [
+      "     1.00ns INFO     test                               Overall: [PASS] exact 0xAAAAAA accepted",
+      "======================== 1 passed, 1 warning in 11.16s ========================="
+    ],
+    "tail": "  ** TESTS=1 PASS=1 FAIL=0 SKIP=0                  1.00           0.03         32.86  **\n                                                        **************************************************************************************\nPASSED\n\n=============================== warnings summary ===============================\ntest_runner.py:17\n  $WORK/test_runner.py:17: PytestUnknownMarkWarning: Unknown pytest.mark.tb - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.tb\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n======================== 1 passed, 1 warning in 11.16s =========================\n"
+  },
+  "submission": {
+    "rc": 1,
+    "summary": [],
+    "lines": [
+      "                                                        Traceback (most recent call last):",
+      "                                                            raise ValueError(",
+      "                                                        ValueError: Int value (11184810) out of range for assignment of 22-bit signal ('addr_from_up')",
+      "======================== 1 failed, 1 warning in 15.40s ========================="
+    ],
+    "tail": "m_build/sim.vvp -fst in directory $WORK/sim_build\nERROR    Icarus:runner.py:572 ERROR: Failed 1 of 1 tests.\n=============================== warnings summary ===============================\ntest_runner.py:17\n  $WORK/test_runner.py:17: PytestUnknownMarkWarning: Unknown pytest.mark.tb - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.tb\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_runner.py::test_runner - SystemExit: 1\n======================== 1 failed, 1 warning in 15.40s =========================\n"
+  }
+}

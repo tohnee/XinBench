@@ -1,0 +1,20 @@
+{
+  "id": "case_23010",
+  "method": "original_native_controls_extended_submission",
+  "predecessors": {
+    "oracle": {
+      "path": "records/case_23010/original.native.oracle.json",
+      "sha256": "25d8fb02e161be8896a8919c4a30c4409db5c0aaaa7d8a7031057fc30caeb594"
+    },
+    "starter": {
+      "path": "records/case_23010/original.native.starter.json",
+      "sha256": "8d9d03483fb62071dc05039bcdc4c485de15d694d73355b74350ad1426e30e2c"
+    },
+    "submission": {
+      "path": "records/case_23010/original.native.submission.json",
+      "sha256": "25d4494a138db7052597b904e31a612fc32025dd515c7ac86fc84d19c111433e"
+    }
+  },
+  "receipt_sha256": "52e5cd14b4e3ec1b202fa8baeecf2d1e47783a888f6978ca51c0cfdaa247c6dd",
+  "retry_sha256": "b7667f59295e17b531c249fbb1914ea9b042cff4c7186ecc50f3a69432606b51"
+}

@@ -1,0 +1,34 @@
+{
+  "build": 0,
+  "rc": 0,
+  "observe": {
+    "cycles": 9030,
+    "disabled": 4098,
+    "idle": 319,
+    "samewrite": 0,
+    "a_write": 65535,
+    "b_write": 65535,
+    "same_rw": 3,
+    "cross_same": 3,
+    "cross_diff": 3,
+    "opmask": 65535,
+    "read_after_write": 3
+  },
+  "log": "- stim.sv:251: Verilog $finish\nMON cycles=9030 disabled=4098 idle=319 samewrite=0 a_write=65535 b_write=65535 same_rw=3 cross_same=3 cross_diff=3 opmask=65535 read_after_write=3\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 90us; walltime 0.163 s; speed 1.603 ms/s\n- Verilator: cpu 0.056 s on 1 threads; alloced 0 MB\n",
+  "dut_coverage": {
+    "v_toggle": {
+      "covered": 174,
+      "count": 174
+    },
+    "v_line": {
+      "covered": 2,
+      "count": 2
+    },
+    "v_branch": {
+      "covered": 12,
+      "count": 12
+    }
+  },
+  "coverage_sha256": "739929490cc14588e4f6f95e907efeee6849c8e2eae6cada62e93b9136746bca",
+  "sample": "C '\u0001f\u0002app.sv\u0001l\u000211\u0001n\u00024\u0001t\u0002branch\u0001page\u0002v_branch/observe\u0001o\u0002if\u0001S\u000211\u0001h\u0002app.obs' 319"
+}

@@ -1,0 +1,44 @@
+{
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "on_path": {
+    "xrun": false,
+    "imc": false,
+    "xcelium": false,
+    "ncsim": false,
+    "irun": false,
+    "podman": false,
+    "docker": false,
+    "nerdctl": false,
+    "colima": false,
+    "limactl": false
+  },
+  "variables_present": {
+    "CDS_LIC_FILE": false,
+    "LM_LICENSE_FILE": false,
+    "VERIF_EDA_IMAGE": false,
+    "XLMHOME": false,
+    "LICENSE_NETWORK": false,
+    "XCELIUM_HOME": false,
+    "CDS_ROOT": false
+  },
+  "docker_socket_exists": false,
+  "executable_names_in_search": [],
+  "searched": [
+    "/opt",
+    "/Applications",
+    "/usr/local",
+    "dram-bench/vault"
+  ],
+  "xcelium_project_templates_only": [
+    "v11/B035/sims/xcelium",
+    "v9/yard/sims/xcelium"
+  ],
+  "open_tool_binaries": {
+    "iverilog": "9ef7463c91ae7045fe1a1f93e9a9a57c37bde96b9501ed962e4acad5a923011a",
+    "vvp": "b5887b691e5ddacedeb05719e07803b853a8ed98328f540f066179021ec20e6d",
+    "slang": "6f4c10809f4540e6320a951fef742c6380df98edefb161b1618130e8e5182876",
+    "verilator_bin": "6b4b71647373abab405573956fa293131e005d4c2bdf694382c52fb982c2c7b8"
+  },
+  "license_checkout_attempted": false,
+  "network_used": false
+}

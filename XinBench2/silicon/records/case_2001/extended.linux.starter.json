@@ -1,0 +1,85 @@
+{
+  "answer_sha256": "368dc19087d83889e9d9cc73bc591a718156f749df2d1616ea1f2653c0926aec",
+  "backend": "linux",
+  "backend_sha256": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+  "contract": "valid",
+  "driver_sha256": "c07f0e679e3165349ce2b1a8b02e29b83bfe53d29649d262db71508226ab9b84",
+  "edit_count": 4,
+  "edits_sha256": "aae43c4df1facbd5a091ea178114d666aa04df83f7fb691fdc32c09fa0af906a",
+  "exit": 0,
+  "finished": "2026-12-30T06:20:48+08:00",
+  "grader_passed": false,
+  "grader_sha256": "acaa57745f950e4aa73f403ca85373c92c5c77a4e17310c428aa18b8796e3f46",
+  "harness_sha256": "7d11fa0daa378cc489c042d30064c3ac7cfbd1b5eebfad0875a7f6cea4e72068",
+  "id": "case_2001",
+  "input_sha256": "29935bb1e300b1adc37fba72fffc0d8b2f3ff22bd0586bea4c1718c30131f1df",
+  "log_sha256": "a33a67d794dfe547b5c8518f32b67070bb3ca1423afef4990339ea57d8d9b690",
+  "original_grader_sha256": "c7ebd14eea5ef41f0b3a456862ef529947df8c1fea333b9cb7f01d4f389ca29f",
+  "outer_seconds": 7200,
+  "physical_calls": [],
+  "profile": "extended",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "receipt_sha256": "e2003e137ac932a6b7f55590f3f69831ffefdbed7652d11aa6b098cb37727da3",
+  "reward": {
+    "reason": "prefetch/FIFO functional verification failed (NR=2, RA=0): t=1840000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL [t=1860000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=1950000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned 32-bit instr rdata mismatch\nTB_FAIL [t=1970000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n/workspace/XinBench2/silicon/.work/case_2001-cjk73pz9/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "prefetch/FIFO functional verification failed (NR=2, RA=0): t=1840000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL [t=1860000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=1950000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned 32-bit instr rdata mismatch\nTB_FAIL [t=1970000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n/workspace/XinBench2/silicon/.work/case_2001-cjk73pz9/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+        "message": "prefetch/FIFO functional verification failed (NR=2, RA=0): t=1840000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL [t=1860000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=1950000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned 32-bit instr rdata mismatch\nTB_FAIL [t=1970000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n/workspace/XinBench2/silicon/.work/case_2001-cjk73pz9/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+        "reason": "prefetch/FIFO functional verification failed (NR=2, RA=0): t=1840000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL [t=1860000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=1950000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned 32-bit instr rdata mismatch\nTB_FAIL [t=1970000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n/workspace/XinBench2/silicon/.work/case_2001-cjk73pz9/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+        "stage": "behavior",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "behavior",
+    "task_id": "case_2001",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "2e4cb57174ea347a4ff6991db825287588997845575ec644814b186cc7c18cef",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 2.692,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_2001/receipt.json",
+  "stage": "behavior",
+  "started": "2026-12-30T06:20:45+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "02e7f0f76666ba637991c8d544be51a577b444f7a98821195ff5e4736728dc3e",
+  "timeouts": [
+    [
+      250,
+      60,
+      300
+    ],
+    [
+      266,
+      60,
+      300
+    ],
+    [
+      294,
+      60,
+      300
+    ],
+    [
+      310,
+      60,
+      300
+    ],
+    [
+      328,
+      150,
+      600
+    ],
+    [
+      363,
+      600,
+      2400
+    ]
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "answer_sha256": "8d60d9bd835750413d5e2d6f5e0fd4afc49bffd18082f391854a4220d7a4c27e",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 4,
+  "edits_sha256": "c108220c2fcedecdeeb69962ec036802013641b20d55babca33c169fd607c9ec",
+  "exit": 0,
+  "finished": "2026-12-30T06:37:24+08:00",
+  "grader_passed": null,
+  "grader_sha256": "464bcb765e841e18adb472027d69a87c69acba9ecb1d8fc23446dbb451a7f17e",
+  "harness_sha256": "592250d005c57d92334a8ab1dccdceb719cd5f29c52cb8319fb6007794670587",
+  "id": "case_23013",
+  "input_sha256": "67f60145043ce58fe900887141bc4b143db23861d8ddd1700de09c31fe26199b",
+  "log_sha256": "a936085d09c875fc31ecc1315712c8a24e2b8d074c2897462e8bb47582c5572a",
+  "original_grader_sha256": "464bcb765e841e18adb472027d69a87c69acba9ecb1d8fc23446dbb451a7f17e",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "024624f89b19c6f1bc4026dc418ed607dc13e0649c5c55ca1df66fb3d94a8e47",
+  "receipt_sha256": "d7f612a020ed70f38903b60542d75ccc3793c32b26fd4206de622a02d0c3b569",
+  "reward": {
+    "reason": "Grader step timed out: Command '['/workspace/dram-bench/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/workspace/XinBench2/silicon/.work/case_23013-1hn0560h/solution/case_23013_grade_7v3rdd5t/pnr.tcl']' timed out after 600 seconds",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Grader step timed out: Command '['/workspace/dram-bench/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/workspace/XinBench2/silicon/.work/case_23013-1hn0560h/solution/case_23013_grade_7v3rdd5t/pnr.tcl']' timed out after 600 seconds",
+        "stage": "timeout",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "timeout",
+    "task_id": "case_23013",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "9b9eb49314ee775ae73965930fe2cd2d678fcad9658e42eceaa1d5676a70bb6e",
+  "role": "oracle",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 806.631,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_23013/receipt.json",
+  "stage": "timeout",
+  "started": "2026-12-30T06:23:57+08:00",
+  "status": "timeout",
+  "task_tree_sha256": "6299704fd668d823a451f730ffc4f2983d857b809c7500fd369a3170e3deae19",
+  "timeouts": []
+}

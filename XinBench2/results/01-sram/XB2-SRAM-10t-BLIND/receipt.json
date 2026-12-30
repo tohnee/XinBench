@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "d6e1f118b8345077297e586f9897cae2010989494e42d1699a00134f09930849",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[3,15,21]",
+  "answer_sha256": "aa0e63d913569cb53ff65de23eaef6068f5580b415ee8fd1a28ce941a7c4b9a1",
+  "usage": {
+    "input_tokens": 20618,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22533,
+    "reasoning_output_tokens": 22520
+  },
+  "status": "complete",
+  "id": "XB2-SRAM-10t-BLIND",
+  "ticket": "b356b9cd8b6f16bb3469c8288dca10485df16fc9c04f407f7f2774bdcbd266c4",
+  "end": "2026-12-29T22:34:41.503926+00:00",
+  "seconds": 472.829,
+  "receipt_sha256": "0e1594e90daa16831855d86a75c461fa8d4551adef734d01056603e663a28599"
+}

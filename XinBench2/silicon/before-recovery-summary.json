@@ -1,0 +1,1458 @@
+{
+  "as_of": "2026-12-30T07:43:25+08:00",
+  "counts": {
+    "contract": {
+      "failed": 1,
+      "n": 1,
+      "passed": 0,
+      "ungraded": 0
+    },
+    "extended": {
+      "failed": 5,
+      "n": 6,
+      "passed": 1,
+      "ungraded": 0
+    },
+    "original": {
+      "failed": 1,
+      "n": 1,
+      "passed": 0,
+      "ungraded": 0
+    },
+    "pending": {
+      "failed": 0,
+      "n": 0,
+      "passed": 0,
+      "ungraded": 0
+    }
+  },
+  "generation_requests": 0,
+  "input_receipts": 8,
+  "protocol_version": "XinBench 2.0",
+  "rows": [
+    {
+      "answer_sha256": "368dc19087d83889e9d9cc73bc591a718156f749df2d1616ea1f2653c0926aec",
+      "attempts": [
+        {
+          "backend": "other",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.other.oracle.json",
+              "profile": "original",
+              "seconds": 17.204,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "3b5a97637e894dcfc4d98f9467eb6541534c51188358720a6e6d4093a51a9807",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.other.starter.json",
+              "profile": "original",
+              "seconds": 4.591,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "a359d1cfb66af840c5b45f7765a31016aed08561172f7a75296d654b07ee57d3",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "post6",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.post6.oracle.json",
+              "profile": "original",
+              "seconds": 40.348,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "2b11a46ab17fef2353051cf6bdba4916ded6a9c7fb36f3dd02d281b177607e93",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.post6.starter.json",
+              "profile": "original",
+              "seconds": 3.396,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "82d0a777cbfea86070f24208d74da2028f0ba59069711cc0da5cbe697c3a0445",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "telemetry",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.telemetry.oracle.json",
+              "profile": "original",
+              "seconds": 10.856,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "f8a3c298619840173fe2cb02c38f7fa2601a9936577e79950d3e72122aa065f4",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_2001/original.telemetry.starter.json",
+              "profile": "original",
+              "seconds": 2.542,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "4f55ba031e23ca7b46625ad51863bea5d00fec02f95eca945331986ad3f9629f",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "linux",
+          "passed": false,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_2001/extended.linux.oracle.json",
+              "physical_inputs": {
+                "mapped_equal": true,
+                "normalized_tcl_equal": true,
+                "pdk_equal": true,
+                "raw_tcl_equal": false,
+                "seconds": [
+                  1327.134,
+                  1236.51
+                ]
+              },
+              "profile": "extended",
+              "seconds": 2581.799,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "d54159fa6a140a3f28604b1c5820adb52aaa94f95f60e75c587c7336bf6a330f",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_2001/extended.linux.starter.json",
+              "profile": "extended",
+              "seconds": 2.692,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "4e5a4bf45574628b4552ec2345b244fbc0e22d7a0f7b6f1009cfe76b42459b20",
+              "stage": "behavior",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_2001/extended.linux.submission.json",
+              "profile": "extended",
+              "seconds": 1028.303,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "timing",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "1c0a734fbdc640de005c3a21b91c269acc2b7df05dacf3223595eaece508ea7c",
+              "stage": "timing",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "linux",
+      "contract": "valid",
+      "diagnostic": {
+        "diagnosis": "entered_physical",
+        "passed": null,
+        "path": "diagnostics/case_2001.json",
+        "score": null,
+        "stage": "physical"
+      },
+      "evidence": [
+        "inputs/case_2001.json",
+        "diagnostics/case_2001.json",
+        "records/case_2001/original.other.oracle.json",
+        "records/case_2001/original.other.starter.json",
+        "records/case_2001/original.post6.oracle.json",
+        "records/case_2001/original.post6.starter.json",
+        "records/case_2001/original.telemetry.oracle.json",
+        "records/case_2001/original.telemetry.starter.json",
+        "records/case_2001/extended.linux.oracle.json",
+        "records/case_2001/extended.linux.starter.json",
+        "records/case_2001/extended.linux.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_2001",
+      "original_blocker": {
+        "current_host": "no_validated_native_route",
+        "evidence": [
+          {
+            "backend": "telemetry",
+            "path": "records/case_2001/original.telemetry.oracle.json",
+            "version": "OpenROAD e1af4a192d"
+          },
+          {
+            "backend": "other",
+            "path": "records/case_2001/original.other.oracle.json",
+            "version": "OpenROAD 26Q4"
+          },
+          {
+            "backend": "post6",
+            "path": "records/case_2001/original.post6.oracle.json",
+            "version": "OpenROAD 815563c764"
+          }
+        ],
+        "linux_measured_s": [
+          1327.134,
+          1236.51
+        ],
+        "next_condition": "未找到本机原限时路径。可另在原生 x86-64 机器验证官方构建，尚未实测。",
+        "observed": "PDN-0008",
+        "process_limit_s": 600,
+        "role": "oracle",
+        "stage": "pdn"
+      },
+      "passed": false,
+      "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+      "protocol": "extended",
+      "reason": "rise clock network latency spread 0.08787 ns exceeds 0.01750 ns",
+      "receipt_sha256": "e2003e137ac932a6b7f55590f3f69831ffefdbed7652d11aa6b098cb37727da3",
+      "receipt_status": "complete",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101,
+          202
+        ],
+        "pass_requires_all": true,
+        "skip_line": null,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_2001/receipt.json",
+      "stage": "timing",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "353eaa595640a27be2d4dbff5a6803b08f42ae08d98e55aa9bfc0fc5fd60b653",
+      "attempts": [
+        {
+          "backend": "other",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.other.oracle.json",
+              "profile": "original",
+              "seconds": 8.694,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "1f9d40b2f3d3dbf23cb8c26ae8c88f6480b4b010c8fa1c45a8f091597b57f921",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.other.starter.json",
+              "profile": "original",
+              "seconds": 2.546,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "0b4443ab14c01522c3a3673f5d68fd945d4f5ecb843eaa1a1b1279f9578ad3d5",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "post6",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.post6.oracle.json",
+              "profile": "original",
+              "seconds": 11.691,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "278ecbde97343950bc3bd72cea142621fe5d4fa318e5cf96acca7f99372f588d",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.post6.starter.json",
+              "profile": "original",
+              "seconds": 4.734,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "6b6c44c402c247d6a5389c9f8e8e031b0df8ddfbb3ff8dcfec678614f1a318b6",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "telemetry",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.telemetry.oracle.json",
+              "profile": "original",
+              "seconds": 8.063,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "707e1cae8dfef2d507cf01376f74772e5dd07893f1c8fe94b67e8506af7ef574",
+              "stage": "physical",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_9014/original.telemetry.starter.json",
+              "profile": "original",
+              "seconds": 2.099,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "8a7db8f6aec4cc4d8b27b15eaceab1245c6f681c5fc15e532dd6a2b509c9d5e8",
+              "stage": "behavior",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_rejected"
+        },
+        {
+          "backend": "linux",
+          "passed": false,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_9014/extended.linux.oracle.json",
+              "physical_inputs": {
+                "mapped_equal": true,
+                "normalized_tcl_equal": true,
+                "pdk_equal": true,
+                "raw_tcl_equal": false,
+                "seconds": [
+                  1646.951,
+                  1426.465
+                ]
+              },
+              "profile": "extended",
+              "seconds": 3093.357,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "0423f4d088f81752ae7aa9ccdde69ff4b9ad5a3dbf0d005b04cfd81f3fdfa2d1",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_9014/extended.linux.starter.json",
+              "profile": "extended",
+              "seconds": 3.009,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "behavior",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "8189b45ba32122a1d8caf5f74524c796fc38d8a890c8dec56d469e52859bd1b8",
+              "stage": "behavior",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_9014/extended.linux.submission.json",
+              "profile": "extended",
+              "seconds": 1555.72,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "6e5e4f3b0f6ce051ad923bc3f519bb4b3321fdd9aa3f5840fd99d8113514cd5e",
+              "stage": "physical",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "linux",
+      "contract": "valid",
+      "diagnostic": {
+        "diagnosis": "entered_physical",
+        "passed": null,
+        "path": "diagnostics/case_9014.json",
+        "score": null,
+        "stage": "physical"
+      },
+      "evidence": [
+        "inputs/case_9014.json",
+        "diagnostics/case_9014.json",
+        "records/case_9014/original.other.oracle.json",
+        "records/case_9014/original.other.starter.json",
+        "records/case_9014/original.post6.oracle.json",
+        "records/case_9014/original.post6.starter.json",
+        "records/case_9014/original.telemetry.oracle.json",
+        "records/case_9014/original.telemetry.starter.json",
+        "records/case_9014/extended.linux.oracle.json",
+        "records/case_9014/extended.linux.starter.json",
+        "records/case_9014/extended.linux.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_9014",
+      "original_blocker": {
+        "current_host": "no_validated_native_route",
+        "evidence": [
+          {
+            "backend": "telemetry",
+            "path": "records/case_9014/original.telemetry.oracle.json",
+            "version": "OpenROAD e1af4a192d"
+          },
+          {
+            "backend": "other",
+            "path": "records/case_9014/original.other.oracle.json",
+            "version": "OpenROAD 26Q4"
+          },
+          {
+            "backend": "post6",
+            "path": "records/case_9014/original.post6.oracle.json",
+            "version": "OpenROAD 815563c764"
+          }
+        ],
+        "linux_measured_s": [
+          1646.951,
+          1426.465
+        ],
+        "next_condition": "未找到本机原限时路径。可另在原生 x86-64 机器验证官方构建，尚未实测。",
+        "observed": "PDN-0008",
+        "process_limit_s": 600,
+        "role": "oracle",
+        "stage": "pdn"
+      },
+      "passed": false,
+      "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+      "protocol": "extended",
+      "reason": "placement, power, route or relay path coverage violation",
+      "receipt_sha256": "257abf3e7f6a71e0b323b327a62db1c808480c794b93b6d093f351feb5ea67da",
+      "receipt_status": "complete",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101,
+          202
+        ],
+        "pass_requires_all": true,
+        "skip_line": null,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_9014/receipt.json",
+      "stage": "physical",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "d0ebbb827373fa02ce7113d87407080afd53dbacb1916054c8a09003320d630f",
+      "attempts": [
+        {
+          "backend": "native",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_23010/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 482.636,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "pnr_sta_signoff",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "25d8fb02e161be8896a8919c4a30c4409db5c0aaaa7d8a7031057fc30caeb594",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23010/original.native.starter.json",
+              "profile": "original",
+              "seconds": 2.556,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "8d9d03483fb62071dc05039bcdc4c485de15d694d73355b74350ad1426e30e2c",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": null,
+              "path": "records/case_23010/original.native.submission.json",
+              "profile": "original",
+              "seconds": 766.039,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "timeout",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "25d4494a138db7052597b904e31a612fc32025dd515c7ac86fc84d19c111433e",
+              "stage": "timeout",
+              "status": "timeout"
+            }
+          },
+          "status": "submission_timeout"
+        },
+        {
+          "backend": "native",
+          "passed": false,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_23010/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 482.636,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "pnr_sta_signoff",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "25d8fb02e161be8896a8919c4a30c4409db5c0aaaa7d8a7031057fc30caeb594",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23010/original.native.starter.json",
+              "profile": "original",
+              "seconds": 2.556,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "8d9d03483fb62071dc05039bcdc4c485de15d694d73355b74350ad1426e30e2c",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_23010/extended.native.submission.json",
+              "profile": "extended",
+              "seconds": 902.464,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "pnr_sta_signoff",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "9f819ed40bdd0348613b3b4a5f7d59f9ac0025255d5c385da90896c329f676d7",
+              "stage": "pnr_sta_signoff",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "native",
+      "contract": "valid",
+      "control_protocol": "original",
+      "evidence": [
+        "inputs/case_23010.json",
+        "strict-controls/case_23010.json",
+        "records/case_23010/original.native.oracle.json",
+        "records/case_23010/original.native.starter.json",
+        "records/case_23010/original.native.submission.json",
+        "records/case_23010/extended.native.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_23010",
+      "original_blocker": {
+        "attempt_wall_s": 766.039,
+        "current_host": "possible_not_demonstrated",
+        "evidence": [
+          {
+            "path": "records/case_23010/original.native.submission.json"
+          }
+        ],
+        "grader_line": 830,
+        "next_condition": "同机原时限金标通过。负载下降时有机会在限时内取得答卷判决，当前未验证。",
+        "observed": "timeout",
+        "process_limit_s": 600,
+        "role": "submission",
+        "stage": "pnr",
+        "tool": "openroad"
+      },
+      "passed": false,
+      "prompt_sha256": "967c53e404f9bde7f006944fee7b6c2b06c475e289d1e0bb0cd468ad2c7988a4",
+      "protocol": "extended",
+      "reason": "GRT wirelength 2942635 um > 2650000 um; Post-GRT setup WNS -0.9118 ns < 0.0 ns",
+      "receipt_sha256": "52e5cd14b4e3ec1b202fa8baeecf2d1e47783a888f6978ca51c0cfdaa247c6dd",
+      "receipt_status": "complete",
+      "retry_link": "strict-controls/case_23010.json",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 738,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_23010/receipt.json",
+      "stage": "pnr_sta_signoff",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "8d60d9bd835750413d5e2d6f5e0fd4afc49bffd18082f391854a4220d7a4c27e",
+      "attempts": [
+        {
+          "backend": "native",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": null,
+              "path": "records/case_23013/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 806.631,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "timeout",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "923871a68b22f2c3666f143c0a2d832be898d56093751b044fc6b79f75e8d675",
+              "stage": "timeout",
+              "status": "timeout"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23013/original.native.starter.json",
+              "profile": "original",
+              "seconds": 50.92,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "13e7a02ebabc46f36091935a3098c591593de24855d69b241294e0849f9c48e6",
+              "stage": "functional",
+              "status": "verdict"
+            }
+          },
+          "status": "oracle_timeout"
+        },
+        {
+          "backend": "native",
+          "passed": true,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_23013/extended.native.oracle.json",
+              "profile": "extended",
+              "seconds": 1175.545,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "2169144ca7e8d27a11dca0774929b2b3dfef48953b3304f7cf9b4e3b311e55e1",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23013/extended.native.starter.json",
+              "profile": "extended",
+              "seconds": 61.982,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "7daff0642d7df95deead864a446a73567b92912e926f28f70b9112387c0f3ca4",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": true,
+              "path": "records/case_23013/extended.native.submission.json",
+              "profile": "extended",
+              "seconds": 646.339,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "1ed25beddf2bd953dee9c89bf576533a32c99d5589e30251f44217919ac09e2b",
+              "stage": "done",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "native",
+      "contract": "valid",
+      "evidence": [
+        "inputs/case_23013.json",
+        "records/case_23013/original.native.oracle.json",
+        "records/case_23013/original.native.starter.json",
+        "records/case_23013/extended.native.oracle.json",
+        "records/case_23013/extended.native.starter.json",
+        "records/case_23013/extended.native.submission.json"
+      ],
+      "failure_source": null,
+      "id": "case_23013",
+      "original_blocker": {
+        "attempt_wall_s": 806.631,
+        "current_host": "possible_not_demonstrated",
+        "evidence": [
+          {
+            "path": "records/case_23013/original.native.oracle.json"
+          }
+        ],
+        "grader_line": 454,
+        "next_condition": "原金标未在 600 秒内完成物理过程。降低并发可能改善，尚未证明本机可在原时限内完成全部控制。",
+        "observed": "timeout",
+        "process_limit_s": 600,
+        "role": "oracle",
+        "stage": "pnr",
+        "tool": "openroad"
+      },
+      "passed": true,
+      "prompt_sha256": "024624f89b19c6f1bc4026dc418ed607dc13e0649c5c55ca1df66fb3d94a8e47",
+      "protocol": "extended",
+      "receipt_sha256": "d7f612a020ed70f38903b60542d75ccc3793c32b26fd4206de622a02d0c3b569",
+      "receipt_status": "complete",
+      "score": 1,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 365,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 2,
+      "source": "XinBench/results/00-sil/case_23013/receipt.json",
+      "stage": "done",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "55a2529ee38addff2d48f1defdf89318f006108b57137028ba67dbe95fa29f49",
+      "attempts": [
+        {
+          "backend": "native",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_23014/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 989.407,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "950272b2a34ca3b1d5f3d36e8a8cfc85ffcbf49f4fc5ce8c35ba89f1b01509da",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23014/original.native.starter.json",
+              "profile": "original",
+              "seconds": 71.417,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "2b6c581dede2f9099b64f1ae6300ae4e53e01e7e934366150977a74f5ed52273",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": null,
+              "path": "records/case_23014/original.native.submission.json",
+              "profile": "original",
+              "seconds": 919.627,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "timeout",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "354b1eddca77d0c2b2ea47d2724ca125c349f73d281de7afe321d4efeaec65c5",
+              "stage": "timeout",
+              "status": "timeout"
+            }
+          },
+          "status": "submission_timeout"
+        },
+        {
+          "backend": "native",
+          "passed": false,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_23014/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 989.407,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "950272b2a34ca3b1d5f3d36e8a8cfc85ffcbf49f4fc5ce8c35ba89f1b01509da",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_23014/original.native.starter.json",
+              "profile": "original",
+              "seconds": 71.417,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "2b6c581dede2f9099b64f1ae6300ae4e53e01e7e934366150977a74f5ed52273",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_23014/extended.native.submission.json",
+              "profile": "extended",
+              "seconds": 771.759,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "b943e865a1d6835c93132e93735ba7043e8aed99cc28f7a3668d38d9d048018f",
+              "stage": "physical",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "native",
+      "contract": "valid",
+      "control_protocol": "original",
+      "evidence": [
+        "inputs/case_23014.json",
+        "strict-controls/case_23014.json",
+        "records/case_23014/original.native.oracle.json",
+        "records/case_23014/original.native.starter.json",
+        "records/case_23014/original.native.submission.json",
+        "records/case_23014/extended.native.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_23014",
+      "original_blocker": {
+        "attempt_wall_s": 919.627,
+        "current_host": "possible_not_demonstrated",
+        "evidence": [
+          {
+            "path": "records/case_23014/original.native.submission.json"
+          }
+        ],
+        "grader_line": 469,
+        "next_condition": "同机原时限金标通过。答卷触及物理时限，较低并发可能改善，当前未证明答卷在原时限内可完成。",
+        "observed": "timeout",
+        "process_limit_s": 600,
+        "role": "submission",
+        "stage": "pnr",
+        "tool": "openroad"
+      },
+      "passed": false,
+      "prompt_sha256": "379514fe0462c25f647e7147b74e19ddca213d21ea8f9392f34cda80c61befef",
+      "protocol": "extended",
+      "reason": "GRT wirelength 7595311 um > 6200000 um",
+      "receipt_sha256": "202b43cf982f1a3cf49a89a800fa6936183e7935d4878e32d66f30562d3f46a6",
+      "receipt_status": "complete",
+      "retry_link": "strict-controls/case_23014.json",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 374,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_23014/receipt.json",
+      "stage": "physical",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "898f7d89c4e6b1144bd1e47706436a70fd33709aa7f86d5d06df58536962c179",
+      "attempts": [
+        {
+          "backend": "native",
+          "passed": false,
+          "protocol": "original",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_25010/original.native.oracle.json",
+              "profile": "original",
+              "seconds": 290.119,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "97adca77e1599d7e01af0d068e2be1565943efe7e471f75c4db9a5b03a62aa98",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_25010/original.native.starter.json",
+              "profile": "original",
+              "seconds": 32.481,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "02a7f1a0917c893520ea978116cece9957b62bd66d8a4d38cb1d1ce57e7ddbaf",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_25010/original.native.submission.json",
+              "profile": "original",
+              "seconds": 2.783,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "structural",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "54d9392ba4095a325fbde72e43e2679c6bccdbd4b5df502c5bb7eaa5f5993618",
+              "stage": "structural",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "native",
+      "contract": "valid",
+      "evidence": [
+        "inputs/case_25010.json",
+        "records/case_25010/original.native.oracle.json",
+        "records/case_25010/original.native.starter.json",
+        "records/case_25010/original.native.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_25010",
+      "original_blocker": null,
+      "passed": false,
+      "prompt_sha256": "f39dbd37fac84aa04ca1e706c9a6c358f3de7e2d37bac02d19f76560002e116c",
+      "protocol": "original",
+      "reason": "Expected module `l0_to_bypass` in code/snitch_icache.sv",
+      "receipt_sha256": "51b3c41b609e37d2b542adf05b713f473e465ee4ee4d5453231818651b4dff9a",
+      "receipt_status": "complete",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 752,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_25010/receipt.json",
+      "stage": "structural",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "c4dc4828c99e3a52b93b362bf40633193654972e1dbef11c9d530fe4debd9f91",
+      "attempts": [
+        {
+          "backend": "native",
+          "passed": null,
+          "protocol": "original",
+          "roles": {
+            "starter": {
+              "grader_passed": null,
+              "path": "records/case_25017/original.native.starter.json",
+              "profile": "original",
+              "seconds": 122.009,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "timeout",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "51dcf83875d43bca43fbb6037cf9daedfc7060044844cf63c26d51e898d7af2d",
+              "stage": "timeout",
+              "status": "timeout"
+            }
+          },
+          "status": "starter_timeout"
+        },
+        {
+          "backend": "native",
+          "passed": false,
+          "protocol": "extended",
+          "roles": {
+            "oracle": {
+              "grader_passed": true,
+              "path": "records/case_25017/extended.native.oracle.json",
+              "profile": "extended",
+              "seconds": 838.963,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "physical",
+                  "verdict": "PASS"
+                },
+                {
+                  "seed": 202,
+                  "stage": "functional",
+                  "verdict": "PASS"
+                }
+              ],
+              "seeds_observed": 2,
+              "sha256": "be9408d7e814c57ad92518db17b47e7371eb1a8a191ec9bf8f5e962be82746b7",
+              "stage": "done",
+              "status": "verdict"
+            },
+            "starter": {
+              "grader_passed": false,
+              "path": "records/case_25017/extended.native.starter.json",
+              "profile": "extended",
+              "seconds": 113.586,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "functional",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "0034652e661e786c7a8c7d27e8483dbc7b4ced37b33504b2eae8a603f613953d",
+              "stage": "functional",
+              "status": "verdict"
+            },
+            "submission": {
+              "grader_passed": false,
+              "path": "records/case_25017/extended.native.submission.json",
+              "profile": "extended",
+              "seconds": 5.796,
+              "seed_stages": [
+                {
+                  "seed": 101,
+                  "stage": "structural",
+                  "verdict": "FAIL"
+                }
+              ],
+              "seeds_observed": 1,
+              "sha256": "23d95b41cc0f71ea06c729413edfe969339e511b7fa849410a2b17fc7b0f7e6f",
+              "stage": "structural",
+              "status": "verdict"
+            }
+          },
+          "status": "graded"
+        }
+      ],
+      "backend": "native",
+      "contract": "valid",
+      "evidence": [
+        "inputs/case_25017.json",
+        "records/case_25017/original.native.starter.json",
+        "records/case_25017/extended.native.oracle.json",
+        "records/case_25017/extended.native.starter.json",
+        "records/case_25017/extended.native.submission.json"
+      ],
+      "failure_source": "model_verifier_reject",
+      "id": "case_25017",
+      "original_blocker": {
+        "attempt_wall_s": 122.009,
+        "current_host": "possible_not_demonstrated",
+        "evidence": [
+          {
+            "path": "records/case_25017/original.native.starter.json"
+          }
+        ],
+        "grader_line": 722,
+        "next_condition": "扩时初始工程全程 113.586 秒，低于原编译上限。低并发有验证希望，未证明金标全部步骤都满足原限时。",
+        "observed": "timeout",
+        "process_limit_s": 120,
+        "role": "starter",
+        "stage": "compile",
+        "tool": "verilator"
+      },
+      "passed": false,
+      "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+      "protocol": "extended",
+      "reason": "Expected module `axi_burst_splitter_table` in code/snitch_axi_to_cache.sv",
+      "receipt_sha256": "f8d6981ea94de176290012c0e59dd5c3d01d7320e29236a55c45b8ca48593375",
+      "receipt_status": "complete",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 765,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "seeds_observed": 1,
+      "source": "XinBench/results/00-sil/case_25017/receipt.json",
+      "stage": "structural",
+      "status": "graded"
+    },
+    {
+      "answer_sha256": "faec2ba05a5b67d42e6560a85ca681e21e33d8388c1b654534a190ddd1b1bfac",
+      "attempts": [],
+      "contract": "invalid_unique_match",
+      "evidence": [
+        "inputs/case_25018.json"
+      ],
+      "failure_source": "model_submission_contract",
+      "id": "case_25018",
+      "original_blocker": null,
+      "passed": false,
+      "prompt_sha256": "31dffc9e78a37f94f865c90d7e2683c1d3d67bc3375275a900b8ac5591eb5e24",
+      "protocol": "contract",
+      "reason": "The old text in sequential edit 2 has 0 matches, exactly 1 required.",
+      "receipt_sha256": "9330029ab98a9bc408ea1cb309f8b8ef6a93dc7c592a55ad118be1041eff6b39",
+      "receipt_status": "complete",
+      "score": 0,
+      "seed_policy": {
+        "default_order": [
+          101,
+          202
+        ],
+        "original_pnr_seeds": [
+          101
+        ],
+        "pass_requires_all": true,
+        "skip_line": 761,
+        "stop_after_first_verifier_failure": true
+      },
+      "seeds": [
+        101,
+        202
+      ],
+      "source": "XinBench/results/00-sil/case_25018/receipt.json",
+      "stage": "submission",
+      "status": "contract_reject"
+    }
+  ],
+  "runner_hashes": {
+    "early.py": "61e4ae12f06873e3a7f86bab04ab8b28c4155796faad9b1f2eb0a1e7452cca4e",
+    "guest.py": "6eb18af1c0b4187bdfbe2e4c516923b9c1af783d5756ef837157bd31eada5cd7",
+    "physical.py": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+    "post6.py": "8498dc865ae59a14371b673eea099dabfc431e31df594789c09bf4a17fffdd53",
+    "replay.py": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+    "retry.py": "b7667f59295e17b531c249fbb1914ea9b042cff4c7186ecc50f3a69432606b51"
+  },
+  "source_commit": "00013f96c553e33902b1dfb569c1933facf8bf05",
+  "suite": "SiliconBench"
+}

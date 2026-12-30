@@ -1,0 +1,29 @@
+{
+  "build": 0,
+  "rc": 0,
+  "observe": {
+    "cycles": 2314582,
+    "init": 4,
+    "ready": 0,
+    "debt": 1023,
+    "busy": 227,
+    "concurrent": 502,
+    "cmd": 254,
+    "boundaries": 3,
+    "resets": 4,
+    "term_edges": 1674
+  },
+  "log": "0 Power-up and initialization\n100380000 Directed accesses and address extremes\n104320000 Walking address bits and boundary crossings\n125150000 Short pulses and termination timing sweeps\n135580000 Idle refresh and requests during busy periods\n327270000 Extended bursts across refresh intervals\n22128640000 Randomized traffic\n22406810000 Reset during an active write\n22538360000 Reset during an active read\n22639230000 Reset during refresh and reinitialization\n22746970000 Repeated accesses with varied spacing\n23145820000 Stimulus complete\n- stim.sv:408: Verilog $finish\nMON cycles=2314582 init=4 ready=0 debt=1023 busy=227 concurrent=502 cmd=254 boundaries=3 resets=4 term_edges=1674\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 23ms; walltime 25.297 s; speed 3.754 ms/s\n- Verilator: cpu 6.166 s on 1 threads; alloced 0 MB\n",
+  "dut_coverage": {
+    "v_line": {
+      "covered": 65,
+      "count": 71
+    },
+    "v_branch": {
+      "covered": 32,
+      "count": 36
+    }
+  },
+  "coverage_sha256": "496d572ef6b7282464a4fb9157cb1c70bd4de732da4cd73e92339a9d6b7fdefb",
+  "sample": "C '\u0001f\u0002app.sv\u0001l\u000211\u0001n\u00022\u0001t\u0002branch\u0001page\u0002v_branch/observe\u0001o\u0002if\u0001S\u000211\u0001h\u0002app.obs' 1023"
+}

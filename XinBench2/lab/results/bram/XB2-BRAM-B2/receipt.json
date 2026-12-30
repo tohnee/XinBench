@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "94ea95d13b7c5fab6df3f95edaf9ff4fdab624da2e8d8cf3d51c43cc1e87001b",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[3,1,1,1,2,2,0,2]",
+  "answer_sha256": "d6c6d4ce9ff2f6e7b46b3b1643bf175773e5468d00a2e767c1c45da5f6e6c6d4",
+  "usage": {
+    "input_tokens": 17314,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 13637,
+    "reasoning_output_tokens": 13614
+  },
+  "status": "complete",
+  "id": "XB2-BRAM-B2",
+  "ticket": "cb1d69b3ef73e5dc2883403dbce55470b8301fa97ab55744b4797e271073d83f",
+  "end": "2026-12-29T23:00:35.178147+00:00",
+  "seconds": 283.787,
+  "receipt_sha256": "891677bb6b3f77b1f8b231fb1202af6ffbcfe26786a61ba4bb3d626debab3e98"
+}

@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "f3cd43df5b0f40b474301cc29a01b6ed090ce1d391b297a1c54bfea917714aad",
+  "stderr_digest": "1c9ed9f584430b64f71922b62fd41308fb52341e9caad4bdf5f8063854a6484a",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[1920,4,1,5,6,2,508,1991,79,1,4,1]",
+  "answer_sha256": "33762b616f4e7cf6bfb8824c8be45f739e2c79346e8388b8886ff138b1850d24",
+  "usage": {
+    "input_tokens": 17099,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22152,
+    "reasoning_output_tokens": 22119
+  },
+  "status": "complete",
+  "id": "XB2-X-INTERLEAVE",
+  "ticket": "1e37ccdef96e5301de246f63b6a8ac6eca02394d8ee02fa0d2fd52cf40588541",
+  "end": "2026-12-29T22:46:14.979415+00:00",
+  "seconds": 459.267,
+  "receipt_sha256": "79ce60cc47bb1bfe499599435ab664d636aa935036817045c67b83d44feccef2"
+}

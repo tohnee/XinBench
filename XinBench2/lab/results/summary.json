@@ -1,0 +1,27 @@
+{
+  "sem": {
+    "n": 6,
+    "passed": 4,
+    "failed": 2,
+    "unknown": 0,
+    "strict": 4
+  },
+  "bram": {
+    "n": 4,
+    "passed": 4,
+    "failed": 0,
+    "unknown": 0,
+    "strict": 3
+  },
+  "all": {
+    "n": 10,
+    "passed": 8,
+    "failed": 2,
+    "unknown": 0,
+    "strict": 7
+  },
+  "pixels": {
+    "fields": 21,
+    "hits": 17
+  }
+}

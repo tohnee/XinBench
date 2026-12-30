@@ -1,0 +1,40 @@
+{
+  "source": "https://doi.org/10.57760/sciencedb.space.02792",
+  "version": "V1",
+  "author": "严强",
+  "license": "CC BY 4.0",
+  "acquired": "2026-12-30T06:37+08:00",
+  "verified_files": 11,
+  "total_bytes": 56532989,
+  "supplement_bytes": 27462576,
+  "maps": {
+    "Bit_Error_Map_Cl_SLC.fig": {
+      "shape": [
+        128,
+        40001
+      ],
+      "finite_points": 502,
+      "column_first": 10000,
+      "column_last": 50000
+    },
+    "Bit_Error_Map_Cl_SLC_1.fig": {
+      "shape": [
+        128,
+        37457
+      ],
+      "finite_points": 452,
+      "column_first": 10000,
+      "column_last": 47456
+    }
+  },
+  "common_domain": {
+    "column_first": 10000,
+    "column_last": 47456,
+    "first_markers": 481,
+    "second_markers": 452,
+    "shared_markers": 245,
+    "first_only": 236,
+    "second_only": 207
+  },
+  "supplemental_json_sha256": "e0aff39e682cced3ccc74920b35458baad290b31328fecd1026802d6ccc40032"
+}

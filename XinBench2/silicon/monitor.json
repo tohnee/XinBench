@@ -1,0 +1,8 @@
+{
+  "active": [],
+  "records": 45,
+  "started": "2026-12-30T07:50:06+08:00",
+  "state": "completed",
+  "summary": "2026-12-30T08:12:17+08:00 {'original': {'n': 5, 'passed': 1, 'failed': 4, 'ungraded': 0}, 'extended': {'n': 2, 'passed': 0, 'failed': 2, 'ungraded': 0}, 'contract': {'n': 1, 'passed': 0, 'failed': 1, 'ungraded': 0}, 'pending': {'n': 0, 'passed': 0, 'failed': 0, 'ungraded': 0}}\n",
+  "updated": "2026-12-30T08:13:23+08:00"
+}

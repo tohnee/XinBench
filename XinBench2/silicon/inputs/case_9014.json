@@ -1,0 +1,16 @@
+{
+  "answer_sha256": "353eaa595640a27be2d4dbff5a6803b08f42ae08d98e55aa9bfc0fc5fd60b653",
+  "contract": "valid",
+  "edit_count": 2,
+  "edits_sha256": "245b7d6b88fa67d436b9bba098ad80241987d58841f5ff99cf7dbe29a3848d43",
+  "harness_sha256": "c574175107c640f85dffba68e48a0a50fd9ca30815ca8095ac7ebb3931bab933",
+  "id": "case_9014",
+  "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+  "receipt_sha256": "257abf3e7f6a71e0b323b327a62db1c808480c794b93b6d093f351feb5ea67da",
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_9014/receipt.json",
+  "task_tree_sha256": "f67b8685891597571c51999abdb1b969358ce4e779dd8fddc866ad75cc534d26"
+}

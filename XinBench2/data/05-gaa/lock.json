@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-29T22:33:45.076142+00:00",
+  "binding": {
+    "version": "XinBench-2.0",
+    "stage": "05-gaa",
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "d4c23371a15f20d48e376cfe0c569ac8ffc450d489cbe565e84e3dc7a4a19f82",
+    "private": "ade65083ef254793657dbf48c8df2a2545071ccc437e45d0a18f90c7db063084",
+    "ids": [
+      "XB2-GAA-TEMP",
+      "XB2-GAA-STRESS",
+      "XB2-GAA-BIAS",
+      "XB2-GAA-SLOPE"
+    ]
+  },
+  "digest": "9c65550ac32a4e628a5826ac22ec9b3f50bdeb3d76451079656d71e65ae65d06"
+}

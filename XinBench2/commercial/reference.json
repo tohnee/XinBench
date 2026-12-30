@@ -1,0 +1,19 @@
+{
+  "rc": 0,
+  "summary": [
+    [
+      "4",
+      "0"
+    ]
+  ],
+  "lines": [
+    "100340.00ns INFO     test                               Time 100340.0: [PASS] dram_init_done asserted.",
+    "111440.00ns INFO     test                               Time 111440.0: [PASS] auto-refresh done (dram_busy=0).",
+    "212060.00ns INFO     test                               Time 212060.0: [PASS] dram_init_done asserted.",
+    "2270560.00ns INFO     test                               Time 2270560.0: [PASS] auto-refresh done (dram_busy=0).",
+    "2270560.00ns INFO     test                               = TEST DONE.  PASSED=4,  FAILED=0",
+    "2270560.00ns INFO     test                               Overall: [PASS]",
+    "=================== 1 passed, 1 warning in 143.45s (0:02:23) ==================="
+  ],
+  "tail": "* TESTS=1 PASS=1 FAIL=0 SKIP=0             2270560.00         130.37      17416.59  **\n                                                         ***************************************************************************************\nPASSED\n\n=============================== warnings summary ===============================\ntest_runner.py:17\n  $WORK/test_runner.py:17: PytestUnknownMarkWarning: Unknown pytest.mark.tb - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.tb\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=================== 1 passed, 1 warning in 143.45s (0:02:23) ===================\n"
+}

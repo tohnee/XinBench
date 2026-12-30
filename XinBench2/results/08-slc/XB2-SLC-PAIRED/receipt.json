@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "c041007d721f32d0583ba0ae18e4967bb6d8f969482b4f83926847763bd7371d",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[1360,4,23,26,29,14,32,21,1]",
+  "answer_sha256": "a7a3bcd60872ceb5352c5a104528837f12a89da85f4ce7be7816aa547ebe7c90",
+  "usage": {
+    "input_tokens": 17102,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6161,
+    "reasoning_output_tokens": 6135
+  },
+  "status": "complete",
+  "id": "XB2-SLC-PAIRED",
+  "ticket": "c3230609dc8eee840c2beba4fd33fe8f502232f6402e97ac7c48eff0c74b7e3c",
+  "end": "2026-12-29T22:42:27.996302+00:00",
+  "seconds": 141.16,
+  "receipt_sha256": "813fa51a53103931e20aadb1aa049b1d395fdbb62594396f276af03264f137cf"
+}

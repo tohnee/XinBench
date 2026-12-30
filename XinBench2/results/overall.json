@@ -1,0 +1,363 @@
+{
+  "version": "2.0",
+  "protocol": {
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "wall_seconds": 1800,
+    "max_total_tokens": 196608,
+    "max_output_tokens": 65536,
+    "turns": 1,
+    "tools": 0,
+    "fallback": false,
+    "retries": 0,
+    "token_cap_check": "post hoc"
+  },
+  "old_tickets": 72,
+  "old_model_requests": 0,
+  "original_19": {
+    "official_pass": 3,
+    "official_fail": 5,
+    "ungraded": 11,
+    "pass_at_1": null
+  },
+  "old_13": {
+    "extended": 2,
+    "original": 5,
+    "contract": 1,
+    "independent": 5
+  },
+  "new36": {
+    "n": 36,
+    "passed": 34,
+    "failed": 2,
+    "unknown": 0,
+    "strict": 27,
+    "pass_at_1": 0.9444444444444444
+  },
+  "lab": {
+    "n": 10,
+    "passed": 8,
+    "failed": 2,
+    "unknown": 0,
+    "strict": 7,
+    "pass_at_1": 0.8
+  },
+  "by_material_family": {
+    "3D NAND": {
+      "n": 11,
+      "passed": 11,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 8,
+      "pass_at_1": 1.0
+    },
+    "BRAM": {
+      "n": 4,
+      "passed": 4,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 3,
+      "pass_at_1": 1.0
+    },
+    "GAA": {
+      "n": 4,
+      "passed": 4,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 3,
+      "pass_at_1": 1.0
+    },
+    "HBM": {
+      "n": 1,
+      "passed": 1,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 1,
+      "pass_at_1": 1.0
+    },
+    "SEM": {
+      "n": 5,
+      "passed": 5,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 4,
+      "pass_at_1": 1.0
+    },
+    "SEM pixels": {
+      "n": 6,
+      "passed": 4,
+      "failed": 2,
+      "unknown": 0,
+      "strict": 4,
+      "pass_at_1": 0.6666666666666666
+    },
+    "SRAM": {
+      "n": 5,
+      "passed": 5,
+      "failed": 0,
+      "unknown": 0,
+      "strict": 4,
+      "pass_at_1": 1.0
+    }
+  },
+  "baseline": {
+    "win": 4,
+    "tie": 7
+  },
+  "first_request": "2026-12-29T22:26:48.672821+00:00",
+  "last_receipt": "2026-12-29T23:00:35.178147+00:00",
+  "requests": 36,
+  "distinct_tickets": 36,
+  "complete36": 36,
+  "all_actions": 76839,
+  "usage36": {
+    "input_tokens": 624704,
+    "output_tokens": 159826,
+    "reasoning_output_tokens": 159046,
+    "cached_input_tokens": 30720
+  },
+  "core26": {
+    "n": 26,
+    "passed": 26,
+    "failed": 0,
+    "unknown": 0,
+    "pass_at_1": 1.0,
+    "exact_or_optimal": 20,
+    "optimal_or_exact_at_1": 0.7692307692307693
+  },
+  "sensitivity11": [
+    {
+      "gate": "前 10%",
+      "basis_points": 1000,
+      "n": 11,
+      "model": 11,
+      "baseline": 11,
+      "expected_uniform": 1.11063,
+      "model_only": [],
+      "baseline_only": []
+    },
+    {
+      "gate": "前 5%",
+      "basis_points": 500,
+      "n": 11,
+      "model": 11,
+      "baseline": 10,
+      "expected_uniform": 0.55639,
+      "model_only": [
+        "XB2-SRAM-6t-BLIND"
+      ],
+      "baseline_only": []
+    },
+    {
+      "gate": "前 1%",
+      "basis_points": 100,
+      "n": 11,
+      "model": 11,
+      "baseline": 10,
+      "expected_uniform": 0.11215,
+      "model_only": [
+        "XB2-SRAM-6t-BLIND"
+      ],
+      "baseline_only": []
+    },
+    {
+      "gate": "前 0.5%",
+      "basis_points": 50,
+      "n": 11,
+      "model": 11,
+      "baseline": 8,
+      "expected_uniform": 0.05757,
+      "model_only": [
+        "XB2-BRAM-B2",
+        "XB2-GAA-TEMP",
+        "XB2-SRAM-6t-BLIND"
+      ],
+      "baseline_only": []
+    },
+    {
+      "gate": "前 0.1%",
+      "basis_points": 10,
+      "n": 11,
+      "model": 7,
+      "baseline": 5,
+      "expected_uniform": 0.01324,
+      "model_only": [
+        "XB2-GAA-TEMP",
+        "XB2-SRAM-6t-BLIND"
+      ],
+      "baseline_only": []
+    },
+    {
+      "gate": "全局最优",
+      "basis_points": 0,
+      "n": 11,
+      "model": 4,
+      "baseline": 3,
+      "expected_uniform": 0.00344,
+      "model_only": [
+        "XB2-SRAM-6t-BLIND"
+      ],
+      "baseline_only": []
+    }
+  ],
+  "replay_by_protocol": {
+    "contract": {
+      "n": 1,
+      "passed": 0,
+      "failed": 1,
+      "unknown": 0
+    },
+    "extended": {
+      "n": 2,
+      "passed": 0,
+      "failed": 2,
+      "unknown": 0
+    },
+    "independent": {
+      "n": 5,
+      "passed": 0,
+      "failed": 0,
+      "unknown": 5
+    },
+    "original": {
+      "n": 5,
+      "passed": 1,
+      "failed": 4,
+      "unknown": 0
+    }
+  },
+  "core_submitted": 26,
+  "core_receipts": 26,
+  "core_complete": 26,
+  "core_usage": {
+    "input_tokens": 452672,
+    "output_tokens": 129571,
+    "reasoning_output_tokens": 128967,
+    "cached_input_tokens": 22784
+  },
+  "core_family": {
+    "3D NAND": {
+      "n": 11,
+      "passed": 11,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 8,
+      "optimal_or_exact_at_1": 0.7272727272727273
+    },
+    "GAA": {
+      "n": 4,
+      "passed": 4,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 3,
+      "optimal_or_exact_at_1": 0.75
+    },
+    "HBM": {
+      "n": 1,
+      "passed": 1,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 1,
+      "optimal_or_exact_at_1": 1.0
+    },
+    "SEM": {
+      "n": 5,
+      "passed": 5,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 4,
+      "optimal_or_exact_at_1": 0.8
+    },
+    "SRAM": {
+      "n": 5,
+      "passed": 5,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 4,
+      "optimal_or_exact_at_1": 0.8
+    }
+  },
+  "core_kind": {
+    "blind": {
+      "n": 9,
+      "passed": 9,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 3,
+      "optimal_or_exact_at_1": 0.3333333333333333
+    },
+    "exact": {
+      "n": 15,
+      "passed": 15,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 15,
+      "optimal_or_exact_at_1": 1.0
+    },
+    "visible": {
+      "n": 2,
+      "passed": 2,
+      "failed": 0,
+      "unknown": 0,
+      "pass_at_1": 1.0,
+      "exact_or_optimal": 2,
+      "optimal_or_exact_at_1": 1.0
+    }
+  },
+  "core_start": "2026-12-29T22:26:48.672821+00:00",
+  "core_end": "2026-12-29T22:46:14.979415+00:00",
+  "core_portfolio_actions": 55503,
+  "core_positive": 26,
+  "core_negative": 681,
+  "recovery": {
+    "initial_as_of": "2026-12-30T07:43:25+08:00",
+    "initial_counts": {
+      "contract": {
+        "failed": 1,
+        "n": 1,
+        "passed": 0,
+        "ungraded": 0
+      },
+      "extended": {
+        "failed": 5,
+        "n": 6,
+        "passed": 1,
+        "ungraded": 0
+      },
+      "original": {
+        "failed": 1,
+        "n": 1,
+        "passed": 0,
+        "ungraded": 0
+      },
+      "pending": {
+        "failed": 0,
+        "n": 0,
+        "passed": 0,
+        "ungraded": 0
+      }
+    },
+    "initial_original_19": 4,
+    "attempted": [
+      "case_23010",
+      "case_23013",
+      "case_23014",
+      "case_25017"
+    ],
+    "acquired_original": [
+      "case_23010",
+      "case_23013",
+      "case_23014",
+      "case_25017"
+    ],
+    "final_original_19": 8,
+    "model_requests": 0
+  }
+}

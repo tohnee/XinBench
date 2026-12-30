@@ -1,0 +1,59 @@
+{
+  "219fd515a06c6e89c2ea3108b2356a5f4c1aea272e89f09529b0f463f05cb2f6": {
+    "id": "case_9014",
+    "mapped": "2085eb42af33fa0cf8f0ae6ed24c77915c9cb4db8949f2bb25f7ed30cb3cba14",
+    "normalized_tcl": "50f9de41aa72659087fc0129aa910a93a7a1ee48c49cc880c14162fa1ca1f161",
+    "observed": "2026-12-30T06:52:46+08:00",
+    "prior_seeds": [
+      {
+        "seed": "101",
+        "stage": "physical",
+        "verdict": "PASS"
+      }
+    ],
+    "tcl": "e628fd030d9a7c2e95c70516ab0f1eaa42a5284efad93f55517c794d5ba0d512",
+    "workspace_sha256": "1a573d5f25d7c00675dfb5930700742ffbb9190a41bd87881b8cd50e696cbf62"
+  },
+  "638c3e940fd415d15da0918c8196af2f6ba5e2e2630ad22e6cca7198e2cc77f6": {
+    "id": "case_9014",
+    "mapped": "2085eb42af33fa0cf8f0ae6ed24c77915c9cb4db8949f2bb25f7ed30cb3cba14",
+    "normalized_tcl": "50f9de41aa72659087fc0129aa910a93a7a1ee48c49cc880c14162fa1ca1f161",
+    "observed": "2026-12-30T06:45:09+08:00",
+    "prior_seeds": [],
+    "tcl": "9716cd37bef23aa361d50333d595459d47f6c07fc31270f0848419751dc8183a",
+    "workspace_sha256": "1a573d5f25d7c00675dfb5930700742ffbb9190a41bd87881b8cd50e696cbf62"
+  },
+  "744b26f2d11ac3e863320baaf4945584c4a13e2de9a1822855c6c2cfcfacf932": {
+    "id": "case_2001",
+    "mapped": "57b6577ec32a94acc850f7e31a42aee8d8bbc79f807761b4b7413fea35c6ea08",
+    "normalized_tcl": "851aa2a4bceb30a66e6aacff7e639c5b7be1d6d248eb1532226ed0ae2f46bc28",
+    "observed": "2026-12-30T06:45:09+08:00",
+    "prior_seeds": [
+      {
+        "seed": "101",
+        "stage": "physical",
+        "verdict": "PASS"
+      }
+    ],
+    "tcl": "2c64e98b181922881619fecfa20353161025e3a2d4166e620e0142983e773762",
+    "workspace_sha256": "6a4e1e8b0dc799ee154a4320f916023c55cccc1197482d4702ec00935663d79f"
+  },
+  "ede9d16b30f1f069f39ea58964078f2b908f7ebb0a868b5b90bace334c5d69b8": {
+    "id": "case_9014",
+    "mapped": "a5d4858bba704a12dd79611aca145b74805cf005411096dafaa9317b60da7e00",
+    "normalized_tcl": "a3ac1a0d412ab1428e9020469a02dfaf4579cbcb375b109d1124752369082752",
+    "observed": "2026-12-30T07:16:29+08:00",
+    "prior_seeds": [],
+    "tcl": "213627f844aad2d9270f0d87b927e05575c2a9c6d4051d622717dd10e9cdc58d",
+    "workspace_sha256": "15b0a2a27e142b22573a82ed9a3ef8d9e53f606c8c057c7e1fb09067254a12db"
+  },
+  "efca2f6fd37b92514da5e835785df27c11efab92710fb47e25bd6a5a490eae2b": {
+    "id": "case_2001",
+    "mapped": "990f097c05e56546d88245289d84f112267b9298c75661f90ed53bcdd91ff932",
+    "normalized_tcl": "afa78a036ff8c3ceb982a476be3c23d1c0f338a5cdde0542c95ae1e863b2a02a",
+    "observed": "2026-12-30T07:04:01+08:00",
+    "prior_seeds": [],
+    "tcl": "fb9f81e3d81fcd902a25ce8f93d0eb26767a3ada42d2502e97c805bb9b0cd2b2",
+    "workspace_sha256": "5995dfdd0c9717bf2cafaffc3cc9a93919cadb7d35e15ed13d028c026f904aa5"
+  }
+}

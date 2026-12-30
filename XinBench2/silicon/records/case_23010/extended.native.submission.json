@@ -1,0 +1,77 @@
+{
+  "answer_sha256": "d0ebbb827373fa02ce7113d87407080afd53dbacb1916054c8a09003320d630f",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 5,
+  "edits_sha256": "3420c4910e972148f99ae83f2a6bc37b45e84ceb560d9301c3f1315c4e0f6f65",
+  "exit": 0,
+  "finished": "2026-12-30T06:54:24+08:00",
+  "grader_passed": false,
+  "grader_sha256": "978ec60a32ad646ac61ca32225cf94d33b8d88bdf7cc55da7353b9b0b14f5aa7",
+  "harness_sha256": "bab591d4c5f2fc7d321689a892a1371c5988578da84f9d4b9be3520299f2973f",
+  "id": "case_23010",
+  "input_sha256": "3420c4910e972148f99ae83f2a6bc37b45e84ceb560d9301c3f1315c4e0f6f65",
+  "log_sha256": "e4556f04055daf4cb11d80e564d614b561ba9eb3bdf16440b6065b850f3ff7b8",
+  "original_grader_sha256": "12831fb43b02cf4fea745185576bd5803fdb4a8a7c3779cc65e25d43ff7cb14a",
+  "outer_seconds": 7200,
+  "profile": "extended",
+  "prompt_sha256": "967c53e404f9bde7f006944fee7b6c2b06c475e289d1e0bb0cd468ad2c7988a4",
+  "receipt_sha256": "52e5cd14b4e3ec1b202fa8baeecf2d1e47783a888f6978ca51c0cfdaa247c6dd",
+  "reward": {
+    "reason": "GRT wirelength 2942635 um > 2650000 um; Post-GRT setup WNS -0.9118 ns < 0.0 ns",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "GRT wirelength 2942635 um > 2650000 um; Post-GRT setup WNS -0.9118 ns < 0.0 ns",
+        "metrics": {
+          "grt_overflow": 0,
+          "grt_wirelength_um": 2942635.0,
+          "hold_slack_ns": 0.3029,
+          "tns_ns": -49.2013,
+          "wns_ns": -0.9118
+        },
+        "stage": "pnr_sta_signoff",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "pnr_sta_signoff",
+    "task_id": "case_23010",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "80de304eb06e90f2cb112ec9e3a86d6fc09f430350d939bb88bfe184e91967ed",
+  "role": "submission",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 902.464,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_23010/receipt.json",
+  "stage": "pnr_sta_signoff",
+  "started": "2026-12-30T06:39:22+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "3813419f4b95cb794c0c97178a0aa24219731b5b31342ca49262a06620fd7167",
+  "timeouts": [
+    [
+      684,
+      60,
+      300
+    ],
+    [
+      689,
+      120,
+      600
+    ],
+    [
+      725,
+      240,
+      960
+    ],
+    [
+      830,
+      600,
+      2400
+    ]
+  ]
+}

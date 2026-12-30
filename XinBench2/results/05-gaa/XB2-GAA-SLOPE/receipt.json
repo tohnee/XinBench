@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "5dc1f7d3738432b0723995c18df6755db5d4cf9cb4d77b7f33a37bcd7b1c54dc",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[174,1,1,7,5,1584,153677]",
+  "answer_sha256": "d7db5a1fd42790ed9940653dd77199221daca161b0a0938a31b6a748228813a2",
+  "usage": {
+    "input_tokens": 17217,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5883,
+    "reasoning_output_tokens": 5860
+  },
+  "status": "complete",
+  "id": "XB2-GAA-SLOPE",
+  "ticket": "7117352718804b0304322d58b68497a873f4a789ec6102145c01f847f2100e8c",
+  "end": "2026-12-29T22:36:50.628221+00:00",
+  "seconds": 141.164,
+  "receipt_sha256": "eb7db360d204e122342543417adbdf449269dd95476846a25f7184445855ff2b"
+}

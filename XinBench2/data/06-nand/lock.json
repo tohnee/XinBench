@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-29T22:34:05.754390+00:00",
+  "binding": {
+    "version": "XinBench-2.0",
+    "stage": "06-nand",
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "5ceed484351a17e2f484e57f50553fd6a3356899fcf0ac16eb8a82c2ab90b101",
+    "private": "d2f2776e54103a8bc795680a82766845def8bc28954ab84f46a69ad2faa4cc9a",
+    "ids": [
+      "XB2-NAND-B1",
+      "XB2-NAND-B2"
+    ]
+  },
+  "digest": "4fd3828c6f75aa54907720271d621696f94a8b710bad2d59bdf02416f208ac1d"
+}

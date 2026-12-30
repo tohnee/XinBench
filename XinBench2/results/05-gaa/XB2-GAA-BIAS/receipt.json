@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "678fbf3b3b10b1250af1abd8c6c2efbcb6d8b4e40b1db463dcb75f54b8646f96",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[67,104,81,129,462,563,103,127,-3,23,206,285]",
+  "answer_sha256": "85f9b8bbcca16fda335e519cb2604684f8aed4747cac8d151c025949854ed5c4",
+  "usage": {
+    "input_tokens": 17162,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1371,
+    "reasoning_output_tokens": 1340
+  },
+  "status": "complete",
+  "id": "XB2-GAA-BIAS",
+  "ticket": "e66592257bee6e3cf2f36d284e9402883a18bf6b507ae582a8a74ad04ad25cfd",
+  "end": "2026-12-29T22:34:29.467110+00:00",
+  "seconds": 39.12,
+  "receipt_sha256": "53622cf4a440aeb1cc35c32bf51094e26abf7a27c5b30307e29fff89bca1c586"
+}

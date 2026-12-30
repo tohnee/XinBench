@@ -1,0 +1,49 @@
+{
+  "answer_sha256": "d0ebbb827373fa02ce7113d87407080afd53dbacb1916054c8a09003320d630f",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 5,
+  "edits_sha256": "3420c4910e972148f99ae83f2a6bc37b45e84ceb560d9301c3f1315c4e0f6f65",
+  "exit": 0,
+  "finished": "2026-12-30T06:17:41+08:00",
+  "grader_passed": false,
+  "grader_sha256": "12831fb43b02cf4fea745185576bd5803fdb4a8a7c3779cc65e25d43ff7cb14a",
+  "harness_sha256": "bab591d4c5f2fc7d321689a892a1371c5988578da84f9d4b9be3520299f2973f",
+  "id": "case_23010",
+  "input_sha256": "518b9624f623b6415387e0b33005329294bdb8ad0b1f0ec2a98f6ee7745a5056",
+  "log_sha256": "ea01730687f77c8488c97780729aa15b0f90a7670c9e260dfa02a0044a9eba2f",
+  "original_grader_sha256": "12831fb43b02cf4fea745185576bd5803fdb4a8a7c3779cc65e25d43ff7cb14a",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "967c53e404f9bde7f006944fee7b6c2b06c475e289d1e0bb0cd468ad2c7988a4",
+  "receipt_sha256": "52e5cd14b4e3ec1b202fa8baeecf2d1e47783a888f6978ca51c0cfdaa247c6dd",
+  "reward": {
+    "reason": "Simulation failed (seed=101): 000216cf\n[ERR] Beat 19 mismatch at t=1355000:\n  got=0fffff667000000000000bd9a00000000\n  exp=0fffffe620000000000043f9800000000\n[ERR] Beat 20 mismatch at t=1365000:\n  got=0ffffea270000000000016a8a00000000\n  exp=00000000000000aa200000000fffe62a8\n[ERR] Beat 21 mismatch at t=1415000:\n  got=0ffffea270000000000016a8a00000000\n  exp=0000010ec000000000001543b00000000\n[ERR] Unexpected spurious done interrupt=01 at t=1445000\n[ERR] Unexpected spurious done interrupt=10 at t=1455000\n[ERR] Unexpected spurious done interrupt=01 at t=1465000\n[ERR] Done interrupt mismatch at t=1475000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=2355000: got=01 exp=10\n[ERR] Unexpected spurious done interrupt=10 at t=3425000\n[ERR] Unexpected spurious done interrupt=01 at t=3435000\n[ERR] Unexpected spurious done interrupt=10 at t=3445000\n[ERR] Unexpected spurious done interrupt=01 at t=3455000\n[ERR] Done interrupt mismatch at t=3465000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=4225000: got=01 exp=10\n[ERR] Done interrupt mismatch at t=5345000: got=10 exp=01\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5475000\n[ERR] Spurious extension bank A_MEN=1100 in non-INT8 mode at t=5495000\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5505000\n[ERR] Spurious extension bank A_MEN=1100 in non-INT8 mode at t=5515000\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5525000\n[ERR] Done interrupt mismatch at t=6445000: got=01 exp=10\n[ERR] Done interrupt mismatch at t=8135000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=8935000: got=01 exp=10\nSUMMARY: beats=156 intrs=0 errors=145 ext_men_viol=59\nTEST_FAIL\n/workspace/XinBench2/silicon/.work/case_23010-qnqgjljh/solution/case_23010_grade_colbecs5/tb_cacc.v:414: $finish(1) called at 9065000 (1ps)",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Simulation failed (seed=101): 000216cf\n[ERR] Beat 19 mismatch at t=1355000:\n  got=0fffff667000000000000bd9a00000000\n  exp=0fffffe620000000000043f9800000000\n[ERR] Beat 20 mismatch at t=1365000:\n  got=0ffffea270000000000016a8a00000000\n  exp=00000000000000aa200000000fffe62a8\n[ERR] Beat 21 mismatch at t=1415000:\n  got=0ffffea270000000000016a8a00000000\n  exp=0000010ec000000000001543b00000000\n[ERR] Unexpected spurious done interrupt=01 at t=1445000\n[ERR] Unexpected spurious done interrupt=10 at t=1455000\n[ERR] Unexpected spurious done interrupt=01 at t=1465000\n[ERR] Done interrupt mismatch at t=1475000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=2355000: got=01 exp=10\n[ERR] Unexpected spurious done interrupt=10 at t=3425000\n[ERR] Unexpected spurious done interrupt=01 at t=3435000\n[ERR] Unexpected spurious done interrupt=10 at t=3445000\n[ERR] Unexpected spurious done interrupt=01 at t=3455000\n[ERR] Done interrupt mismatch at t=3465000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=4225000: got=01 exp=10\n[ERR] Done interrupt mismatch at t=5345000: got=10 exp=01\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5475000\n[ERR] Spurious extension bank A_MEN=1100 in non-INT8 mode at t=5495000\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5505000\n[ERR] Spurious extension bank A_MEN=1100 in non-INT8 mode at t=5515000\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5525000\n[ERR] Done interrupt mismatch at t=6445000: got=01 exp=10\n[ERR] Done interrupt mismatch at t=8135000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=8935000: got=01 exp=10\nSUMMARY: beats=156 intrs=0 errors=145 ext_men_viol=59\nTEST_FAIL\n/workspace/XinBench2/silicon/.work/case_23010-qnqgjljh/solution/case_23010_grade_colbecs5/tb_cacc.v:414: $finish(1) called at 9065000 (1ps)",
+        "stage": "functional",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "functional",
+    "task_id": "case_23010",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "0a26b218060973b4f0c8400acc0f4f423ae4ecd65af205c619fc25100dae140e",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 2.556,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_23010/receipt.json",
+  "stage": "functional",
+  "started": "2026-12-30T06:17:39+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "3813419f4b95cb794c0c97178a0aa24219731b5b31342ca49262a06620fd7167",
+  "timeouts": []
+}

@@ -1,0 +1,74 @@
+{
+  "answer_sha256": "c4dc4828c99e3a52b93b362bf40633193654972e1dbef11c9d530fe4debd9f91",
+  "backend": "recovery",
+  "contract": "valid",
+  "edit_count": 6,
+  "edits_sha256": "7d357cbd435573541d635e5116e32b9adff3d46080469279b79eb3fb763fa51f",
+  "execution_backend": "native",
+  "exit": 0,
+  "finish_loadavg": [
+    206.958984375,
+    211.9287109375,
+    304.10400390625
+  ],
+  "finished": "2026-12-30T07:50:30+08:00",
+  "grader_passed": true,
+  "grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "harness_sha256": "743bb8ccbb7b2ce22e10b9a1d003b3e1eb05e9414fc581daa3971041f28e4062",
+  "id": "case_25017",
+  "input_sha256": "6df3ae83602cd47fe3d0aa1b62d49821d9a845ec4f38575ca1db208ef2f7257d",
+  "log_sha256": "43eea9ca6ee22c59de47d630122f8410112726ec74535bd09b3ff176e9b1b20b",
+  "original_grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+  "receipt_sha256": "f8d6981ea94de176290012c0e59dd5c3d01d7320e29236a55c45b8ca48593375",
+  "reservation": {
+    "path": "recovery/case_25017.oracle.json",
+    "sha256": "bc5553f5f50279fdc6f69deacd25cda9349a64298dbb125c348db3170b5dd2fa"
+  },
+  "reward": {
+    "reward": 1.0,
+    "score": 1.0,
+    "seed_results": [
+      {
+        "detail": "All RTL, synthesis, PDN, GRT (ovf=0, wl=2577991um), and post-GRT STA (WNS=0.0000ns, hold=0.3054ns) checks passed",
+        "metrics": {
+          "grt_overflow": 0,
+          "grt_wirelength_um": 2577991.0,
+          "hold_slack_ns": 0.3054,
+          "setup_slack_ns": 0.9715,
+          "tns_ns": 0.0,
+          "wns_ns": 0.0
+        },
+        "stage": "physical",
+        "verdict": "PASS"
+      },
+      {
+        "detail": "RTL functional simulation, SDC/floorplan checks, and synthesis passed for seed=202",
+        "metrics": {
+          "pnr_skipped": true,
+          "sram_macros": 10
+        },
+        "stage": "functional",
+        "verdict": "PASS"
+      }
+    ],
+    "task_id": "case_25017",
+    "verdict": "PASS"
+  },
+  "reward_sha256": "b6b2e9fa68f347024787f5b06b72e444e655a4a6ce4b32ff4f25d258394c1fce",
+  "role": "oracle",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 124.409,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25017/receipt.json",
+  "stage": "done",
+  "started": "2026-12-30T07:48:25+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "7078434c80396aaf4fc47820e2ab76ffadf3164c0dc175e3696434b95cbc559f",
+  "timeouts": []
+}

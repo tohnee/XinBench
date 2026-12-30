@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "387aa2f81576c2856d31c50dd47d3c212831b9abfafac1008aa9b2d7180d488a",
+  "stderr_digest": "6ae35561c99aa60bd812e9d0f64c8048cb713fd1fab3e8585943ae8669cecc8c",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[23,21,19,4,11,5,14,7,43,169,1]",
+  "answer_sha256": "f2abca5b013b5b1687e66fefa6e07359076841ca1f02549900023a4a6f8f56b2",
+  "usage": {
+    "input_tokens": 17294,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4545,
+    "reasoning_output_tokens": 4516
+  },
+  "status": "complete",
+  "id": "XB2-X-ASSIGN",
+  "ticket": "5b81e19aa262e79cb7094c72bc469c44f0020e4510f80f7f47242c2aa468ef26",
+  "end": "2026-12-29T22:40:22.064682+00:00",
+  "seconds": 106.328,
+  "receipt_sha256": "1d826f566d988804c99da427078f3c679d85a5fcd0f683e852a19e0cd7280dc3"
+}

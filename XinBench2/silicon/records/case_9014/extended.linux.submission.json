@@ -1,0 +1,99 @@
+{
+  "answer_sha256": "353eaa595640a27be2d4dbff5a6803b08f42ae08d98e55aa9bfc0fc5fd60b653",
+  "backend": "linux",
+  "backend_sha256": "a28d37f918ad56146b3b535c65cd429366a0aa04df9c538e09fd7424009d42c1",
+  "contract": "valid",
+  "driver_sha256": "c07f0e679e3165349ce2b1a8b02e29b83bfe53d29649d262db71508226ab9b84",
+  "edit_count": 2,
+  "edits_sha256": "245b7d6b88fa67d436b9bba098ad80241987d58841f5ff99cf7dbe29a3848d43",
+  "exit": 0,
+  "finished": "2026-12-30T07:42:17+08:00",
+  "grader_passed": false,
+  "grader_sha256": "4adc66d7a3f11851313fbd9a36e4ac0167f13ec4ee26b08f5e38f22d733fd565",
+  "harness_sha256": "c574175107c640f85dffba68e48a0a50fd9ca30815ca8095ac7ebb3931bab933",
+  "id": "case_9014",
+  "input_sha256": "245b7d6b88fa67d436b9bba098ad80241987d58841f5ff99cf7dbe29a3848d43",
+  "log_sha256": "9ca60d71d690388d859b24017792c4502e4da94e1c212d2072291ff3d66b6499",
+  "original_grader_sha256": "a1af0a12940f2592c1bd2d30014ac68fd09e5022e674fbd32c4e2ca6fa1b605b",
+  "outer_seconds": 7200,
+  "physical_calls": [
+    {
+      "errors": [
+        "GRT-0116"
+      ],
+      "input_sha256": {
+        "flow.tcl": "213627f844aad2d9270f0d87b927e05575c2a9c6d4051d622717dd10e9cdc58d",
+        "mapped.v": "a5d4858bba704a12dd79611aca145b74805cf005411096dafaa9317b60da7e00",
+        "pdk/256.lef": "246405148ef9df63af32d955f20491c4d087678d03cbfec3eb3ad6653fc8d4c3",
+        "pdk/256.lib": "c3eb5ef42af1af7d0f8eb6bc59952f2f6e0f045aff0b5066c028a7a4ff95ae81",
+        "pdk/256.v": "7f4d1d17a64e29b35bdf765d620dcedc5e367c38e95d08f3a80a6793fa2c7126",
+        "pdk/256_stub.v": "4fe2a528def8d0114f778643abec317c323e7d6744089b101a4f75e19b3fe70e",
+        "pdk/LICENSE.IHP": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "pdk/core.v": "e2e43ec0159cbc34662fe91114e8cb03a697a2a829ad63b0d4f06631908ea787",
+        "pdk/sg13g2_stdcell.lef": "9942e96fb5df56b40f1cac30e1b118e88a34c842b3263a9c285077c2801fae2b",
+        "pdk/sg13g2_stdcell_typ_1p20V_25C.lib": "f3b97e2af56e61f340c5b316d9a352fd54afda130841ec528e8bc2c22411a077",
+        "pdk/sg13g2_tech.lef": "3b05b1b0c9752e14d5153a5aa1594e34a883df6b1acaa84af377cef521f76bb9"
+      },
+      "output_sha256": {
+        ".physical-exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        ".physical-out": "0282525557573b98f7770dede72f9dffd56f4429f44c27e1e3d72d81d35c5c75"
+      },
+      "returncode": 1,
+      "seconds": 1550.359,
+      "version": "26Q2-1164-g08f67ee5ec"
+    }
+  ],
+  "profile": "extended",
+  "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+  "receipt_sha256": "257abf3e7f6a71e0b323b327a62db1c808480c794b93b6d093f351feb5ea67da",
+  "reward": {
+    "reason": "placement, power, route or relay path coverage violation",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "message": "placement, power, route or relay path coverage violation",
+        "stage": "physical",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "physical",
+    "task_id": "case_9014",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "c99cd44fe335b0fd0532d4ad177ad235001e3d0003671c2a01e840b7d5c56098",
+  "role": "submission",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 1555.72,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_9014/receipt.json",
+  "stage": "physical",
+  "started": "2026-12-30T07:16:21+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "f67b8685891597571c51999abdb1b969358ce4e779dd8fddc866ad75cc534d26",
+  "timeouts": [
+    [
+      223,
+      60,
+      300
+    ],
+    [
+      240,
+      60,
+      300
+    ],
+    [
+      259,
+      150,
+      600
+    ],
+    [
+      295,
+      600,
+      2400
+    ]
+  ]
+}

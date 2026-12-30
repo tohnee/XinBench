@@ -1,0 +1,49 @@
+{
+  "answer_sha256": "898f7d89c4e6b1144bd1e47706436a70fd33709aa7f86d5d06df58536962c179",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 7,
+  "edits_sha256": "e8adb0a68e9b7896744e3ddadec4e24583e04a260f4b9a7d26bff1f64b921437",
+  "exit": 0,
+  "finished": "2026-12-30T06:18:12+08:00",
+  "grader_passed": false,
+  "grader_sha256": "379afa805b4d8296e56cbb625d9abe4c26ba92ad519872d97ce7d1818d07efdf",
+  "harness_sha256": "f499fd6088ecd9642fc2b6f2e8a54d39d399b229c4857b0eda86e1f4916d0587",
+  "id": "case_25010",
+  "input_sha256": "dc7a5ec807adff71d67dd3f134c51d72d8049bdd3358f87f330a56bd0d612923",
+  "log_sha256": "a31a03af04662ce1fe4afd6c8d23488da6c77d5d7829abe9eeb2b37078cba7bc",
+  "original_grader_sha256": "379afa805b4d8296e56cbb625d9abe4c26ba92ad519872d97ce7d1818d07efdf",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "f39dbd37fac84aa04ca1e706c9a6c358f3de7e2d37bac02d19f76560002e116c",
+  "receipt_sha256": "51b3c41b609e37d2b542adf05b713f473e465ee4ee4d5453231818651b4dff9a",
+  "reward": {
+    "reason": "Simulation failed (seed=101): TB_ERR [T2a_beat0_slverr]: port=0 addr=0x0000e008 got=(err=0, data=0x0f3d8ba8) exp=(err=1, data=0x00000000)\nTB_ERR [T2a_beat1_slverr]: port=1 addr=0x0000e404 got=(err=0, data=0x0f3e8fa4) exp=(err=1, data=0x00000000)\nTB_ERR [T2a_no_errored_alloc]: Errored line 0xE000 was cached without re-fetching!\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002004 got=(err=0, data=0x3c3e4ba4) exp=(err=0, data=0xcafe0001)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002044 got=(err=0, data=0x2c2e4be4) exp=(err=0, data=0xcafe0101)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002084 got=(err=0, data=0x1c1e4b24) exp=(err=0, data=0xcafe0201)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002104 got=(err=0, data=0x7c7e4aa4) exp=(err=0, data=0xcafe0401)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002144 got=(err=0, data=0x6c6e4ae4) exp=(err=0, data=0xcafe0501)\nTB_ERR [T3b_no_stale_coalesce]: port=0 addr=0x00002804 got=(err=0, data=0x3e3e43a4) exp=(err=0, data=0xdead2801)\nTEST_FAIL: 9 errors detected.\n[36305000] %Fatal: tb_icache.sv:424: Assertion failed in tb_icache.unnamedblk1: Simulation failed\n%Error: /workspace/XinBench2/silicon/.work/case_25010-5k6n94og/solution/case_25010_grade_2kc4khrn/tb_icache.sv:424: Verilog $stop\nAborting...",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Simulation failed (seed=101): TB_ERR [T2a_beat0_slverr]: port=0 addr=0x0000e008 got=(err=0, data=0x0f3d8ba8) exp=(err=1, data=0x00000000)\nTB_ERR [T2a_beat1_slverr]: port=1 addr=0x0000e404 got=(err=0, data=0x0f3e8fa4) exp=(err=1, data=0x00000000)\nTB_ERR [T2a_no_errored_alloc]: Errored line 0xE000 was cached without re-fetching!\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002004 got=(err=0, data=0x3c3e4ba4) exp=(err=0, data=0xcafe0001)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002044 got=(err=0, data=0x2c2e4be4) exp=(err=0, data=0xcafe0101)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002084 got=(err=0, data=0x1c1e4b24) exp=(err=0, data=0xcafe0201)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002104 got=(err=0, data=0x7c7e4aa4) exp=(err=0, data=0xcafe0401)\nTB_ERR [T3_post_flush_inflight_line]: port=0 addr=0x00002144 got=(err=0, data=0x6c6e4ae4) exp=(err=0, data=0xcafe0501)\nTB_ERR [T3b_no_stale_coalesce]: port=0 addr=0x00002804 got=(err=0, data=0x3e3e43a4) exp=(err=0, data=0xdead2801)\nTEST_FAIL: 9 errors detected.\n[36305000] %Fatal: tb_icache.sv:424: Assertion failed in tb_icache.unnamedblk1: Simulation failed\n%Error: /workspace/XinBench2/silicon/.work/case_25010-5k6n94og/solution/case_25010_grade_2kc4khrn/tb_icache.sv:424: Verilog $stop\nAborting...",
+        "stage": "functional",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "functional",
+    "task_id": "case_25010",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "f980e4d4e3897a062e6fa2057c17dd828f5a2f5d2159271c3e3e8258bed4b277",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 32.481,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25010/receipt.json",
+  "stage": "functional",
+  "started": "2026-12-30T06:17:39+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "df78507e73707352193977e3e1cf08fae8731a2aa1d7187f4c1273bd2ecde682",
+  "timeouts": []
+}

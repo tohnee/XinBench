@@ -1,0 +1,47 @@
+{
+  "Bit_Error_Map_Cl_TLC.fig": {
+    "md5": "eee7c1d46d2196e7d375e7dc4ff2e5e9",
+    "sha256": "0a5e3ba31f3cff335c2c92b5392eb32296a8d7a0753ce2bceb86028b4ededf68",
+    "bytes": 9665089
+  },
+  "Bit_Error_Map_Cl_TLC_1.fig": {
+    "md5": "b69171a82a7f8e6f453bd3fbe1644a05",
+    "sha256": "454853ab5104ada08ffc66b810ede2c5e7e13e2d43ff37d8fe82e88494021183",
+    "bytes": 9673178
+  },
+  "Bit_Error_Map_TLC_Before.fig": {
+    "md5": "989f38c2b17e8f55eb647fdebb64225a",
+    "sha256": "d43ea82c77de952b84ebebf41eb40d16591bb0158321a5b430359ff43bf6e0e4",
+    "bytes": 9619300
+  },
+  "Data_Pattern_Cl.fig": {
+    "md5": "b45bf44f3bf4330ec0298647cf431e6f",
+    "sha256": "cbcc653dc83035c4d69e040a2741380b19d99f4f4df003e468df49e98a256493",
+    "bytes": 20737
+  },
+  "Data_Pattern_Ta.fig": {
+    "md5": "327ab5eb6c0590a53f020618f996b0c1",
+    "sha256": "e7eda919d87b776d0e14d22cf9592c001f00033dc6b01479855f766955bcc8da",
+    "bytes": 21370
+  },
+  "Layer_Error_Cl_SLC.fig": {
+    "md5": "133a599ff2cf6986fb8d045af46a1c0c",
+    "sha256": "332398df25e089755cde34bbb8718356decc4e3e398982304b57d742c502de7a",
+    "bytes": 13573
+  },
+  "Layer_Error_Cl_TLC.fig": {
+    "md5": "dcdb6a50ad64ed52125763cda2ecad09",
+    "sha256": "613e518548b1dad566c6c3d7d4dbb94224c14b1ad4b3eb5bfde5f024d3687ed8",
+    "bytes": 13705
+  },
+  "YMTC_Fluent_Cl.fig": {
+    "md5": "fc82a904924ab402737037e3a443c067",
+    "sha256": "cc1ed31b13021106a5b3809008804bf618b58dae6bdc36e8d7b4026ea9c7a7f3",
+    "bytes": 21309
+  },
+  "YMTC_Fluent_Ta.fig": {
+    "md5": "e07397c41abaa4b768f838c7f722d6d9",
+    "sha256": "b7848e617d4f70b5b34b607fbc48989c16659c65c9ea162d566474ff67e38a70",
+    "bytes": 22152
+  }
+}

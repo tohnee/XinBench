@@ -1,0 +1,49 @@
+{
+  "answer_sha256": "55a2529ee38addff2d48f1defdf89318f006108b57137028ba67dbe95fa29f49",
+  "backend": "native",
+  "contract": "valid",
+  "edit_count": 5,
+  "edits_sha256": "1de6d033e4e909e69d342db5b7c942db25d8e429d23c62eee0de8a1d20d2218b",
+  "exit": 0,
+  "finished": "2026-12-30T06:38:37+08:00",
+  "grader_passed": false,
+  "grader_sha256": "9297a42bf5dd66326bb6f9b0b64b19c0172c64c4297783651fa38f9b07c4f1ae",
+  "harness_sha256": "46a25fb54c1673d5496675d824a557c9d0df4cd57f1bcbc0d8ce416b5a03a166",
+  "id": "case_23014",
+  "input_sha256": "aa2a7a8a3f3cfd8b3d57a20dd8df70430f8dee3f5d07308f3af196dd2df6306b",
+  "log_sha256": "c59281d091628de946695c96fbe55c0b759c99d50877711a919e046f4b6ef03e",
+  "original_grader_sha256": "9297a42bf5dd66326bb6f9b0b64b19c0172c64c4297783651fa38f9b07c4f1ae",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "379514fe0462c25f647e7147b74e19ddca213d21ea8f9392f34cda80c61befef",
+  "receipt_sha256": "202b43cf982f1a3cf49a89a800fa6936183e7935d4878e32d66f30562d3f46a6",
+  "reward": {
+    "reason": "Simulation failed (seed=101): FAIL_CACHE: P1 Set 63 PLRU failed to retain all 4 ways (extra fills=4)\n[1815] %Fatal: tb.sv:271: Assertion failed in tb.unnamedblk8.unnamedblk9: p1_plru_alloc\n%Error: /workspace/XinBench2/silicon/.work/case_23014-rhjdmzx4/solution/case_23014_grade_8ihjmlkv/tb.sv:271: Verilog $stop\nAborting...",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Simulation failed (seed=101): FAIL_CACHE: P1 Set 63 PLRU failed to retain all 4 ways (extra fills=4)\n[1815] %Fatal: tb.sv:271: Assertion failed in tb.unnamedblk8.unnamedblk9: p1_plru_alloc\n%Error: /workspace/XinBench2/silicon/.work/case_23014-rhjdmzx4/solution/case_23014_grade_8ihjmlkv/tb.sv:271: Verilog $stop\nAborting...",
+        "stage": "functional",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "functional",
+    "task_id": "case_23014",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "fa77bd0f60ac753d4826e5bf7136b392d659263629aab5cc326041773a05a487",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 71.417,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_23014/receipt.json",
+  "stage": "functional",
+  "started": "2026-12-30T06:37:25+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "da3547628ceaefb7f146f84b6c4ce5d31525a2f21b3ba5f109eb0fb466f84dd7",
+  "timeouts": []
+}

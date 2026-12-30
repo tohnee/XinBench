@@ -1,0 +1,59 @@
+{
+  "answer_sha256": "c4dc4828c99e3a52b93b362bf40633193654972e1dbef11c9d530fe4debd9f91",
+  "backend": "recovery",
+  "contract": "valid",
+  "edit_count": 6,
+  "edits_sha256": "7d357cbd435573541d635e5116e32b9adff3d46080469279b79eb3fb763fa51f",
+  "execution_backend": "native",
+  "exit": 0,
+  "finish_loadavg": [
+    172.111328125,
+    213.91796875,
+    319.47607421875
+  ],
+  "finished": "2026-12-30T07:48:25+08:00",
+  "grader_passed": false,
+  "grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "harness_sha256": "743bb8ccbb7b2ce22e10b9a1d003b3e1eb05e9414fc581daa3971041f28e4062",
+  "id": "case_25017",
+  "input_sha256": "0e99c0796b200bba15d2487e4d4f140a7660562925a94d076688b99dc1923bfa",
+  "log_sha256": "57affc97555c741b7ed8c29e760a2e5839c4a7b847f140006eebee29c7d1edd5",
+  "original_grader_sha256": "fae5dd4ba3113c72f9c383f0365f325bd36ed47e4f28d3cd77cd9047fe35ae02",
+  "outer_seconds": 1200,
+  "profile": "original",
+  "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+  "receipt_sha256": "f8d6981ea94de176290012c0e59dd5c3d01d7320e29236a55c45b8ca48593375",
+  "reservation": {
+    "path": "recovery/case_25017.starter.json",
+    "sha256": "134943dbe98fc9eb09a8eb535e553d969b955e981c0ec7cc0b589b5475f83234"
+  },
+  "reward": {
+    "reason": "Simulation failed (seed=101): TEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 3us; walltime 0.008 s; speed 644.068 us/s\n- Verilator: cpu 0.005 s on 1 threads; alloced 0 MB",
+    "reward": 0.0,
+    "score": 0.0,
+    "seed_results": [
+      {
+        "detail": "Simulation failed (seed=101): TEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\nTEST_FAIL: Phase 3 BURST_FIXED failed to bypass cache onto streaming FIFO\n- /workspace/XinBench2/silicon/.work/case_25017-dc8jc9v3/solution/case_25017_grade_lwm641it/tb_ro_cache.sv:395: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.38\n- Verilator: $finish at 3us; walltime 0.008 s; speed 644.068 us/s\n- Verilator: cpu 0.005 s on 1 threads; alloced 0 MB",
+        "stage": "functional",
+        "verdict": "FAIL"
+      }
+    ],
+    "stage": "functional",
+    "task_id": "case_25017",
+    "verdict": "FAIL"
+  },
+  "reward_sha256": "d8d3346c3e4b55f6f6091174dcafb366feb079530b06cd0f1fa094495d6fd1b1",
+  "role": "starter",
+  "runner_sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49",
+  "seconds": 24.252,
+  "seeds": [
+    101,
+    202
+  ],
+  "source": "XinBench/results/00-sil/case_25017/receipt.json",
+  "stage": "functional",
+  "started": "2026-12-30T07:48:01+08:00",
+  "status": "verdict",
+  "task_tree_sha256": "7078434c80396aaf4fc47820e2ab76ffadf3164c0dc175e3696434b95cbc559f",
+  "timeouts": []
+}

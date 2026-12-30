@@ -1,0 +1,579 @@
+{
+  "paper_doi": "10.1038/s41598-020-62539-1",
+  "authors": "Coulon et al.",
+  "paper_url": "https://doi.org/10.1038/s41598-020-62539-1",
+  "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7101372/fullTextXML",
+  "xml_sha256": "14baf642266921a2f885d1c151de36a5b9c54f97345ec2562a49b4f01535b0d5",
+  "license": "CC BY 4.0",
+  "table_1_reported_depth_uncertainty_nm": 50,
+  "notes": "Paper conditions bind to full panels. View and scale readings are local observations. Pixel coordinates are zero-based estimates. No per-hole annotations.",
+  "images": {
+    "Figure1.a.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 900,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 550,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 244,
+        "last_x_px": 368.5,
+        "y_px": 271,
+        "span_px": 124.5,
+        "nm_per_px_estimate": 16.0643
+      }
+    },
+    "Figure1.a_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 900,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 550,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.b.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 5000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          4.0,
+          0.0
+        ],
+        "reported_depth_nm": 3000,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 214.5,
+        "last_x_px": 369.5,
+        "y_px": 272,
+        "span_px": 155.0,
+        "nm_per_px_estimate": 32.2581
+      }
+    },
+    "Figure1.b_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          4.0,
+          0.0
+        ],
+        "reported_depth_nm": 3000,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.c.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 400,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 2300,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 238.5,
+        "last_x_px": 360,
+        "y_px": 265,
+        "span_px": 121.5,
+        "nm_per_px_estimate": 16.4609
+      }
+    },
+    "Figure1.c_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 400,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 2300,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.d.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 5000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 0,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": [
+          3000,
+          3500
+        ],
+        "uniform_opening": true,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 214,
+        "last_x_px": 369.5,
+        "y_px": 271,
+        "span_px": 155.5,
+        "nm_per_px_estimate": 32.1543
+      }
+    },
+    "Figure1.d_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 0,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": [
+          3000,
+          3500
+        ],
+        "uniform_opening": true,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.e.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 2100,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "warning": "Both files appear to show plan views. Do not use for depth measurements."
+    },
+    "Figure1.e_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": null,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 2100,
+        "uniform_opening": false,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "warning": "Both files appear to show plan views. Do not use for depth measurements."
+    },
+    "Figure1.f.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 4000,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 700,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 387,
+        "last_x_px": 585,
+        "y_px": 430,
+        "span_px": 198,
+        "nm_per_px_estimate": 10.101
+      }
+    },
+    "Figure1.f_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 4000,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 700,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.g.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 20,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 500,
+        "uniform_opening": true,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 244.5,
+        "last_x_px": 368.5,
+        "y_px": 270,
+        "span_px": 124.0,
+        "nm_per_px_estimate": 16.129
+      }
+    },
+    "Figure1.g_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 20,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 500,
+        "uniform_opening": true,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.h.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          0.0,
+          4.0
+        ],
+        "reported_depth_nm": 150,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 245.5,
+        "last_x_px": 370.5,
+        "y_px": 272,
+        "span_px": 125.0,
+        "nm_per_px_estimate": 16.0
+      }
+    },
+    "Figure1.h_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 950,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          0.0,
+          4.0
+        ],
+        "reported_depth_nm": 150,
+        "uniform_opening": false,
+        "nonpolar_facets": false,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure1.i.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 5000,
+      "paper": {
+        "temperature_C": 1000,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 5900,
+        "uniform_opening": true,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 214,
+        "last_x_px": 370.5,
+        "y_px": 272,
+        "span_px": 156.5,
+        "nm_per_px_estimate": 31.9489
+      }
+    },
+    "Figure1.i_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "temperature_C": 1000,
+        "pressure_mbar": 100,
+        "NH3_sccm": 10,
+        "H2_N2_L": [
+          3.2,
+          0.8
+        ],
+        "reported_depth_nm": 5900,
+        "uniform_opening": true,
+        "nonpolar_facets": true,
+        "duration_min": 60,
+        "source": "Table 1 / Figure 1"
+      }
+    },
+    "Figure3.a_low.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 20000,
+      "paper": {
+        "pitch_nm": 1500,
+        "reported_depth_approx_nm": 2350,
+        "duration_min": 60,
+        "source": "Figure 3 caption"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 244.5,
+        "last_x_px": 368.5,
+        "y_px": 273,
+        "span_px": 124.0,
+        "nm_per_px_estimate": 161.2903
+      }
+    },
+    "Figure3.a_low_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "pitch_nm": 1500,
+        "reported_depth_approx_nm": 2350,
+        "duration_min": 60,
+        "source": "Figure 3 caption"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 239.5,
+        "last_x_px": 363,
+        "y_px": 267,
+        "span_px": 123.5,
+        "nm_per_px_estimate": 16.1943
+      }
+    },
+    "Figure3.a_up.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 10000,
+      "paper": {
+        "pitch_nm": 1500,
+        "reported_depth_approx_nm": 2350,
+        "duration_min": 60,
+        "source": "Figure 3 caption"
+      }
+    },
+    "Figure3.a_up_inset.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 1000,
+      "paper": {
+        "pitch_nm": 1500,
+        "reported_depth_approx_nm": 2350,
+        "duration_min": 60,
+        "source": "Figure 3 caption"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 441,
+        "last_x_px": 588,
+        "y_px": 428,
+        "span_px": 147,
+        "nm_per_px_estimate": 6.8027
+      }
+    },
+    "Figure3.b_low.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 5000,
+      "paper": {
+        "pitch_nm": 500,
+        "reported_depth_approx_nm": 2400,
+        "duration_min": 120,
+        "source": "Figure 3 caption"
+      }
+    },
+    "Figure3.b_low_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 500,
+      "paper": {
+        "pitch_nm": 500,
+        "reported_depth_approx_nm": 2400,
+        "duration_min": 120,
+        "source": "Figure 3 caption"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 277,
+        "last_x_px": 371,
+        "y_px": 276,
+        "span_px": 94,
+        "nm_per_px_estimate": 5.3191
+      }
+    },
+    "Figure3.b_up.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 10000,
+      "paper": {
+        "pitch_nm": 500,
+        "reported_depth_approx_nm": 2400,
+        "duration_min": 120,
+        "source": "Figure 3 caption"
+      }
+    },
+    "Figure3.b_up_inset.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 1000,
+      "paper": {
+        "pitch_nm": 500,
+        "reported_depth_approx_nm": 2400,
+        "duration_min": 120,
+        "source": "Figure 3 caption"
+      },
+      "tick_centres_estimate": {
+        "first_x_px": 284.5,
+        "last_x_px": 380.5,
+        "y_px": 275,
+        "span_px": 96.0,
+        "nm_per_px_estimate": 10.4167
+      }
+    },
+    "Figure4.a.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 10000,
+      "paper": {
+        "duration_min": 30,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.a_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "duration_min": 30,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.b.png": {
+      "view_observed": "tilted_45",
+      "scale_label_nm": 1000,
+      "paper": {
+        "duration_min": 30,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.c.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 1000,
+      "paper": {
+        "duration_min": 30,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.d.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 10000,
+      "paper": {
+        "duration_min": 60,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.d_inset.png": {
+      "view_observed": "plan",
+      "scale_label_nm": 2000,
+      "paper": {
+        "duration_min": 60,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.e.png": {
+      "view_observed": "tilted_45",
+      "scale_label_nm": 1000,
+      "paper": {
+        "duration_min": 60,
+        "source": "Figure 4 caption"
+      }
+    },
+    "Figure4.f.png": {
+      "view_observed": "cross_section",
+      "scale_label_nm": 1000,
+      "paper": {
+        "duration_min": 60,
+        "source": "Figure 4 caption"
+      }
+    }
+  }
+}

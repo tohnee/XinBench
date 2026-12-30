@@ -1,0 +1,40 @@
+{
+  "backend": "native",
+  "controls": {
+    "oracle": {
+      "path": "records/case_23014/original.native.oracle.json",
+      "sha256": "950272b2a34ca3b1d5f3d36e8a8cfc85ffcbf49f4fc5ce8c35ba89f1b01509da"
+    },
+    "starter": {
+      "path": "records/case_23014/original.native.starter.json",
+      "sha256": "2b6c581dede2f9099b64f1ae6300ae4e53e01e7e934366150977a74f5ed52273"
+    }
+  },
+  "id": "case_23014",
+  "input_sha256": "1de6d033e4e909e69d342db5b7c942db25d8e429d23c62eee0de8a1d20d2218b",
+  "loadavg": [
+    154.61279296875,
+    197.81201171875,
+    279.60595703125
+  ],
+  "original_runner": {
+    "path": "replay.py",
+    "sha256": "f26aa909f60c726ef3b79a6ae7d7b3ea7c1cd062e4432f3f182ccb22a9245b49"
+  },
+  "outer_seconds": 1200,
+  "prior_timeout": {
+    "path": "records/case_23014/original.native.submission.json",
+    "sha256": "354b1eddca77d0c2b2ea47d2724ca125c349f73d281de7afe321d4efeaec65c5"
+  },
+  "profile": "original",
+  "recovery_runner": {
+    "path": "recovery.py",
+    "sha256": "efaa5da80892a9068d116d62c9aeab659aa5d3d2dbf9110f712ac8b179981fcd"
+  },
+  "role": "submission",
+  "started": "2026-12-30T07:53:53+08:00",
+  "toolchain": {
+    "path": "toolchain.json",
+    "sha256": "7d260c10b446df763c0aeec317fd48bbfb92715a2dfd65b219bb01fc0d6e8186"
+  }
+}

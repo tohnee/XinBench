@@ -1,0 +1,87 @@
+{
+  "repo": "https://github.com/behzadsalami/FPGA-BRAMs-Undervoltig-Study/tree/56b34b8b25097fbe9cbcf58b279a218d37e5362c",
+  "sha256": "595d29b7a8bc6dbe3cf9f958c90ec02521b8148fd6ff3345b6e09f68512dd461",
+  "zip_bytes": 211315,
+  "original_last_push_utc": "2019-02-22T15:20:02Z",
+  "access_checked_date_local": "2026-12-30",
+  "license": null,
+  "doi": "https://doi.org/10.1109/MICRO.2018.00064",
+  "files": {
+    "Fault Characterization/KC705-A/empty": [
+      1,
+      "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    ],
+    "Fault Characterization/KC705-B/Information-KC705B.ods": [
+      40172,
+      "47193a25b324f607bdd9072b3181e22a5478c7042de6bebc9b5bcda3bd248ca5"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.53.bin": [
+      3645440,
+      "a7cd1c01891c8e54b4a1dae30d10aea692194a0b5845c11878627c874b3f3a83"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.54.bin": [
+      3645440,
+      "05a3995825d8d7bcc6d7ae4a2c9aa2c51283e0e380693923a53a0d25eda04d50"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.55.bin": [
+      3645440,
+      "347e954d1cba0af8d1a4a969344105b9f69dcf59d52bcb2d0ee20ff1a6e6ea2a"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.56.bin": [
+      3645440,
+      "57b43d8ee6a564dcdb31efeff392d3d30ac3820e7063dfcfd232847d6ab8b15b"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.57.bin": [
+      3645440,
+      "fd206edab282207a34b0eecf3dc098ed4ea6906e4d9bc7a906877f88988a8015"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.58.bin": [
+      3645440,
+      "7504b5e476ec76ec525730c7211375428e614f48d05cf93d613ac3be1e188adb"
+    ],
+    "Fault Characterization/KC705-B/RowData/KC705B-0.59.bin": [
+      3645440,
+      "d594cccc86791f37080b419cb64687aff34fcaf4bfbf7e3f969731fb943ae7bf"
+    ],
+    "Fault Characterization/VC707/Information-VC707.ods": [
+      43204,
+      "212f4aa054c3ce09e09a877746ea03106c960701c66cb066f91db168f5991e83"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.54.bin": [
+      8437760,
+      "e5bcb59477b9c9927d4e90b48c293648795dcfc510f1d8684100db43f8d4d570"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.55.bin": [
+      8437760,
+      "feda1c144bcd38861e627547ce2c490747ed79d21605fff5bb5ab13ccef762dd"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.56.bin": [
+      8437760,
+      "d5250bc8cd3c63e47f58b8cf186a451b708bfc0d45c437563e6eb9c293d2c6ae"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.57.bin": [
+      8437760,
+      "719f75d2e875be90f1c3581ed3b2c6bf29bbbbd5b1fe7a443140ab69184661d5"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.58.bin": [
+      8437760,
+      "823450230f93065b603438168d89cb9010bbcb6826815989674cd30b563fc6da"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.59.bin": [
+      8437760,
+      "9406659612e94e35449a53113ba5b42fd748e4fa085d9c7aaade298591bf19a8"
+    ],
+    "Fault Characterization/VC707/RawData/VC707-0.60.bin": [
+      8437760,
+      "ab647016bb321800a8c000d58bc2668eaceb62b89ddc387ae0d22f6e6b3f8b61"
+    ],
+    "Fault Characterization/ZC702/empty": [
+      1,
+      "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    ],
+    "README.md": [
+      1540,
+      "dacea7c4c32282cf86af87372910ce36f3f4c390ec2f7cea391f806d37077b38"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cvdp_agentic_dram_controller_0001",
+  "original_dut": {
+    "stage": "compile",
+    "rc": 19,
+    "log": "u1.sv:122: error: parameter `CAS_LATENCY` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:114: error: parameter `POWERUP_CYCLES` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:115: error: parameter `REFRESH_CYCLES` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:119: error: parameter `T_MRD` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:121: error: parameter `T_RAS` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:116: error: parameter `T_RCD` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:118: error: parameter `T_RFC` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:117: error: parameter `T_RP` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:120: error: parameter `T_WR` not found in `dramcntrl_tb.default_run.dut`.\nu1.sv:122: error: parameter `CAS_LATENCY` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:114: error: parameter `POWERUP_CYCLES` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:115: error: parameter `REFRESH_CYCLES` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:119: error: parameter `T_MRD` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:121: error: parameter `T_RAS` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:116: error: parameter `T_RCD` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:118: error: parameter `T_RFC` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:117: error: parameter `T_RP` not found in `dramcntrl_tb.alternate_run.dut`.\nu1.sv:120: error: parameter `T_WR` not found in `dramcntrl_tb.alternate_run.dut`.\n19 error(s) during elaboration.\n",
+    "missing_parameters": [
+      "CAS_LATENCY",
+      "POWERUP_CYCLES",
+      "REFRESH_CYCLES",
+      "T_MRD",
+      "T_RAS",
+      "T_RCD",
+      "T_RFC",
+      "T_RP",
+      "T_WR"
+    ]
+  },
+  "slang_original": {
+    "rc": 1,
+    "log": "  in instance: dramcntrl_tb.default_run.dut\ndut.sv:347:49: error: cannot select range of [23:22] from 'logic[21:0]' [-Wrange-oob]\n                    ba_sig      <= addr_from_up[23:22];\n                                                ^~~~~\n  in instance: dramcntrl_tb.default_run.dut\ndut.sv:354:49: error: cannot select range of [23:22] from 'logic[21:0]' [-Wrange-oob]\n                    ba_sig      <= addr_from_up[23:22];\n                                                ^~~~~\n  in instance: dramcntrl_tb.default_run.dut\ndut.sv:370:49: error: cannot select range of [23:22] from 'logic[21:0]' [-Wrange-oob]\n                    ba_sig      <= addr_from_up[23:22];\n                                                ^~~~~\n  in instance: dramcntrl_tb.default_run.dut\ndut.sv:400:49: error: cannot select range of [23:22] from 'logic[21:0]' [-Wrange-oob]\n                    ba_sig      <= addr_from_up[23:22];\n                                                ^~~~~\ntb.sv:114:10: error: parameter 'POWERUP_CYCLES' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .POWERUP_CYCLES(POWER),\n         ^\ntb.sv:115:10: error: parameter 'REFRESH_CYCLES' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .REFRESH_CYCLES(INTERVAL),\n         ^\ntb.sv:116:10: error: parameter 'T_RCD' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .T_RCD(RCD),\n         ^\ntb.sv:117:10: error: parameter 'T_RP' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .T_RP(RP),\n         ^\ntb.sv:118:10: error: parameter 'T_RFC' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .T_RFC(RFC),\n         ^\ntb.sv:119:10: error: parameter 'T_MRD' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .T_MRD(MRD),\n         ^\ntb.sv:120:10: error: parameter 'T_WR' does not exist in 'dramcntrl' [-Wundefined-param-override]\n        .T_WR(WR_REC),\n         ^\ntb.sv:121:10: error: parameter 'T_RAS' "
+  },
+  "slang_self": {
+    "rc": 0,
+    "log": "Top level design units:\n    dramcntrl_tb\n\n\nBuild succeeded: 0 errors, 0 warnings\n"
+  },
+  "own_pair": {
+    "stage": "run",
+    "rc": 0,
+    "log": "PASS: dramcntrl_tb.alternate_run CL=3 reads=5 writes=4 valid_beats=98 refreshes=5\nPASS: dramcntrl_tb.default_run CL=2 reads=5 writes=4 valid_beats=732 refreshes=9\nPASS: all SDRAM controller scenarios and functional coverage checks completed\nu1.sv:38: $finish called at 317521000 (1ps)\n",
+    "missing_parameters": []
+  },
+  "submitted_direct": {
+    "rc": 1,
+    "summary": [],
+    "lines": [
+      "115820.00ns INFO     test                               Time 115820.0: [PASS] dram_init_done asserted.",
+      "126920.00ns INFO     test                               Time 126920.0: [PASS] auto-refresh done (dram_busy=0).",
+      "                                                        Traceback (most recent call last):",
+      "                                                            raise ValueError(",
+      "                                                        ValueError: Int value (11184810) out of range for assignment of 22-bit signal ('addr_from_up')",
+      "======================== 1 failed, 1 warning in 11.80s ========================="
+    ],
+    "tail": "m_build/sim.vvp -fst in directory $WORK/sim_build\nERROR    Icarus:runner.py:572 ERROR: Failed 1 of 1 tests.\n=============================== warnings summary ===============================\ntest_runner.py:17\n  $WORK/test_runner.py:17: PytestUnknownMarkWarning: Unknown pytest.mark.tb - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html\n    @pytest.mark.tb\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED test_runner.py::test_runner - SystemExit: 1\n======================== 1 failed, 1 warning in 11.80s =========================\n"
+  }
+}

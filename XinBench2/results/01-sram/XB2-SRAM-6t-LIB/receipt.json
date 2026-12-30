@@ -1,0 +1,33 @@
+{
+  "stdout_digest": "b2dc30af09266ec9f1f7f93edb88822a2605d9186c6d7370b530d8a89988cab0",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "client_warnings": 0,
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "answer": "[7,11,19,20]",
+  "answer_sha256": "df3e053e1ba41efafbfa2b380f407261ab74848c13a4490ab02fb71561fe6f82",
+  "usage": {
+    "input_tokens": 17505,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2724,
+    "reasoning_output_tokens": 2709
+  },
+  "status": "complete",
+  "id": "XB2-SRAM-6t-LIB",
+  "ticket": "5ed860155eeae99df5cd94fde327ac1b59d83cc8c6fb154e513a97cb4406a45d",
+  "end": "2026-12-29T22:28:02.131452+00:00",
+  "seconds": 73.44,
+  "receipt_sha256": "28462173f4de2d7c76eb118921cffff0fa695b43cb45079c1b4ab2345108bc47"
+}

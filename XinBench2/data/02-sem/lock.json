@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-29T22:29:03.059595+00:00",
+  "binding": {
+    "version": "XinBench-2.0",
+    "stage": "02-sem",
+    "code": {
+      "__init__.py": "8467b7688ea4356f3b1e9e28167c92032c1aa3371f658d196b47522a24c68fb5",
+      "common.py": "b321cdd775dabaf2e4a6cbd11ab726fd23faae83feb843b9621a8cadc8eee6e4",
+      "dispatch.py": "4d6c68ee17f264e527335d5ed3985e33e9004dc94ee1a5d918383a4d847933be",
+      "grade.py": "830d88543661bd5829a69538e23edc39eb9f9e779598c8b71e52637e6f4d435a",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "299ea9bd8b589fbff310e666152ed78699a406298956fc78acd26b18ce8f7388",
+    "private": "9da5950b70867e2e21e079902eaf71ba4d16d0744ae9beb0294c42f3769fa233",
+    "ids": [
+      "XB2-SEM-TRIAGE-A",
+      "XB2-SEM-TRIAGE-B",
+      "XB2-SEM-ECD",
+      "XB2-SEM-LEAK"
+    ]
+  },
+  "digest": "43140409403baccd200f6ec89f2fc2e8071e384c38c5c077712c26fab7eb46ec"
+}

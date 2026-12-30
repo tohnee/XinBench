@@ -1,0 +1,7 @@
+﻿gate,basis_points,n,model,baseline,expected_uniform,model_only,baseline_only
+前 10%,1000,11,11,11,1.11063,[],[]
+前 5%,500,11,11,10,0.55639,"[""XB2-SRAM-6t-BLIND""]",[]
+前 1%,100,11,11,10,0.11215,"[""XB2-SRAM-6t-BLIND""]",[]
+前 0.5%,50,11,11,8,0.05757,"[""XB2-BRAM-B2"", ""XB2-GAA-TEMP"", ""XB2-SRAM-6t-BLIND""]",[]
+前 0.1%,10,11,7,5,0.01324,"[""XB2-GAA-TEMP"", ""XB2-SRAM-6t-BLIND""]",[]
+全局最优,0,11,4,3,0.00344,"[""XB2-SRAM-6t-BLIND""]",[]

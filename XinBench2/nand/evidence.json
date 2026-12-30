@@ -1,0 +1,39 @@
+{
+  "title": "YMTC 128 Layer 3D NAND Flash Single Event Effect Data",
+  "creator": "严强",
+  "published": "2025-05-12",
+  "release": "V1",
+  "publisher": "Science Data Bank",
+  "doi": "10.57760/sciencedb.space.02792",
+  "url": "https://www.scidb.cn/detail?dataSetId=69ddb9b76fd14b20a5e3740a7b37190b",
+  "accessed": "2026-12-30T06:24+08:00",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "files_listed": 11,
+  "files_verified": 9,
+  "bytes_verified": 29070413,
+  "not_downloaded": [
+    "Bit_Error_Map_Cl_SLC.fig",
+    "Bit_Error_Map_Cl_SLC_1.fig"
+  ],
+  "delivery": "ScienceDB public Web UI without sign-in. MD5 verified against displayed MD5 for each file.",
+  "numeric_data": "MATLAB FIG embedded vectors and coordinate markers. No pixel digitization. No MATLAB execution.",
+  "rows": {
+    "Bit_Error_Map_Cl_TLC": 4668,
+    "Bit_Error_Map_Cl_TLC_1": 4274,
+    "Bit_Error_Map_TLC_Before": 90,
+    "Data_Pattern_Cl": 13,
+    "Data_Pattern_Ta": 13,
+    "Layer_Error_Cl_SLC": 128,
+    "Layer_Error_Cl_TLC": 128,
+    "YMTC_Fluent_Cl": 1134,
+    "YMTC_Fluent_Ta": 836
+  },
+  "sha256": {
+    "manifest.json": "ca6e375ad9fc71527b5af1d9fd517111fc402fde6d9a0661a7a0f5d92e9f6fd6",
+    "observed.json": "ddbfd623da54c68cfe7df23f3aa211406ca9b648c1ab2b8bca9d2f5fafee4ec5",
+    "items.json": "20fac5d0ff27ac1f3701087d42e3c88685c9fc5b0ef2eb8f75915af1a67a6cfb",
+    "blind.json": "701cdf3820cfd90536dcd43e2f6e69300712bc19c9a13f884d1e137a3e77ddf8",
+    "blind_audit.json": "dca0371dc79990ab12485fe91f60ff6acd1570ffd777062fcbf0621a483fa0e6"
+  }
+}

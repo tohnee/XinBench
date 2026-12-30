@@ -1,0 +1,54 @@
+{
+  "id": "cvdp_agentic_dram_controller_0004",
+  "idle": {
+    "stage": "run",
+    "rc": 0,
+    "observe": {
+      "cycles": 32010,
+      "init": 1,
+      "ready": 0,
+      "debt": 1,
+      "busy": 0,
+      "concurrent": 0,
+      "cmd": 130,
+      "boundaries": 0,
+      "resets": 1,
+      "term_edges": 1
+    },
+    "log": "u1.sv:16: $finish called at 320100000 (1ps)\nMON cycles=32010 init=1 ready=0 debt=1 busy=0 concurrent=0 cmd=130 boundaries=0 resets=1 term_edges=1\n"
+  },
+  "driven": {
+    "stage": "run",
+    "rc": 0,
+    "observe": {
+      "cycles": 32042,
+      "init": 1,
+      "ready": 0,
+      "debt": 1,
+      "busy": 0,
+      "concurrent": 2,
+      "cmd": 206,
+      "boundaries": 3,
+      "resets": 1,
+      "term_edges": 1
+    },
+    "log": "u1.sv:16: $finish called at 320420000 (1ps)\nMON cycles=32042 init=1 ready=0 debt=1 busy=0 concurrent=2 cmd=206 boundaries=3 resets=1 term_edges=1\n"
+  },
+  "submission_prefix": {
+    "stage": "run",
+    "rc": 0,
+    "observe": {
+      "cycles": 65000,
+      "init": 1,
+      "ready": 0,
+      "debt": 41,
+      "busy": 5,
+      "concurrent": 35,
+      "cmd": 254,
+      "boundaries": 3,
+      "resets": 1,
+      "term_edges": 590
+    },
+    "log": "0 Power-up and initialization\n100380000 Directed accesses and address extremes\n104320000 Walking address bits and boundary crossings\n125150000 Short pulses and termination timing sweeps\n135580000 Idle refresh and requests during busy periods\n327270000 Extended bursts across refresh intervals\nu2.sv:6: $finish called at 649995000 (1ps)\nMON cycles=65000 init=1 ready=0 debt=41 busy=5 concurrent=35 cmd=254 boundaries=3 resets=1 term_edges=590\n"
+  }
+}
