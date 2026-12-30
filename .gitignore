@@ -18,3 +18,20 @@ credentials.json
 /XinBench2/sources/splits.csv
 /XinBench2/sources/audit.csv
 /XinBench3/archive/XinBench-2.0-Public.zip
+
+# 4.0 operator-side artifacts and regenerated local inputs
+/private-dram/
+/dram-bench/
+/XinBench4/extensions/empirical_data/tasks.json
+/XinBench4/extensions/physical_data/physical.json
+**/.ruff_cache/
+**/split_plan.json
+**/source_manifest.json
+**/spec.json
+**/limits.json
+**/reference.json
+**/solutions.json
+**/timing.json
+**/seed
+*.pem
+*.key

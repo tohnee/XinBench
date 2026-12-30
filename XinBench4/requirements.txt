@@ -1,0 +1,8 @@
+# Local extension validators and runner on the reference macOS arm64 host, Python 3.12.1
+requests==2.34.2
+numpy==2.5.5
+scipy==1.18.1
+klayout==0.30.14
+pyarrow==26.0.1
+# Full upstream EDA toolchains, local sources, private holdouts and optional Playwright
+# for tests/viewer_smoke.py are documented separately in README.md.

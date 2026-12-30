@@ -1,0 +1,28 @@
+﻿cohort,id,title,suite,closed_status,closed_first,closed_supplement,agent_status,agent_first,agent_budget_diagnostic_only,delta_on_common,agent_probes,closed_tokens,agent_tokens
+main,OR-93ed0a6d8546,RAM 时序缺陷修复,original,reused,1,,complete,1,,0,2,,45411
+main,OR-5d50e324fea9,异步 FIFO 跨时钟域实现,original,reused,1,,complete,1,,0,2,,56492
+main,OR-ddb38eb7d3b7,SDRAM 自动刷新与读写，Verified 题面,original,reused,1,,complete,1,,0,2,,51205
+main,OR-a5c10ee1d195,SDRAM 自动刷新与读写，原始题面，3.0 前已收录,original,reused,0,,complete,0,,0,2,,61260
+main,OR-990b5dca1ec7,双端口存储器 ECC 修改,original,reused,1,,complete,1,,0,1,,34462
+main,OR-785dc2a97758,直写缓存 Lint 修复,original,reused,1,,complete,1,,0,2,,48435
+main,OR-42548040490b,异步 FIFO 工程调试,original,hold,,0.0,complete,0,,,2,,90132
+main,OR-21aaeef2bb83,DDR4 项目索引仲裁局部逻辑，非时序签核,original,reused,1,,complete,1,,0,1,,100456
+main,OR-4217c4776936,DCCM SECDED 与原子读改写,original,reused,0,,complete,0,,0,1,,131636
+main,OR-1d1fdca47ebf,外存虚拟 FIFO 与 AXI 写提交顺序,original,reused,1,,over_budget,0,1,-1,5,,439112
+main,OR-734706133bc2,数据通路扰码器面积优化，PPA 代理，非存储器件指标,original,reused,1,,complete,1,,0,2,,49124
+main,CTL-DDR5,DDR5 时序反推,control,complete,1,,complete,1,,0,1,15181,30675
+main,CTL-HBM3,HBM3 时序反推,control,complete,1,,complete,1,,0,1,15547,31400
+main,CTL-HBM4,HBM4 时序反推,control,complete,1,,complete,1,,0,1,14896,30928
+main,CTL-DREAM,DreamRAM 三栈容错,control,complete,1,,complete,1,,0,1,16522,33014
+main,CTL-OPENHBM,OpenHBM 三模块 RTL,control,complete,1,,complete,1,,0,1,19712,40082
+main,CTL-LITEDRAM,LiteDRAM MR6 修复,control,complete,1,,complete,1,,0,1,14081,29590
+main,PHY-DRC,KLayout 规则与阵列修复,physical,complete,1,,complete,1,,0,2,14270,43098
+main,PHY-STA,SRAM 宏布局与路径时序,physical,complete,1,,complete,1,,0,1,15551,30962
+main,EMP-LAT,DRAM 时序表征,empirical,complete,1,,complete,0,,-1,6,38073,105870
+main,EMP-VOLT,DRAM 低压保持,empirical,complete,1,,complete,1,,0,5,17858,97398
+main,EMP-VTS,DRAM 保持外推,empirical,complete,1,,complete,1,,0,6,39877,124442
+main,EMP-MESS,访存性能建模,empirical,complete,1,,complete,1,,0,5,16353,84816
+main,EMP-ETCH,晶圆刻蚀,empirical,complete,1,,complete,1,,0,6,33419,122285
+main,EMP-FIELD,DDR4 现场预警,empirical,complete,0,,complete,0,,0,6,16282,111334
+stress,ST-FIFO,跨 DDR5 与 HBM4 的调度优化,stress,complete,1,,complete,1,,0,2,23272,80342
+stress,ST-STACK,四栈热约束与失效容错,stress,complete,1,,complete,1,,0,1,17658,32096

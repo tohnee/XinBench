@@ -1,0 +1,404 @@
+{
+  "archive": {
+    "astra": {
+      "core": {
+        "decided": 10,
+        "n": 11,
+        "points": 8
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 68,
+          "passed": 42,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 379,
+          "passed": 262,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 126,
+          "passed": 101,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 49,
+          "passed": 49,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 94,
+          "passed": 40,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 66,
+          "passed": 58,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 390,
+          "passed": 355,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 896,
+        "decided_positions": 1172,
+        "inputs": 932,
+        "pass_points": 659.0,
+        "passed_positions": 907,
+        "positions": 1212,
+        "split_verdicts": 8
+      }
+    },
+    "deepseek": {
+      "core": {
+        "decided": 2,
+        "n": 11,
+        "points": 1
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 7,
+          "passed": 4,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 44,
+          "passed": 33,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 130,
+          "passed": 108,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 2,
+          "passed": 2,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 3,
+          "passed": 0,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 9,
+          "passed": 6,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 41,
+          "passed": 37,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 203,
+        "decided_positions": 236,
+        "inputs": 932,
+        "pass_points": 161.5,
+        "passed_positions": 190,
+        "positions": 1212,
+        "split_verdicts": 1
+      }
+    },
+    "fable": {
+      "core": {
+        "decided": 0,
+        "n": 11,
+        "points": 0
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 0,
+        "decided_positions": 0,
+        "inputs": 932,
+        "pass_points": 0,
+        "passed_positions": 0,
+        "positions": 1212,
+        "split_verdicts": 0
+      }
+    },
+    "glm54": {
+      "core": {
+        "decided": 7,
+        "n": 11,
+        "points": 4
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 54,
+          "passed": 24,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 347,
+          "passed": 215,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 134,
+          "passed": 99,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 46,
+          "passed": 45,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 34,
+          "passed": 2,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 54,
+          "passed": 33,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 360,
+          "passed": 292,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 778,
+        "decided_positions": 1029,
+        "inputs": 932,
+        "pass_points": 513.5,
+        "passed_positions": 710,
+        "positions": 1212,
+        "split_verdicts": 11
+      }
+    },
+    "kimi": {
+      "core": {
+        "decided": 0,
+        "n": 11,
+        "points": 0
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 0,
+        "decided_positions": 0,
+        "inputs": 932,
+        "pass_points": 0,
+        "passed_positions": 0,
+        "positions": 1212,
+        "split_verdicts": 0
+      }
+    },
+    "opus": {
+      "core": {
+        "decided": 0,
+        "n": 11,
+        "points": 0
+      },
+      "lanes": {
+        "CVDP Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "CVDP RTL": {
+          "core_positions": 3,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        },
+        "ChipBench": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 134
+        },
+        "RTLLM": {
+          "core_positions": 1,
+          "decided": 0,
+          "passed": 0,
+          "positions": 50
+        },
+        "SiliconBench": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 94
+        },
+        "Verified Heavy": {
+          "core_positions": 2,
+          "decided": 0,
+          "passed": 0,
+          "positions": 75
+        },
+        "Verified RTL": {
+          "core_positions": 4,
+          "decided": 0,
+          "passed": 0,
+          "positions": 392
+        }
+      },
+      "total": {
+        "decided_inputs": 0,
+        "decided_positions": 0,
+        "inputs": 932,
+        "pass_points": 0,
+        "passed_positions": 0,
+        "positions": 1212,
+        "split_verdicts": 0
+      }
+    }
+  },
+  "checks": {
+    "core_overlap": 1,
+    "core_positions": 15,
+    "core_unique": 11,
+    "duplicate_pairs": 280,
+    "harness": 1212,
+    "input": 1212,
+    "ledger": 7272,
+    "ledger_sha256": "e09bade1be81611f227bce0cf1a6d726ffab97434fed6764c705f1482e80a425",
+    "prior_overlap": 9,
+    "prompt": 1212,
+    "submits": 0,
+    "unique": 932,
+    "unique_net": 923
+  },
+  "core": [
+    "OR-93ed0a6d8546",
+    "OR-5d50e324fea9",
+    "OR-ddb38eb7d3b7",
+    "OR-a5c10ee1d195",
+    "OR-990b5dca1ec7",
+    "OR-785dc2a97758",
+    "OR-42548040490b",
+    "OR-21aaeef2bb83",
+    "OR-4217c4776936",
+    "OR-1d1fdca47ebf",
+    "OR-734706133bc2"
+  ],
+  "plan": "76a874a1b002ff23b22173315c7d45e9734f18efdce9015e88db1f0ba43537ad",
+  "sources": {
+    "ChipBench analyzer": "https://github.com/zhongkaiyu/ChipBench/tree/d9354fb0d73390eeb5c98c3d40056ea8a43d17f7",
+    "RTLLM driver": "https://github.com/hkust-zhiyao/RTLLM/tree/51ed553d0ffd32797a1a0a13e051656bf302c81f",
+    "SiliconBench": "https://github.com/hkust-zhiyao/SiliconBench/tree/00013f96c553e33902b1dfb569c1933facf8bf05",
+    "chipagents/ChipBench-verified": "https://huggingface.co/datasets/chipagents/ChipBench-verified/tree/39a8f2b72332d25be90b11f4680f82c453e54fed",
+    "chipagents/RTLLM-verified": "https://huggingface.co/datasets/chipagents/RTLLM-verified/tree/035592e7afeb92d18c44d405da85ace9676948cf",
+    "chipagents/cvdp-agentic-heavy-no-commercial-verified": "https://huggingface.co/datasets/chipagents/cvdp-agentic-heavy-no-commercial-verified/tree/b8b66ce9bc0cf5b8315e4283cf67d72cc04c91e8",
+    "chipagents/cvdp-agentic-no-commercial-verified": "https://huggingface.co/datasets/chipagents/cvdp-agentic-no-commercial-verified/tree/bbe2be478de1240dc4e89427d705cdb19b66ddf3",
+    "chipagents/cvdp-nonagentic-no-commercial-verified": "https://huggingface.co/datasets/chipagents/cvdp-nonagentic-no-commercial-verified/tree/61b55b664e510e7f7e0b636fb545c262e1eca33d",
+    "nvidia/cvdp-benchmark-dataset": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/tree/5b807d945f6a99aa645f7e43a64a2115e281b4bf"
+  }
+}

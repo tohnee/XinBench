@@ -1,0 +1,10 @@
+{
+  "metadata_sha256": "d563163f3f19a678b5d2a319d968e7e6caacf3126df30394c8acd7e48257abc1",
+  "sha256": {
+    "v10/tasks.parquet": "935316bde899e9fe23abbf8679fc17a12b15c4a6221865ea76b92b556a6fe493",
+    "v10/testcases.parquet": "d48948aeba3ff940e2f63bde1a83f27d7c04da79876d0ecdab3d896fc310d83b",
+    "v11/B057/Digital_lib/Nangate45/lib/NangateOpenCellLibrary_typical.lib": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "v11/place/VeriGPU/def/1_1_u60_floorplan.def": "57b8b269a30d543a7273155af4b4c76a4e3edd01cc6c4d0e36f5791143e2bcd1",
+    "v11/place/VeriGPU/lef/small_mem.lef": "17b705cf8a07099378fb25a1f0229d942c6337949a37215c2fd23391ad1a50b7"
+  }
+}

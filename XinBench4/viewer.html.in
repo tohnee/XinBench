@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XinBench 4.0 · 存储芯片工程实测</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#172c3d;background:#f3f6f8;margin:0;font-variant-numeric:tabular-nums}
+header{background:#10283b;color:white;border-top:5px solid #48d4ba;padding:28px 0 22px}main,header>div{max-width:1280px;margin:auto;padding:0 26px}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(25px,3.4vw,40px);letter-spacing:-.8px}h2{font-size:21px}small,header p{color:#bbd1e2}strong{color:#26775f}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}section{background:white;margin:22px 0 0;padding:22px;border:1px solid #dbe5ea;border-radius:14px}button,input,select{font:inherit;color:#163749;border:1px solid #cbd7df;background:white;border-radius:7px;padding:6px 14px;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#116958;border-color:#116958}.scroll{overflow:auto;margin-top:10px;max-height:620px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:14px}th{text-align:right;position:sticky;top:0;z-index:1;background:#eaf1f5;color:#405769;font-weight:600}th,td{padding:10px 11px;border-bottom:1px solid #e5ecf0;text-align:right}td:first-child,th:first-child{text-align:left}td.long{text-align:left;min-width:174px;max-width:440px;white-space:normal;overflow-wrap:anywhere}td.dim,.note{color:#60778a}.note{font-size:13px;margin-top:10px}.yes{color:#0b725a;font-weight:600}.no{color:#b3432d;font-weight:600}.split{color:#a6650d}.pill{background:#daf5eb;padding:4px 8px;border-radius:6px}a{color:#036258;text-decoration:none}footer{padding:22px 0 50px}code{font-size:12px}tr:hover td{background:#f5faff}.state{font-size:12px;color:#526d7e}.top{color:#6ee0c3;letter-spacing:2px;font-weight:650}
+#raw td.long{min-width:270px}
+@media(max-width:650px){#detail th:nth-child(2),#detail td:nth-child(2){display:none}#board td.long,#detail td.long{min-width:155px}#board td:first-child,#board th:first-child{position:sticky;left:0;background:#f1f7f9;z-index:2}#board th:first-child{z-index:3}main,header>div{padding:0 12px}section{padding:14px}th,td{padding:9px}body{font-size:14px}}
+</style>
+<header><div><div class="top">XINBENCH  /  4.0　·　MAX</div><h1>存储芯片工程实测</h1><p>七套原题全量接入　·　核心原题 11　·　新增工程题 14　·　追加压力题 2</p><small id="stamp"></small></div></header>
+<main>
+<section><div class="row"><h2>01　分模式成绩</h2><div><button id="closed">闭卷</button> <button id="agent">受限 Agent</button></div></div>
+<p class="note">得分 / 已定题数。仅全覆盖时计算百分比。每份输入等权，双版本均判后取平均。缺测保留为空，模型按固定顺序展示，覆盖不全时不排位。</p>
+<div class="scroll" id="board"></div><div id="hint" class="note"></div></section>
+<section><div class="row"><h2>02　同题对照</h2><select id="model" aria-label="选择模型"></select></div>
+<div id="paired"></div><div class="scroll" id="detail"></div><p class="note">一次公开试验指调用一次 test_candidate。试验结果不计分。追加压力题为观察到早期饱和后另行冻结的任务，独立展示。</p></section>
+<section><div class="row"><h2>03　七套原题与历史闭卷判分</h2><input type="search" id="query" placeholder="查找任务名、来源、题号" aria-label="搜索原题"></div>
+<div class="note" id="arch"></div><div class="scroll" id="raw"></div>
+<p class="note">原始 1,212 个位置对应 932 份不同输入，与旧版重叠 9 份。此处为历史闭卷快照。原版与修订版分项并列，版本间的判分分歧各保留 0.5 分。</p></section>
+<footer><a href="排行榜.md">六模型双榜</a>　<a href="leaderboard.csv">汇总 CSV</a>　<a href="新增工程题分析.md">新增工程题分析</a>　<a href="原判分项.md">原判分项</a>　<a href="实测报告.md">实测说明</a>　<a href="closed.csv">闭卷明细</a>　<a href="agent.csv">Agent 明细</a>　<a href="paired.csv">配对记录</a>　<a href="evidence.json">摘要证据</a></footer>
+</main><script>
+const data=/*DATA*/, el=i=>document.getElementById(i);
+const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const tbl=(head,body)=>'<table><thead><tr>'+head.map(i=>'<th>'+esc(i)+'</th>').join('')+'</tr></thead><tbody>'+body.map(r=>'<tr>'+r.map((i,k)=>'<td class="'+(k===0?'long':'')+'">'+i+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const val=n=>n==null?'<span class="state">—</span>':Number(n)===1?'<span class="yes">1</span>':n===.5?'<span class="split">0.5</span>':'<span class="no">0</span>';
+const score=(x,pc=false)=>x.decided===0?'—':x.points+'/'+x.decided+(pc&&x.percent!==null?' <strong class="pill">'+x.percent.toFixed(1)+'%</strong>':'');
+data.states.unavailable='本轮入口不可用';
+el('stamp').textContent='核验时间　'+data.at+'　　每题 1,800 秒 · 65,536 输出 token · 受限 Agent 最多 6 次公开试验　·　宽表可横向滚动';
+for(let [k,n] of Object.entries(data.names)) el('model').add(new Option(n,k));
+function board(m){
+ for(let k of ['closed','agent'])el(k).setAttribute('aria-pressed',String(k===m));
+ let a=data.table.filter(r=>r.mode===m);
+ el('board').innerHTML=tbl(['模型','主集 25','原题 11','新增 14','控制器 6','版图 2','实测 6','未定','压力 2','测试时入口'],a.map(r=>[esc(data.names[r.model]),score(r.main,true),score(r.groups.original),score(r.new,true),score(r.groups.control),score(r.groups.physical),score(r.groups.empirical),r.main.n-r.main.decided,score(r.groups.stress),'<span class="state">'+esc(data.states[r.availability]||r.availability)+'</span>']));
+ el('hint').textContent=m==='closed'?'原题复用经过验证的历史 Max 单次答卷。Astra 异步 FIFO 首轮缺卷，另有一次历史补测判败，主集首轮保留缺测。':'受限 Agent 只能调用公开检查工具，仅用终稿计分。Astra 外存 AXI FIFO 终稿离线原判通过，累计用量 439,112 token 超过计分上限 196,608，主榜计零。';
+}
+function compare(){
+ let model=el('model').value;
+ let x=data.results.filter(t=>t.model===model&&t.mode==='closed');
+ let y=data.results.filter(t=>t.model===model&&t.mode==='agent');
+ let a=0,b=0,n=0,p=0,t=0;
+ el('detail').innerHTML=tbl(['任务','组别','闭卷','Agent','公开试验','闭卷 / Agent 秒','同题差值'],x.map((u,i)=>{
+ let v=y[i],z=u.score==null||v.score==null?null:Number(v.score)-Number(u.score);
+ if(z!=null&&u.suite!=='stress'){n++;a+=Number(u.score);b+=Number(v.score)}
+ if(u.suite!=='stress'){p+=v.probes||0;t+=Number((v.probes||0)>0)}
+ const sec=h=>h.seconds==null?'—':Math.round(h.seconds);
+ const show=h=>val(h.score)+({over_budget:' 超预算',http_401:' 认证失败',hold:' 首轮缺卷',legacy_hold:' 历史隔离'}[h.status]||'');
+ return ['<span title="'+u.prompt+'">'+esc(u.title)+'</span><br><code>'+u.id+'</code>',esc(data.tracks[u.suite]),show(u),show(v),v.probes??'—',sec(u)+' / '+sec(v),z==null?'—':z>0?'+'+z:z]}));
+ el('paired').textContent=n?'主集共同定分 '+n+' 题，闭卷 '+a+' 分，Agent '+b+' 分。Agent 在 '+t+' 题进行了 '+p+' 次公开试验。':'暂无两个模式共同定分的题目。';
+ archive();
+}
+function archive(){
+ const m=el('model').value,a=data.archive[m],term=el('query').value.toLowerCase();
+ let list=data.items.filter(t=>[...t.n,...t.l,t.i].join(' ').toLowerCase().includes(term));
+ el('arch').textContent=data.names[m]+' 历史已定 '+a.decided_inputs+'/932，累计 '+(a.decided_inputs?a.pass_points+' 分':'无分数')+'。当前匹配 '+list.length+' 份输入。';
+ el('raw').innerHTML=tbl(['原题 ID','来源','原判','存储核心','旧版重叠'],list.map(t=>[t.n.map(esc).join('<br>'),t.l.map(esc).join('<br>'),t.v[m].map(val).join('<br>'),t.c?'是':'',t.p?'是':'']));
+}
+el('closed').onclick=()=>board('closed');el('agent').onclick=()=>board('agent');el('model').onchange=compare;el('query').oninput=archive;board('closed');compare();
+</script></html>

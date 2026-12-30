@@ -1,127 +1,90 @@
-# XinBench 3.0
+# XinBench 4.0
 
 **存储芯片研发、制造与可靠性评测** · DRAM / HBM / SRAM / 3D NAND / SSD
 
-[3.0 Release](https://github.com/tohnee/XinBench/releases/tag/v3.0.0) · [完整评测包](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Astra63-Max.zip) · [独立试卷](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Exam22.zip) · [逐题成绩 CSV](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Results.csv) · [研究报告](XinBench3/报告.md) · [发布校验](PUBLICATION.md)
+[4.0 Release](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [下载公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) · [六模型排行榜](output/XinBench-4.0/排行榜.md) · [离线交互看板](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Dashboard.html) · [七道公开样例](XinBench4/public_exam/README.md) · [发布核验](https://github.com/tohnee/XinBench/blob/v4.0.0/PUBLICATION.md)
 
-XinBench 用存储工程任务评测大模型能否交付通过独立验收的设计与决策。3.0 新增 **16 道主榜题和 6 道独立压力题**，使用真实 EDA 工具及实测数据派生的工程约束。连同 1.0 的 72 题和 2.0 的 36 道新增题，仓库保留 130 个不同题目编号。本轮只测 22 道新题，历史成绩另列。SSD 任务见历史版本。
+XinBench 用可执行的工程验收评测大模型。4.0 主集有 **25 道题**，覆盖控制器修复、DRAM 时序恢复、SRAM 宏布局、晶圆刻蚀和 DDR4 现场预警等任务。另有 2 道追加压力题独立计分。1.0 至 3.0 的题目、报告和版本归档继续保留。
+
+**本轮结果**　GPT-6.3 Astra Max 在 24 道共同定分题上，闭卷得 21 分，受限 Agent 得 19 分。两种模式各通过 8 道控制器与版图新题，也都通过 2 道追加压力题。跨设备预警仍是共同弱项。其他五个模型覆盖不足，暂不比较六模型名次。
+
+## 六模型 Max 排行榜
+
+2026 年 12 月 31 日 01:11（UTC+8）快照。分数为**得分 / 已定题数**。两种模式各有 25 道主集题，只有全部定分才显示该组百分比。横线表示缺测，模型按固定顺序排列。
+
+| 模型 | 闭卷主集 | 闭卷待定 | Agent 主集 | Agent 待定 | 本轮证据 |
+|---|---:|---:|---:|---:|---|
+| **GPT-6.3 Astra Max** | **21/24** | 1 | **19/25 · 76.00%** | 0 | 原题复用与本轮新答卷 |
+| GLM-5.4 Max | 4/7 | 18 | — | 25 | 部分闭卷原题 |
+| DeepSeek V4.1 Flash Max | 1/2 | 23 | — | 25 | 部分闭卷原题 |
+| Kimi K3.1 Pro Max | — | 25 | — | 25 | 旧 R2 去重 4/5，另列历史诊断 |
+| Claude Opus 5.6 Max | — | 25 | — | 25 | 暂无本轮判决 |
+| Claude Fable 5.2 Max | — | 25 | — | 25 | 暂无本轮判决 |
+
+Astra 闭卷首轮缺少一份异步 FIFO 答卷。已有历史补测答卷的两版原判均未通过。**含补测的闭卷累计值为 21/25（84.00%）**，不回填首轮。GLM 和 DeepSeek 的样本范围不同，不按局部得分率排序。
+
+[闭卷与 Agent 分榜](output/XinBench-4.0/排行榜.md) · [汇总 CSV](output/XinBench-4.0/leaderboard.csv) · [闭卷逐题](output/XinBench-4.0/closed.csv) · [Agent 逐题](output/XinBench-4.0/agent.csv) · [同题配对](output/XinBench-4.0/paired.csv) · [缺测核对](output/XinBench-4.0/缺测核对.md)
+
+## GPT-6.3 Astra Max 实测
+
+| 任务 | 闭卷 | 受限 Agent |
+|---|---:|---:|
+| 七赛道存储原题，11 道 | 8/10，1 道待定 | 7/11 |
+| 控制器与协议，6 道 | 6/6 | 6/6 |
+| 版图与时序，2 道 | 2/2 | 2/2 |
+| 实测数据与制造，6 道 | 5/6 | 4/6 |
+| **其中新增工程题小计，14 道** | **13/14 · 92.86%** | **12/14 · 85.71%** |
+| **主集首轮，25 道** | **21/24，1 道待定** | **19/25 · 76.00%** |
+| 追加压力组，独立 2 道 | 2/2 | 2/2 |
+
+同题配对的 24 道主集题中有 22 道持平。受限 Agent 少得的两分来自不同原因。
+
+- **预算约束**　外存 AXI FIFO 的终稿通过了[离线 SiliconBench 功能原判](output/XinBench-4.0/overbudget_diagnostic.json)。客户端在终稿返回后记录到 439,112 个累计 token，含缓存输入，超过 196,608 的计分上限，正式判零。
+- **跨厂商泛化**　DRAM 时序表征的 Agent 终稿通过公开校准，在未见厂商的 tRCD 图样损失上未达标。两种模式在 DDR4 现场预警的 5% 复检容量条件下均未通过留出验收。此处标签为后续登记告警，不能直接解释为物理故障率。
+
+新增 14 题的闭卷累计用量为 287,622 token，Agent 为 915,894 token，包含 43 次公开试验。离线复判 Agent 的首次试验方案时，10/14 通过终验，正式终稿为 12/14。没有向模型返回私有终验结果。两道压力题在观察到早期高通过率后追加，现有证据仍不足以证明已解决强模型饱和。
+
+[Astra 27 题明细](output/XinBench-4.0/astra-max.csv) · [完整实测报告](output/XinBench-4.0/实测报告.md) · [新增题分析](output/XinBench-4.0/新增工程题分析.md) · [脱敏收据](output/XinBench-4.0/receipts.json) · [逐项验收](output/XinBench-4.0/measurement_checks.csv)
+
+## 原题接入与工程扩展
+
+| 赛道 | 范围 | 验收方式 |
+|---|---|---|
+| [七套原判](XinBench4/original/README.md) | CVDP Heavy、CVDP RTL、ChipBench、RTLLM、SiliconBench、Verified Heavy、Verified RTL | 固定版本原测试程序与提交约束，保留双版判决和防作弊检查 |
+| [控制器与协议](XinBench4/extensions/control_data/README.md) | OpenHBM、LiteDRAM、Ramulator 2、DreamRAM | 多文件修复、原生模拟、Python 与 RTL 三路核验 943 条命令 |
+| [物理设计](XinBench4/extensions/physical_data/README.md) | Rule2DRC、PlaceReasoner-Bench | KLayout 读取 12 个原始 GDS，OpenSTA 验收 12 条派生地址路径，范围限于研究任务 |
+| [实测与制造](XinBench4/extensions/empirical_data/README.md) | CMU-SAFARI 三项实测、BSC Mess、BOSCH ZFM、SmartMem | 按器件、配置或批次隔离。刻蚀覆盖 88 片晶圆，现场数据核对 21,885 个完整成员 |
+| [独立压力组](XinBench4/extensions/stress_data/README.md) | 跨协议调度与热约束四栈容错 | 12,096 个请求排列与 1,474,200 个设计方案的穷举对照 |
+
+七赛道的 **1,212 个二元判分位置** 合并为 **932 份独立输入**。其中 280 对共用同一份答卷。主集选取 11 份存储相关输入，对应 15 个原判位置，覆盖全部七个赛道。ChipBench 与 RTLLM 采用冻结的 ChipAgents Verified 版本。使用商业模拟器的 280 个位置、123 个文本指标和 4 个对照超时位置不在上述分母内。
+
+原题目录、14 道新增工程题与 2 道压力题合计 948 份独立输入。原题目录与既往版本有 9 份重叠。全库接入范围和本轮实测范围分别见[目录复算](XinBench4/original/recount.py)及[原判分项](output/XinBench-4.0/原判分项.md)。
+
+## 判分与复核
+
+1. 同一模型、模式、输入只认一次正式尝试。若同一输入有两版判分器，各占半分。缺任一判决则整题待定。未发卷、认证失败和环境异常不按错误答案计分。
+2. Max 请求的单题上限为 1,800 秒、65,536 输出 token、196,608 累计 token。闭卷无工具，受限 Agent 最多调用 6 次公开检查。只对最终正式提交计分。旧闭卷答卷与本轮客户端、执行时间有差异。
+3. 六模型、双模式、27 题共有 324 个位置。主集定分 58/300，压力组定分 4/24。另有 246 个未发送、16 个已隔离。没有依据给缺测题估分。
+
+下载 [4.0 公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) 并解压，或检出 `v4.0.0`。在根目录使用 Python 3.11+ 标准库即可离线核对文件、逐题账本和排行榜。核对不联网，不请求模型。
+
+```sh
+python3 -BS publication/verify4.py
+python3 -BS XinBench4/recount.py
+python3 -BS XinBench4/original/recount.py
+```
+
+在浏览器中打开 `output/XinBench-4.0/index.html` 可切换模式、选择模型和检索 932 份原题。GitHub 文件页只显示 HTML 源码。
 
 > [!IMPORTANT]
-> 组织测试时请只向模型提供 [Exam22](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Exam22.zip) 中的当题题面和对应协议，由评测方托管公开试验。仓库和完整包包含参考方案、留出数据及模型答卷。公开后的严格盲测需要另备未泄露的留出样本。
-
-## 6.3 Astra Max 实测
-
-2026 年 12 月 30 日，Codex CLI 0.171.0 报告的模型为 `gpt-6.3-astra`，推理强度为 `max`。44 次独立作答全部判分，含 1 次超预算失败。每题每模式一次最终提交，以通过公开和留出验收的题数计算 Pass@1。
-
-| 3.0 主榜 | 闭卷 | 受限 Agent | Agent 公开试验 |
-|---|---:|---:|---:|
-| [RTL 控制网络](XinBench3/rtl/README.md) | 4/4 | 4/4 | 4 |
-| [晶体管电路设计](XinBench3/analog/README.md) | 4/4 | 4/4 | 20 |
-| [实测数据与制造决策](XinBench3/fab/README.md) | 5/6 | 4/6 | 18 |
-| [版图金属填充](XinBench3/layout/README.md) | 2/2 | 2/2 | 5 |
-| **主榜 Pass@1** | **15/16 · 93.75%** | **14/16 · 87.50%** | **47** |
-
-**主榜相差 6.25 个百分点，唯一产生差异的是 BRAM 双端口配对题。** Agent 终稿通过工程验收，累计 359,285 个 token，其中 251,942 个为缓存输入，超过事先冻结的 196,608 上限。对同一批终稿只做工程验收，两种模式均为 15/16。双方都在 HBM 双电流轨校准题上超过留出损失上限。[原始回执](XinBench3/runs/XB3-FAB-PAIR/agent/receipt.json) · [预算敏感性](XinBench3/results/sensitivity.csv) · [主榜配对表](XinBench3/results/paired.csv)
-
-### 独立压力组
-
-| 赛道 | 闭卷 | 受限 Agent | Agent 首案离线终验 |
-|---|---:|---:|---:|
-| [跨工况电路校准](XinBench3/stress/pvt/README.md) | 2/2 | 2/2 | 2/2 |
-| [HBM2 排程与采样](XinBench3/stress/lot/README.md) | 2/2 | 2/2 | 0/2 |
-| [门级逻辑优化](XinBench3/stress/eco/README.md) | 2/2 | 2/2 | 1/2 |
-| **压力组** | **6/6 · 100%** | **6/6 · 100%** | **3/6** |
-
-主榜最先完成的四对题均通过后，研究者追加并独立冻结这六题，故两组分开报告。压力组 Agent 进行了 19 次公开试验。首案到终稿由 3/6 提升到 6/6，闭卷也通过全部六题。单模型、单轮小样本且得分集中在高位，尚不足以证明两种模式有稳定优劣。[压力组配对表](XinBench3/stress/results/paired.csv) · [首案与终稿](XinBench3/stress/results/probe_replay.csv) · [44 份回合账本](XinBench3/results/ledger.csv)
-
-## 如何复核 3.0
-
-- **协议**　两种模式使用相同题面、独立临时线程、每题 1,800 秒和 65,536 个输出 token 上限。累计预算包含缓存输入和工具往返。闭卷无工具。受限 Agent 每题最多调用 6 次 `test_candidate`，只获得公开反馈，不能执行任意脚本或联网。正式成绩只计最终提交。[冻结协议](XinBench3/freeze.json) · [压力组协议](XinBench3/stress/freeze.json)
-- **工程验收**　Icarus Verilog 与 Yosys 检查逻辑和综合约束，ngspice 运行晶体管级瞬态仿真，KLayout 回写并检查 GDS。实测决策使用 BRAM 低压读回、128 层 NAND 辐照及 HBM2 电流数据。预算和验收阈值是研究设定，结果不能换算为量产良率或代工厂签核。[判分诊断](XinBench3/diagnostics/README.md)
-- **离线查看**　下载并解压完整包，或克隆本仓库，在浏览器中打开 `XinBench3/index.html` 和 `XinBench3/stress/index.html`。点题名查看题目、答案、试验轨迹和最终反馈。
-
-[3.0 完整包](https://github.com/tohnee/XinBench/releases/download/v3.0.0/XinBench-3.0-Astra63-Max.zip) 已包含历史 ZIP，解压后可直接核验。Git 检出保留所有 3.0 题目、仿真文件、答卷和结果，以及 2.0 的全部 493 个文件。为避免重复存放同一批数据，**仅 Git 检出需先在仓库根目录执行**以下命令，使用已有历史文件离线恢复嵌套的 2.0 ZIP。
-
-```sh
-python3 -B publication/restore.py
-```
-
-如果本机 zlib 生成的压缩字节不同，可用 `python3 -B publication/restore.py --fetch` 从官方 2.0 Release 下载并核对原包 SHA-256。恢复后在仓库根目录使用 Python 3.11 执行校验。以下命令不发起模型请求。
-
-```sh
-cd XinBench3
-python3 -B release.py
-python3 -B bench.py verify
-python3 -B stress/bench.py verify
-python3 -B test_protocol.py
-```
-
-按照 [工具环境与复算说明](XinBench3/README.md) 配好 EDA 环境后，继续在 `XinBench3` 目录执行逐题复判。
-
-```sh
-python3 -B analysis.py --check
-python3 -B stress/analysis.py --check
-```
+> 公开包包含评测代码、部分开发参考构造、7 道可独立阅读的自编题、版本摘要和脱敏成绩。评测时只向模型提供单题及获准的公开反馈。第三方原题、受限原件、设备级记录、私有样本及划分规则、种子、私有阈值、原始答卷和认证信息不随 4.0 分发。重跑原始仿真和留出终验需要相应授权、工具和评测端材料。各来源沿用原条款，详见[许可与范围](XinBench4/NOTICE.md)。
 
 ## 历史版本
 
-[2.0 Release](https://github.com/tohnee/XinBench/releases/tag/v2.0.0) · [2.0 研究报告](XinBench2/报告.md) · [历史 108 题台账](XinBench2/results/all108.csv) · [2.0 评测协议](XinBench2/PROTOCOL.md) · [1.0 报告](XinBench/报告.md)
+| 版本 | 内容 | 入口 |
+|---|---|---|
+| 3.0 | 16 道主榜题、6 道压力题。Astra Max 主榜闭卷 15/16，Agent 14/16 | [Release](https://github.com/tohnee/XinBench/releases/tag/v3.0.0) · [原版 README](https://github.com/tohnee/XinBench/blob/v3.0.0/README.md) · [报告](https://github.com/tohnee/XinBench/blob/v3.0.0/XinBench3/报告.md) |
+| 2.0 | 36 道新增题与 13 份旧答卷复核 | [Release](https://github.com/tohnee/XinBench/releases/tag/v2.0.0) · [使用说明](https://github.com/tohnee/XinBench/blob/v2.0.0/XinBench2/README.md) |
+| 1.0 | 72 道初始题与历史证据 | [历史报告](https://github.com/tohnee/XinBench/blob/f1e8884/XinBench/报告.md) · [来源说明](https://github.com/tohnee/XinBench/blob/f1e8884/XinBench/third_party/README.md) |
 
-### 2.0 实测
-
-2026 年 12 月 30 日，客户端指定 `gpt-6.3-astra` 与 `max` 推理强度。共 36 个独立请求和 36 份完整回执。每题只计首次作答，禁工具，墙钟上限 1,800 秒。客户端记录不能核实服务商内部路由。
-
-| 试卷 | 主门槛通过 | 精确、容差内或全局最优 |
-|---|---:|---:|
-| 核心卷 | 26/26 | 20/26 |
-| 实测与图像专项 | 8/10 | 7/10 |
-| **新增合计** | **34/36 · 94.44%** | **27/36 · 75.00%** |
-
-右列是附加诊断。11 道隐藏目标决策题的逐题效用与简单校准法相比为 4 胜 7 平，模型命中隐藏全局最优 4 次，校准法 3 次。只有一种模型的一轮测量，尚不足以证明跨模型区分度。详见 [36 题逐题记录](XinBench2/results/new36.csv)、[13 道决策题](XinBench2/results/decision.csv) 与 [门槛敏感性](XinBench2/results/sensitivity.csv)。
-
-### 原始答卷复核
-
-13 份旧答卷原样复用，旧题新增模型请求 0。5 道原时限判定中 1 道通过、4 道拒绝。2 道仅扩时验证均被拒绝，1 道提交格式被拒绝，5 道商业题有独立工程证据，缺少授权 Xcelium / IMC 的原分。加上原有判决，**19 道原题取得严格原判 8 道，其中 3 通过、5 拒绝**。另有 3 道版图仅本地验收。不计算跨版本总通过率。
-
-[复核台账](XinBench2/results/replay.csv) · [45 次执行记录](XinBench2/results/silicon_runs.csv) · [SiliconBench](XinBench2/silicon/README.md) · [商业仿真](XinBench2/commercial/README.md) · [1.0 历史报告](XinBench/报告.md)
-
-### 2.0 本地查看与核分
-
-以下命令从仓库根目录开始。克隆后用浏览器打开 `XinBench2/index.html` 即可查看、筛选及展开每份答卷。也可下载 [2.0 公开包](https://github.com/tohnee/XinBench/releases/download/v2.0.0/XinBench-2.0-Public.zip) 解压，内含 1.0 公开归档。以下命令在 Python 3.11 下验证，均不发起模型请求。
-
-```sh
-cd XinBench2
-python3 -B release.py --verify
-python3 -B publish.py --check
-python3 -B -m unittest discover -s tests
-```
-
-评测其他模型时，保留每题的原始输出字符串。每行 JSON 对象仅含 `id` 和 `answer` 字段，例如 `{"id":"XB2-GAA-BIAS","answer":"[]"}`。允许单文件或分卷输入。缺题时完整卷比例留空。
-
-```sh
-python3 -B score36.py answers.jsonl > scored.json
-```
-
-[使用与复算说明](XinBench2/README.md) 说明了图像加载顺序、预算和复核边界。完整图像校验使用 Pillow，验证环境为 12.2.0。
-
-```sh
-python3 -B verify_all.py --public
-```
-
-## 公开范围与外部依赖
-
-- 3.0 保留 [OpenRAM 模型卡、原始许可和来源索引](XinBench3/analog/models)，以及由这些卡生成的网表。[发布说明](PUBLICATION.md) 列出原始测量和模型的使用边界。
-- 1.0 和 2.0 的公开版将仿真日志中的本机用户路径替换为通用路径，重新计算关联的记录与归档摘要。原题面、冻结判分引擎、108 份票据和回执保留原字节。发布版哈希与本地研究包不同。见 [发布核对记录](PUBLICATION.md)。
-- 2.0 含 11 份 128 层 NAND 辐照图文件、94 份 Bath 研究图版和相应派生量。原始来源、许可及改动分别见 [NAND](XinBench2/nand/README.md)、[SEM](XinBench2/semraw/README.md)、[BRAM](XinBench2/sramraw/README.md) 和 [1.0 上游声明](XinBench/third_party/README.md)。
-- 长鑫 SEM、8 英寸 GAA SRAM 和新结构 3D NAND 的指定原件均未取得。仅保存 [目录与权限记录](XinBench2/dataset/status.json)。试题另用公开实测材料、文献数字化曲线或仿真表，不据此推断相关厂商的量产良率。企业真实 CP、FT 和工单未进入本次评测。
-- 8 份 HBM 与 SEM 来源 CSV、版图工艺支持文件、FPGA BRAM 原 ZIP 按出处获取。确认上游使用条件后可从仓库根目录执行下面的命令。普通查分无需下载这些文件。
-
-```sh
-python3 -B XinBench2/sources/restore.py --fetch
-python3 -B XinBench2/verify_all.py
-python3 -B XinBench/layout/restore.py --fetch
-python3 -B XinBench2/sramraw/audit.py --fetch
-python3 -B XinBench2/sramraw/verify.py --raw
-```
-
-第三方材料沿用各自许可。公开可见不构成对全部来源的统一再授权。复跑原始物理设计或仿真需另备相应 EDA 工具与隔离环境。模型答卷或上游工程中的可执行内容应当在隔离环境中运行。
+历版的题型、样本和执行条件不同，不合并计算跨版本通过率。

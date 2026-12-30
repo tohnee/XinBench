@@ -1,0 +1,53 @@
+{
+  "files": {
+    "../empirical.py": "ddb71ef3e8a04b432b418af4f393532c4f66a05331726c32f1d8ce28e0aed7d5",
+    "LICENSE-latency": "9089dbd7e570d68f409ba2a64cfa3446d86e767d4a5045e430fd6b1008c44dbb",
+    "build.py": "63030ac24f67589db749a6f507562001303abca7485350a14ca1fb5233040500",
+    "cards.json": "2889ce9dbe9340150eaa922b4a998fae2dbfac5de1254eb90d1caf621a540f83",
+    "freeze.py": "0c353ff110d5264707cfdc7780cd9483d7186a70a767c9397adbc5fe30f61587",
+    "manifest.json": "3441fe5df1ca8dae0b96f5e97bdbc33ef8de46e68bb18e20785409cef1e78668",
+    "tasks.json": "5a5d63452e71c93f096d2f48430bd78ea837ca84b02631a5428361d7437752d6",
+    "test_empirical.py": "a5d0b10761c78271bac076bc62e52d5d1faea702bce39d55760e719fa523248e",
+    "verify_local.py": "d0457ca19bbdb1ee9db65458415f81607321b79ca0dd2760d1b83edb8266f7ab"
+  },
+  "model_requests": 0,
+  "selftest_only": true,
+  "tasks": {
+    "EMP-ETCH": {
+      "calibration_count": 1280,
+      "holdout_count": 1840,
+      "naive_rejected": true,
+      "positive_accepted": true
+    },
+    "EMP-FIELD": {
+      "calibration_count": 4868,
+      "holdout_count": 7175,
+      "naive_rejected": true,
+      "positive_accepted": true
+    },
+    "EMP-LAT": {
+      "calibration_count": 503,
+      "holdout_count": 374,
+      "naive_rejected": true,
+      "positive_accepted": true
+    },
+    "EMP-MESS": {
+      "calibration_count": 42273,
+      "holdout_count": 9268,
+      "naive_rejected": true,
+      "positive_accepted": true
+    },
+    "EMP-VOLT": {
+      "calibration_count": 2104,
+      "holdout_count": 1008,
+      "naive_rejected": true,
+      "positive_accepted": true
+    },
+    "EMP-VTS": {
+      "calibration_count": 23,
+      "holdout_count": 43,
+      "naive_rejected": true,
+      "positive_accepted": true
+    }
+  }
+}

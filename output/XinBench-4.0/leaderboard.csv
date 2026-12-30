@@ -1,0 +1,13 @@
+﻿model,mode,effort,main_points,main_decided,main_n,main_percent,original_points,original_decided,original_n,original_percent,new_points,new_decided,new_n,new_percent,control_points,control_decided,control_n,control_percent,physical_points,physical_decided,physical_n,physical_percent,empirical_points,empirical_decided,empirical_n,empirical_percent,stress_points,stress_decided,stress_n,stress_percent,main_pending,main_reused,main_probes
+GPT-6.3 Astra,closed,max,21,24,25,,8,10,11,,13,14,14,92.86,6,6,6,100.0,2,2,2,100.0,5,6,6,83.33,2,2,2,100.0,1,10,0
+GLM-5.4,closed,max,4,7,25,,4,7,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,18,7,0
+DeepSeek V4.1 Flash,closed,max,1,2,25,,1,2,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,23,2,0
+Kimi K3.1 Pro,closed,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+Claude Opus 5.6,closed,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+Claude Fable 5.2,closed,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+GPT-6.3 Astra,agent,max,19,25,25,76.0,7,11,11,63.64,12,14,14,85.71,6,6,6,100.0,2,2,2,100.0,4,6,6,66.67,2,2,2,100.0,0,0,65
+GLM-5.4,agent,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+DeepSeek V4.1 Flash,agent,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+Kimi K3.1 Pro,agent,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+Claude Opus 5.6,agent,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0
+Claude Fable 5.2,agent,max,,0,25,,,0,11,,,0,14,,,0,6,,,0,2,,,0,6,,,0,2,,25,0,0

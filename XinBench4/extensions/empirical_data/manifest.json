@@ -1,0 +1,49 @@
+{
+  "corpus": {
+    "ETCH": {
+      "calibration_groups": 2,
+      "held_groups": 3,
+      "observations": 7832
+    },
+    "FIELD": {
+      "calibration_groups": 4880,
+      "held_groups": 7211,
+      "observations": 21885
+    },
+    "LAT": {
+      "calibration_groups": 17,
+      "held_groups": 13,
+      "observations": 11970
+    },
+    "MESS": {
+      "calibration_groups": 30,
+      "held_groups": 8,
+      "observations": 57860
+    },
+    "VOLT": {
+      "calibration_groups": 22,
+      "held_groups": 9,
+      "observations": 28657
+    },
+    "VTS": {
+      "calibration_groups": 4,
+      "held_groups": 7,
+      "observations": 304024
+    }
+  },
+  "partitions": {
+    "ETCH-cal.json": "5acabf74d8e34ab2c1dc9f18e6ec90050ef36ce1a0443a501096250df95be363",
+    "ETCH-eval.json": "fac3f1a03b3a747196ae356b8bbbb05e547081121eccdb15d6b8fe02fe467bbd",
+    "FIELD-cal.json": "e9e950aac720a6ea1c51e99ec2dbd164726747c61ed41d019b66d785abb0b179",
+    "FIELD-eval.json": "b6c2f0ac671b0fd3dd280562df4298ecba21d11955de23b0006e19481cd324fc",
+    "LAT-cal.json": "ad1ba8a0d23a60f9fda87c5cb39493dd16fac1d77153c30640cab782f70dc4f2",
+    "LAT-eval.json": "16850057358b7d91982c8a520f6057fc86eb18544120039571ac679927bcc1a1",
+    "MESS-cal.json": "5e434a6557028fe97365ad2ccb76991fba9f306fa0b0709d3362da66459b9936",
+    "MESS-eval.json": "afcf57716baabc9dddf71f673a96828508bfdfab0604b5d4bdc9a7d574d5bc82",
+    "VOLT-cal.json": "f7c4796eaa8f84d2d117dab00401707e371cb7c3dc84f88930c5ceea90d65732",
+    "VOLT-eval.json": "1ff252f65a3563ea952b6c0ccad391f656752e9cef0a558e01fe3517de3c0c40",
+    "VTS-cal.json": "b57ae207bdfd4f64ae8dca826472151afc42bb2be7e2b4990b7cf7bd4e4b5268",
+    "VTS-eval.json": "8adf2801437d1dea9bea512ab3ff359bb8a66db38e666aa15ffe85c7277f2ec5"
+  },
+  "source_manifest_sha256": "3441fe5df1ca8dae0b96f5e97bdbc33ef8de46e68bb18e20785409cef1e78668"
+}

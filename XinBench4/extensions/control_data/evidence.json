@@ -1,0 +1,71 @@
+{
+ "commit_seed": "0dcadc66462a7b3a557c1cb1eb81a47b4559cc20a5f6f7ab6f43184f5a6cdd39",
+ "results": {
+  "CTL-DDR5": {
+   "all_equal": true,
+   "cases": 20,
+   "commands": 327,
+   "hidden_commit": "9d2128fa201ce9320b8fe668459ae00a4af21ce0e0da757ecb33aa3c42c99694",
+   "mutations": 42,
+   "private_cases": 12,
+   "sensitive": [
+    "nRCD",
+    "nRFC",
+    "nRP",
+    "nRTW",
+    "nWTRL"
+   ]
+  },
+  "CTL-DREAM": {
+   "returned": 59,
+   "sweep": "d1fffbf13c9e3e6010f477d87af0c66fdf6e5bb677615b51668b0a91f32e918c",
+   "table_sha256": "0ec18b00ad19113bf69a11b951fde19b15e429cf60e3a044335ade205da2c994",
+   "tried": 162
+  },
+  "CTL-HBM3": {
+   "all_equal": true,
+   "cases": 20,
+   "commands": 296,
+   "hidden_commit": "c5352c46e29a2c6a9f446268408ac7f4cd8d5bf6ae5244ae4570bd2eb62d295c",
+   "mutations": 42,
+   "private_cases": 12,
+   "sensitive": [
+    "nRCDRD",
+    "nRCDWR",
+    "nRFC",
+    "nRP",
+    "nRTW",
+    "nWTRL"
+   ]
+  },
+  "CTL-HBM4": {
+   "all_equal": true,
+   "cases": 20,
+   "commands": 320,
+   "hidden_commit": "a7b2ec2c0575eaaa15c98004e34a5f228b5dea6731bf44011ba863fd50b769cf",
+   "mutations": 42,
+   "private_cases": 12,
+   "sensitive": [
+    "nRCDRD",
+    "nRCDWR",
+    "nRFC",
+    "nRP",
+    "nRTW",
+    "nWTRL"
+   ]
+  }
+ },
+ "sha256": {
+  "data/v24/timing-fifo.sv": "aabf05a51e8f7d718ffbabaa5ab134e234b923faec945b88703a3b05218cd553",
+  "tools/v15/observe.sv": "d0a5d30ab7877a366865503ef8360a284149208b2e71ca86e0379a19a3c8cfab",
+  "tools/v24/timing.py": "de51704d3e054a19f4b6a124df825b9acdeeb86c9411ba0b509456a578ad32b4",
+  "tools/v24/timing_native.py": "470dee8c1d7985b6cf4e3033f9bc80474bccdec43078cc97efb457407d138821",
+  "tools/v24/timing_rtl.py": "6ebb174985dc5812e29e8e1028768ef675ac7362e965e7eba63e72c97a322651",
+  "tools/v7/external.py": "67db8df7d1946d850b9ca727f2d8c20b9916abdba8bb382abee280ee4c47f318",
+  "vault/v12/timing/OpenHBM.tgz": "4a910efacd5802e10f0a912ee332c20c91340bf448e1b4107245e0d31feb22e4",
+  "vault/v6/pr481base.tgz": "cc943475b6e5e1ef3f3ebec46b7e3ecb270c9a880d53ef50e74251b8a23fc790",
+  "vault/v6/pr481final.tgz": "115963e23db4c1f0e8b45fcee9f3659beb44fcd405750afcafb2e066434ca203",
+  "vault/v7/DreamRAM.tgz": "4f144ba95044c37a3d41f5920830a1c13c95792bdf5249d434c34feee1c44c7e",
+  "vendor/ramulator2.tar.gz": "13085ead38025b0045572d9dca05ea4168f1edfb175d2438f294691f82fc33b1"
+ }
+}

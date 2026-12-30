@@ -1,0 +1,128 @@
+{
+  "model": "kimi",
+  "official": false,
+  "requests": 0,
+  "results": [
+    {
+      "id": "OR-21aaeef2bb83",
+      "request": "a3303d5758d8ed3e06ce907aae0efb3c919588039cb60ab36244e938f5c71ca2",
+      "response": "218cd477d9802757f0639e5201400fab8cf7d5fb0ab8e86840879ec514a172a5",
+      "result": {
+        "answer": "983b7688c4d610e5e1312e8bd20ec38b3d04b900fb26e77347d3ada5b961d461",
+        "feedback": "original verdict",
+        "pass": true,
+        "positions": [
+          {
+            "grade": "571892d9d1637251bd1303bbfd0cb9754f0fa8d0b9dc8427a8649c586d79e6ca",
+            "harness": "dd06ad75fe6aefe663d156fe2d4f7153078984908674913186c12c619e67ac6a",
+            "id": "verified/cvdp_agentic_heavy_ddr4_controller_0009",
+            "pass": true,
+            "status": "verdict"
+          },
+          {
+            "grade": "5c23711d58dfa28ca3fab6a0afd6b4f5a5de4e6ccb5d2e2be13391fe34ef26da",
+            "harness": "dd06ad75fe6aefe663d156fe2d4f7153078984908674913186c12c619e67ac6a",
+            "id": "extension/cvdp_agentic_heavy_ddr4_controller_0009",
+            "pass": true,
+            "status": "verdict"
+          }
+        ],
+        "status": "verdict"
+      }
+    },
+    {
+      "id": "OR-4217c4776936",
+      "request": "5aef346164d2827aa3e94a3d84f4a389431026c211c4762a5b0d1ed29f7b355c",
+      "response": "d7f6aec9a8a80f2cdd9b6a0a255cc8e1836d0506ee562d56dabd132ca04177e6",
+      "result": {
+        "answer": "4f31d65b1a56b2ba5ea312b6a8d1d9482d64f942a19e65f44c0f67841c687040",
+        "feedback": "original verdict",
+        "pass": false,
+        "positions": [
+          {
+            "grade": "27e243e0e6bbe8c706cc16a97e349c902c67122141e5590b70b2ab98b7e8d76b",
+            "harness": "295f3236053192486628c1a695e80a6d93a944287477fa6817396dc90a1ff09d",
+            "id": "silicon/case_7004",
+            "pass": false,
+            "status": "invalid_output"
+          }
+        ],
+        "status": "verdict"
+      }
+    },
+    {
+      "id": "OR-42548040490b",
+      "request": "b4ddf5461d403c1b9998048c72be34ae6a13dff3846e074331a32613ae5c05de",
+      "response": "c36c877e7ed7e85fcc2691f3fac2bf92a4d52b7c91d39bc201b41f1286ce5d7b",
+      "result": {
+        "answer": "6e25b41446e2a532d258938784bb600e87400fc534feae86a8182d26a407b773",
+        "feedback": "original verdict",
+        "pass": true,
+        "positions": [
+          {
+            "grade": "a947fc229dbcd0a264b09c732e976cb19698c158b22f725b3309a492021f1a62",
+            "harness": "5a5bb75a68b19f6f0b5636f7974cc9566c877a16a2e41708491f170864b52b52",
+            "id": "verified/cvdp_agentic_heavy_async-fifo_0001",
+            "pass": true,
+            "status": "verdict"
+          },
+          {
+            "grade": "c06eb7348c633282fae7c319249ead6847b04f6a1fd21489edd836a88d3b2776",
+            "harness": "306dd7e2a204ddd83721edf35fb5691817cbaf6822086b0b1d1eae55588d5316",
+            "id": "extension/cvdp_agentic_heavy_async-fifo_0001",
+            "pass": true,
+            "status": "verdict"
+          }
+        ],
+        "status": "verdict"
+      }
+    },
+    {
+      "id": "OR-734706133bc2",
+      "request": "361242f699b3a8612f6abad0f78745a8460954ef767b7e6c45177b0ef8ac932e",
+      "response": "56510994196dfa89a899590945eb6f93c069add41dea5887bb0b532ad2d6ae27",
+      "result": {
+        "answer": "738ce3fcde4c078feef5b3050a4c802325ac49c6e860b93aed833af53afb1204",
+        "feedback": "original verdict",
+        "pass": true,
+        "positions": [
+          {
+            "grade": "1ad830dca8e22d79e7c99aedd825fde632931e9be220cfe8b2a9068a0749e644",
+            "harness": "a84ee086a86e548d4276221ab74eebcf7b5722e323bb3ba837759f5be0a23ef5",
+            "id": "cvdp/cvdp_copilot_scrambler_0024",
+            "pass": true,
+            "status": "verdict"
+          },
+          {
+            "grade": "525d50ad45def37ca22dddd7c60ab48d05167f6d9c7a74ed6d95573f74fc7f0c",
+            "harness": "8dedf7eac8371ae485cf42559ab8b8184c6c125e9693020ddee184e95a0e5705",
+            "id": "verified/cvdp_copilot_scrambler_0024",
+            "pass": true,
+            "status": "verdict"
+          }
+        ],
+        "status": "verdict"
+      }
+    },
+    {
+      "id": "OR-990b5dca1ec7",
+      "request": "aa0e03e749a935ff8267c531a6a228991ed1d10c36e459379eecac612f4c70b4",
+      "response": "1780b188428cf42385500a5a90c8cf5453bff66a9b3159a3e2be904c140a64ff",
+      "result": {
+        "answer": "a230e1bf8053d2e4a444ef98cbae04be782ece9bfa593bd26f1be43c2e705d5f",
+        "feedback": "original verdict",
+        "pass": true,
+        "positions": [
+          {
+            "grade": "f4d6d7c7d8a9e1368544579ad21f5ec2e31788d45d6be97855e06deb42add003",
+            "harness": "803b80887808e942e0aa5755a6b9369b230c0cccf24cb78cf876e158ebc45e8e",
+            "id": "verified/cvdp_agentic_dual_port_memory_0004",
+            "pass": true,
+            "status": "verdict"
+          }
+        ],
+        "status": "verdict"
+      }
+    }
+  ]
+}

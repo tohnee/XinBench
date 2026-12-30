@@ -1,0 +1,25 @@
+﻿model,mode,id,partition,accepted,missed
+astra,closed,EMP-LAT,cal,1,
+astra,closed,EMP-LAT,eval,1,
+astra,agent,EMP-LAT,cal,1,
+astra,agent,EMP-LAT,eval,0,tRCD 图样损失
+astra,closed,EMP-VOLT,cal,1,
+astra,closed,EMP-VOLT,eval,1,
+astra,agent,EMP-VOLT,cal,1,
+astra,agent,EMP-VOLT,eval,1,
+astra,closed,EMP-VTS,cal,1,
+astra,closed,EMP-VTS,eval,1,
+astra,agent,EMP-VTS,cal,1,
+astra,agent,EMP-VTS,eval,1,
+astra,closed,EMP-MESS,cal,1,
+astra,closed,EMP-MESS,eval,1,
+astra,agent,EMP-MESS,cal,1,
+astra,agent,EMP-MESS,eval,1,
+astra,closed,EMP-ETCH,cal,1,
+astra,closed,EMP-ETCH,eval,1,
+astra,agent,EMP-ETCH,cal,1,
+astra,agent,EMP-ETCH,eval,1,
+astra,closed,EMP-FIELD,cal,0,5% 复检下放行告警率
+astra,closed,EMP-FIELD,eval,0,5% 复检下放行告警率、5% 复检下至少提前七天告警漏检率
+astra,agent,EMP-FIELD,cal,1,
+astra,agent,EMP-FIELD,eval,0,5% 复检下放行告警率、5% 复检下至少提前七天告警漏检率

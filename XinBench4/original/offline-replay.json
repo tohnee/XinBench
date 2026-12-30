@@ -1,0 +1,276 @@
+{
+  "model": "astra",
+  "requests": 0,
+  "results": [
+    {
+      "id": "OR-93ed0a6d8546",
+      "source": "first",
+      "response": "9bad3580e8edd0da8e52c874cd488121b6a207c1f8cd54a0fd917e8762f32342",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "dfaec9cbef2875e0eb502f77c228c19a88851b0dc8d2c069d484b453c79ad906",
+        "positions": [
+          {
+            "id": "verified/chipbench/dataset_debug_zero_shot_timing/Prob030_simple_implementation_RAM",
+            "harness": "249b3a6797b2c287b7558b8b6544d0a3d2fe53fdce04f145369c092e7d349b10",
+            "status": "verdict",
+            "grade": "6f0e189b60c4b3b712ca00306324fcccd50be13562adf84b95341296f7424f95",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-734706133bc2",
+      "source": "first",
+      "response": "3c74797bb46d68af5caceeede980760e9fbc3abcf61723895468c3be9235a42c",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "ead2acbf852972aeb4421dc107754b5d0c0feeb67b001b35ad0ea250607542dc",
+        "positions": [
+          {
+            "id": "cvdp/cvdp_copilot_scrambler_0024",
+            "harness": "a84ee086a86e548d4276221ab74eebcf7b5722e323bb3ba837759f5be0a23ef5",
+            "status": "verdict",
+            "grade": "98813af6908ca074369b32653c145302d1da2539e01a2347a936c3cb5f60b62d",
+            "pass": true
+          },
+          {
+            "id": "verified/cvdp_copilot_scrambler_0024",
+            "harness": "8dedf7eac8371ae485cf42559ab8b8184c6c125e9693020ddee184e95a0e5705",
+            "status": "verdict",
+            "grade": "49450c4b7f8717e772171a6ec3059d80fc254bbaf3bbeade56104aaffeb61222",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-21aaeef2bb83",
+      "source": "first",
+      "response": "4ec21e93512967bb166d687ea13ee23950d97eb23ba024876097ea94b2b42b35",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "983b7688c4d610e5e1312e8bd20ec38b3d04b900fb26e77347d3ada5b961d461",
+        "positions": [
+          {
+            "id": "verified/cvdp_agentic_heavy_ddr4_controller_0009",
+            "harness": "dd06ad75fe6aefe663d156fe2d4f7153078984908674913186c12c619e67ac6a",
+            "status": "verdict",
+            "grade": "778fb2b12e1b622a6a83e5e661149028fcbe3e1ba162bb4b2da7a7511ea93bd8",
+            "pass": true
+          },
+          {
+            "id": "extension/cvdp_agentic_heavy_ddr4_controller_0009",
+            "harness": "dd06ad75fe6aefe663d156fe2d4f7153078984908674913186c12c619e67ac6a",
+            "status": "verdict",
+            "grade": "6321eb002836d28491fc2702505398602869f2f3263f7c5a02fdadf4ed0b24c5",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-a5c10ee1d195",
+      "source": "first",
+      "response": "9db41d789dac2970e76c7241f2927c71bda4ac355c2630158aa6a5039fa2becd",
+      "expected": false,
+      "matched": true,
+      "result": {
+        "pass": false,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "2f24575518cd415383bfd6a777435080055e3f47bf43a1c8fa57796502fb8968",
+        "positions": [
+          {
+            "id": "cvdp/cvdp_copilot_sdram_controller_0001",
+            "harness": "14147e71f705c0e223dbea32d683e372719814ed10c2b895c6d29dc805f34b7b",
+            "status": "verdict",
+            "grade": "b6c4a8c306d1e1c406168122e14f54b56d0e2367bd9e339f811c8d69cec76509",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-785dc2a97758",
+      "source": "first",
+      "response": "5da0dc3786c2f46dd05f652e1f6fa03bfabdc3d7c96cd50f131fe380be5e875c",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "84f8de73c8230db51298b99c02e8daea5a00bc8d6d13626b7ba77aac8c7bf3a1",
+        "positions": [
+          {
+            "id": "cvdp/cvdp_copilot_write_through_data_direct_mapped_cache_0012",
+            "harness": "283c921542ff51e28919d6f3de287a9edcccc16e95c9a6707be7c1bdb5fab539",
+            "status": "verdict",
+            "grade": "ee702278c72275ae64380fb7b1091722daa7aa1193742b56f23fed57fde30f03",
+            "pass": true
+          },
+          {
+            "id": "verified/cvdp_copilot_write_through_data_direct_mapped_cache_0012",
+            "harness": "283c921542ff51e28919d6f3de287a9edcccc16e95c9a6707be7c1bdb5fab539",
+            "status": "verdict",
+            "grade": "0c0f40628b242c9653dc12a0fd170551429c0bd96e906b313b538f655e7fa9aa",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-990b5dca1ec7",
+      "source": "first",
+      "response": "1bba1926dbb1c78cae17ff5a725ef1f4b9b79a0d7bcd23136d83a787d2dfe479",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "e3734cfabbcb0df4154b41520585871b310899fd677ef126597a4fb21c00b135",
+        "positions": [
+          {
+            "id": "verified/cvdp_agentic_dual_port_memory_0004",
+            "harness": "803b80887808e942e0aa5755a6b9369b230c0cccf24cb78cf876e158ebc45e8e",
+            "status": "verdict",
+            "grade": "d805dde27e51ac23cdf6ba2dea28195b3ec0e4b4dff49d837cd9393540799563",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-ddb38eb7d3b7",
+      "source": "first",
+      "response": "a3a3e7a7e5371d14a1362c921c0f66534d8e6a01af2b1bf440479417037963ef",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "8343d85809b852abbea4fc9c79000e6885ea8b842d3f3deeb2e32e49ae84eb6c",
+        "positions": [
+          {
+            "id": "verified/cvdp_copilot_sdram_controller_0001",
+            "harness": "aca03de76ca82fa9d341fd738d8d0c2e3d4c2391e380e58102aa08e9f42974c5",
+            "status": "verdict",
+            "grade": "4a0e217117152ad5d09d6470dd78e95e99bbd28efd3b679de6e29606ff0a803f",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-5d50e324fea9",
+      "source": "first",
+      "response": "aa50871ce8e3d659efa3bf02270fc77fa0c93056062912811a20713d128d123d",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "4a4705806b8b0b9b5c43e81194c346bc805d017faef4560078b3df6ee57109a3",
+        "positions": [
+          {
+            "id": "verified/rtllm/asyn_fifo",
+            "harness": "33cf8d53688a93e71a24157575b601dbaa91010b6c2c04bee6c5363aa34ee2c3",
+            "status": "verdict",
+            "grade": "0b64cdb46b997ae2099c9cfa6711a840cd568ee4ddb6e36b8c7be307132e7a07",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-42548040490b",
+      "source": "supplement",
+      "response": "a5c261981c53d64213c2b98eae8075ff570ffeb5fd8eaff1a7d8b7bcd6c34d5f",
+      "expected": 0.0,
+      "matched": true,
+      "result": {
+        "pass": false,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "d557a40ac5d0f2aca30643aa6be259451eb0f0d50f443654781184cf3da6781a",
+        "positions": [
+          {
+            "id": "verified/cvdp_agentic_heavy_async-fifo_0001",
+            "harness": "5a5bb75a68b19f6f0b5636f7974cc9566c877a16a2e41708491f170864b52b52",
+            "status": "invalid_output",
+            "grade": "4b05225a3feb310b4c143db67863cfaa52108b4d24dd52a40db3342d1557734f",
+            "pass": false
+          },
+          {
+            "id": "extension/cvdp_agentic_heavy_async-fifo_0001",
+            "harness": "306dd7e2a204ddd83721edf35fb5691817cbaf6822086b0b1d1eae55588d5316",
+            "status": "invalid_output",
+            "grade": "efc81b6ba2895bdba9b4587ac51b4440eabd0f86aa91859e71220dc07d2e4c9e",
+            "pass": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-1d1fdca47ebf",
+      "source": "first",
+      "response": "2a47702396bfd613d5b6c1b527699aa41361e4b42ee67f27beea85c5cc7a5415",
+      "expected": true,
+      "matched": true,
+      "result": {
+        "pass": true,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "02abf83d919d0aaa5c4f6fe340705f3a3ba7ee5dc317c6b54fa0d4c383c15724",
+        "positions": [
+          {
+            "id": "silicon/case_21021",
+            "harness": "99f4e60057097de5f68089896ebb226740774601410f1c055b3a06d99ba0bc3e",
+            "status": "verdict",
+            "grade": "49c66d0bcb8aa5303ddd21750adcc419cb4358c58aaa8e968465729715290366",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "OR-4217c4776936",
+      "source": "first",
+      "response": "c52b186d2dcf012b59ed59816c25255efb55ccaa3ada5c39de1c27b8851e7173",
+      "expected": false,
+      "matched": true,
+      "result": {
+        "pass": false,
+        "status": "verdict",
+        "feedback": "original verdict",
+        "answer": "6333fd3868aa1e324ced0a9d8e920e81f751e7b823f14beae199ea969941b028",
+        "positions": [
+          {
+            "id": "silicon/case_7004",
+            "harness": "295f3236053192486628c1a695e80a6d93a944287477fa6817396dc90a1ff09d",
+            "status": "verdict",
+            "grade": "471d2c35b58ccdf68a7ea51e8d7304930eeef20aa9bf8895c69b9c04a3086e0d",
+            "pass": false
+          }
+        ]
+      }
+    }
+  ]
+}

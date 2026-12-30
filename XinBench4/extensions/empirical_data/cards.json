@@ -1,0 +1,59 @@
+{
+  "ETCH": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.099,
+      0.285
+    ],
+    "ratio": 1.04,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  },
+  "FIELD": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.00685,
+      0.0061,
+      0.875
+    ],
+    "ratio": 1.04,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  },
+  "LAT": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.18,
+      0.022
+    ],
+    "ratio": 1.08,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  },
+  "MESS": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.064,
+      0.2,
+      0.038,
+      0.14
+    ],
+    "ratio": 1.07,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  },
+  "VOLT": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.105,
+      0.425
+    ],
+    "ratio": 1.05,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  },
+  "VTS": {
+    "limit_file_sha256": "fb561035153aef8734b71da5b9ea546e81ca182c478393d68bfab609004b8ac2",
+    "max": [
+      0.18,
+      0.72
+    ],
+    "ratio": 1.1,
+    "reference_sha256": "0e074c6f3241ee5c4256be9d9b10c4cd792078158c1422f64ff2d0d7fa04474b"
+  }
+}

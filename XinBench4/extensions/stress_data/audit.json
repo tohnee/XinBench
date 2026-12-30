@@ -1,0 +1,29 @@
+{
+  "commit": "881654275f2690d0639f243a207a5a1eb3d2f88b56f49dbb750a13ed313e4390",
+  "counts": {
+    "ST-FIFO": [
+      12096,
+      6140
+    ],
+    "ST-STACK": [
+      [
+        491400,
+        79064
+      ],
+      [
+        491400,
+        33240
+      ],
+      [
+        491400,
+        85672
+      ]
+    ]
+  },
+  "rtl_mutations": 27,
+  "stack_crosschecks": 9894,
+  "status": "posthoc-separate-stress",
+  "table": "274c65cc61babbf0d87e510bf1f7aef966b812e3237fa8bf18eb93e61c59de25",
+  "three_way_commands": 304,
+  "three_way_traces": 16
+}

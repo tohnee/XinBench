@@ -1,5 +1,28 @@
 # XinBench 公开发布核对
 
+## 4.0 · 六模型分榜与 Astra Max 实测
+
+2026 年 12 月 31 日 · [Release v4.0.0](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [README](README.md) · [六模型双榜](output/XinBench-4.0/排行榜.md) · [实测报告](output/XinBench-4.0/实测报告.md)
+
+4.0 公开包以固定版本的源码、冻结判分器和脱敏证据为准。主集为 25 题，追加压力组 2 题单列。闭卷首轮与历史补测分开。六个模型的任务状态共 324 行，已定 62 个，未发送 246 个，隔离 16 个。缺测不会换算为错误答案。此次发布没有额外发起模型请求。
+
+| 发布资产 | 字节 | SHA-256 |
+|---|---:|---|
+| [XinBench-4.0-Public.zip](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) | 866,799 | `aa0d273dce0e6f383179cc2089a9553477c1f46bd72ec1c9b571d96867e442da` |
+| [XinBench-4.0-Dashboard.html](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Dashboard.html) | 333,476 | `f0b3229c98d1099be3987a1a7e4e895feb6882ab71d86420db972a0523bc2533` |
+| [XinBench-4.0-Leaderboard.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Leaderboard.csv) | 1,469 | `1fca5c06f06afca46da99baf5b9a7f67db74c56494bd2d8b930c0366440eb057` |
+| [XinBench-4.0-Astra63-Max.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Astra63-Max.csv) | 2,712 | `ddbd1b877eba22d9909e7d5c723d642fb224ce9fbfd18fa1cdc580fce972a77b` |
+| [XinBench-4.0-Samples7.zip](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Samples7.zip) | 20,499 | `1d1530fd94f010139073cb35c3e9865e9163391c5c31055c9e26ca52c344d390` |
+
+- [SHA256SUMS](https://github.com/tohnee/XinBench/releases/download/v4.0.0/SHA256SUMS) 校验上述五项资产。将它们放在同一目录，运行 `shasum -a 256 -c SHA256SUMS`。
+- Public.zip 只含本版公开载荷、README、忽略规则、核对程序与[文件级摘要](publication/XinBench-4.0.sha256)。自动生成的仓库源码包还包含历史版本。解压后运行 `python3 -BS publication/verify4.py` 即可离线校验文件、独立输入、首轮、补测、原判位置、模式配对和样例指纹。
+- Dashboard.html 可在浏览器离线交互，底部明细链接指向该版本的 GitHub 文件。公开包中的看板链接指向包内文件。Leaderboard.csv 包含六模型的 12 条模式汇总，未测组的得分与百分比为空。Astra63-Max.csv 含 27 行，独立列示历史补测及超预算功能诊断。
+- Samples7.zip 提供 5 道主集样例和 2 道压力题。题面经冻结摘要校验，样例不代表完整主集。第三方适用条款见 [NOTICE](XinBench4/NOTICE.md)。
+- 评测端本地快照的五个判分适配器保持原始字节。公开版将实测分组、题面配置和物理设计元数据外置，精简账户与会话信息。原运行快照中的辅助脚本审计与公开文件级摘要分列。实测预处理与版图还原在临时副本中做过比对。私有留出集、许可受限原件、授权试卷、模型答卷及认证材料不分发。完整复验需具备相应本地材料。
+- 实测发生在发布前。离线重建结果不能代表重新测量模型能力。校验程序不会访问外部 API。
+
+---
+
 ## 3.0 · 闭卷与受限 Agent
 
 2026 年 12 月 30 日 · [Release v3.0.0](https://github.com/tohnee/XinBench/releases/tag/v3.0.0) · [Astra Max 实测报告](XinBench3/报告.md) · [逐条件账本](XinBench3/results/ledger.csv)
