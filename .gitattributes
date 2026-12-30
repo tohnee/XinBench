@@ -1,0 +1,9 @@
+# Freeze byte sequences, including mixed line endings in upstream records.
+* -text
+*.png binary
+*.tif binary
+*.fig binary
+*.gds binary
+*.zip binary
+*.gz binary
+*.so binary

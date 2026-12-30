@@ -1,0 +1,29 @@
+{
+  "id": "case_23013",
+  "prompt_sha256": "024624f89b19c6f1bc4026dc418ed607dc13e0649c5c55ca1df66fb3d94a8e47",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'functional'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "c28831af1b927438b502be947b06e692c909a8cec4305511ea63eedbedb70c7d",
+      "stage": "functional",
+      "detail": "Simulation failed (seed=101): FAIL_LMEM: idle SRAM A_MEN must be 8'h00, got 0xff\n[65] %Fatal: tb.sv:297: Assertion failed in tb.unnamedblk7.unnamedblk1_2: idle_men\n%Error: /private/tmp/tmp5hgf0q8x/solution/case_23013_grade_jzwyxdlf/tb.sv:297: Verilog $stop\nAborting...",
+      "mode": "starter",
+      "answer_sha256": "36bfb3ec988f5f945238c0e88d2c91fcb7802b424ffdb223132eced3c4072d7d",
+      "seconds": 108.607
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "987aa00e644d8b1b9f1bd8def1bda9d5c7ddefc8b409c8aa35dea70df4f2816a",
+      "stage": "timeout",
+      "detail": "Grader step timed out: Command '['<upstream>/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/private/tmp/tmpxv09swx4/solution/case_23013_grade_mcb6sw9n/pnr.tcl']' timed out after 600 seconds",
+      "mode": "oracle",
+      "answer_sha256": "67f60145043ce58fe900887141bc4b143db23861d8ddd1700de09c31fe26199b",
+      "seconds": 900.622
+    }
+  ],
+  "seconds": 1009.233
+}

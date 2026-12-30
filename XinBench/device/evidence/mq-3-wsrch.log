@@ -1,0 +1,57 @@
+exit_code=0
+MQSim started at Wed Dec 30 00:43:46 2026
+
+******************************
+Executing scenario 1 out of 1 .......
+Investigating input trace file: traces/wsrch-small.trace
+Trace file: traces/wsrch-small.trace seems healthy
+[>                   ]  0% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=>                  ]  5% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[==>                 ]  10% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[===>                ]  15% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[====>               ]  20% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=====>              ]  25% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[======>             ]  30% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=======>            ]  35% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[========>           ]  40% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=========>          ]  45% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[==========>         ]  50% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[===========>        ]  55% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[============>       ]  60% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=============>      ]  65% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[==============>     ]  70% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[===============>    ]  75% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[================>   ]  80% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[=================>  ]  85% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[==================> ]  90% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[===================>]  95% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+[====================]  100% progress in Host.IO_Flow.Trace.traces/wsrch-small.trace
+
+MQSim finished at Wed Dec 30 00:43:50 2026
+
+Total simulation time: 0:0:4
+
+Writing results to output file .......
+Flow Host.IO_Flow.Trace.traces/wsrch-small.trace - total requests generated: 24783 total requests serviced:24783
+                   - device response time: 188 (us) end-to-end request delay:188 (us)
+

@@ -1,0 +1,1099 @@
+{
+  "benchmark": "XinBench 1.0",
+  "protocol": {
+    "model": "gpt-6.3-astra",
+    "effort": "max",
+    "wall_seconds": 1800,
+    "max_total_tokens": 196608,
+    "max_output_tokens": 65536,
+    "turns": 1,
+    "tools": 0,
+    "fallback": false,
+    "retries": 0,
+    "token_cap_check": "post hoc"
+  },
+  "at": "2026-12-29T17:08:49.049000+00:00",
+  "validation": {
+    "positive": 53,
+    "negative": 1698
+  },
+  "groups": {
+    "original": {
+      "total": {
+        "n": 19,
+        "submitted": 19,
+        "receipts": 19,
+        "complete": 19,
+        "passed": 2,
+        "failed": 1,
+        "unknown": 16,
+        "judged": 3,
+        "observed": 0.6666666666666666,
+        "pass_at_1": null,
+        "bounds": [
+          0.10526315789473684,
+          0.9473684210526316
+        ]
+      },
+      "tier": {
+        "P0": {
+          "n": 19,
+          "submitted": 19,
+          "receipts": 19,
+          "complete": 19,
+          "passed": 2,
+          "failed": 1,
+          "unknown": 16,
+          "judged": 3,
+          "observed": 0.6666666666666666,
+          "pass_at_1": null,
+          "bounds": [
+            0.10526315789473684,
+            0.9473684210526316
+          ]
+        }
+      },
+      "kind": {
+        "原题": {
+          "n": 16,
+          "submitted": 16,
+          "receipts": 16,
+          "complete": 16,
+          "passed": 2,
+          "failed": 1,
+          "unknown": 13,
+          "judged": 3,
+          "observed": 0.6666666666666666,
+          "pass_at_1": null,
+          "bounds": [
+            0.125,
+            0.9375
+          ]
+        },
+        "原题转交": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 3,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "stage": {
+        "00-commercial": {
+          "n": 5,
+          "submitted": 5,
+          "receipts": 5,
+          "complete": 5,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 5,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        },
+        "00-layout": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 3,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        },
+        "00-qa": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "00-rtl": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 0,
+          "failed": 1,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 0.0,
+          "pass_at_1": 0.0,
+          "bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "00-sil": {
+          "n": 8,
+          "submitted": 8,
+          "receipts": 8,
+          "complete": 8,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 8,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "source": {
+        "CVDP v1.1.0": {
+          "n": 8,
+          "submitted": 8,
+          "receipts": 8,
+          "complete": 8,
+          "passed": 2,
+          "failed": 1,
+          "unknown": 5,
+          "judged": 3,
+          "observed": 0.6666666666666666,
+          "pass_at_1": null,
+          "bounds": [
+            0.25,
+            0.875
+          ]
+        },
+        "ICLayout-Bench": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 3,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        },
+        "SiliconBench v1.0": {
+          "n": 8,
+          "submitted": 8,
+          "receipts": 8,
+          "complete": 8,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 8,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "engineering": {
+      "total": {
+        "n": 47,
+        "submitted": 47,
+        "receipts": 47,
+        "complete": 46,
+        "passed": 46,
+        "failed": 0,
+        "unknown": 1,
+        "judged": 46,
+        "observed": 1.0,
+        "pass_at_1": null,
+        "bounds": [
+          0.9787234042553191,
+          1.0
+        ]
+      },
+      "tier": {
+        "P0": {
+          "n": 22,
+          "submitted": 22,
+          "receipts": 22,
+          "complete": 21,
+          "passed": 21,
+          "failed": 0,
+          "unknown": 1,
+          "judged": 21,
+          "observed": 1.0,
+          "pass_at_1": null,
+          "bounds": [
+            0.9545454545454546,
+            1.0
+          ]
+        },
+        "P1": {
+          "n": 25,
+          "submitted": 25,
+          "receipts": 25,
+          "complete": 25,
+          "passed": 25,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 25,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "kind": {
+        "仿真": {
+          "n": 17,
+          "submitted": 17,
+          "receipts": 17,
+          "complete": 16,
+          "passed": 16,
+          "failed": 0,
+          "unknown": 1,
+          "judged": 16,
+          "observed": 1.0,
+          "pass_at_1": null,
+          "bounds": [
+            0.9411764705882353,
+            1.0
+          ]
+        },
+        "历史": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "合成": {
+          "n": 16,
+          "submitted": 16,
+          "receipts": 16,
+          "complete": 16,
+          "passed": 16,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 16,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "实测": {
+          "n": 12,
+          "submitted": 12,
+          "receipts": 12,
+          "complete": 12,
+          "passed": 12,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 12,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stage": {
+        "01-core": {
+          "n": 10,
+          "submitted": 10,
+          "receipts": 10,
+          "complete": 9,
+          "passed": 9,
+          "failed": 0,
+          "unknown": 1,
+          "judged": 9,
+          "observed": 1.0,
+          "pass_at_1": null,
+          "bounds": [
+            0.9,
+            1.0
+          ]
+        },
+        "02-fab": {
+          "n": 6,
+          "submitted": 6,
+          "receipts": 6,
+          "complete": 6,
+          "passed": 6,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 6,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "03-device": {
+          "n": 6,
+          "submitted": 6,
+          "receipts": 6,
+          "complete": 6,
+          "passed": 6,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 6,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "04-device": {
+          "n": 8,
+          "submitted": 8,
+          "receipts": 8,
+          "complete": 8,
+          "passed": 8,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 8,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "04-loop": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "05-fab": {
+          "n": 10,
+          "submitted": 10,
+          "receipts": 10,
+          "complete": 10,
+          "passed": 10,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 10,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "05-ion": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "05-phm": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "source": {
+        "3D NAND 阵列": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "Alibaba FAST SSD": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "Calchas": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "DRAM SEM 缺陷复核": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "DRAMBench / ddr3": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "DRAMBench / ddr4": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 0,
+          "passed": 0,
+          "failed": 0,
+          "unknown": 1,
+          "judged": 0,
+          "observed": null,
+          "pass_at_1": null,
+          "bounds": [
+            0.0,
+            1.0
+          ]
+        },
+        "DRAMBench / hbm2": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "GAA SRAM 噪声裕量": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "HBM-Power": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "JWAC 2012": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "JWAC 主题改编": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "MQSim": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "OpenRAM": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "OpenYield": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "PHM 2016 CMP": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "PHM 2016 CMP 训练集第三方镜像": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "PHM 2018 Ion Mill 公开传感器片段": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "PHM 2018 离子铣削": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "SECOM": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "SMAT2022": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "autoMBIST": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "晶圆厂 AMR 物流": {
+          "n": 2,
+          "submitted": 2,
+          "receipts": 2,
+          "complete": 2,
+          "passed": 2,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 2,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "challenge": {
+      "total": {
+        "n": 6,
+        "submitted": 6,
+        "receipts": 6,
+        "complete": 6,
+        "passed": 6,
+        "failed": 0,
+        "unknown": 0,
+        "judged": 6,
+        "observed": 1.0,
+        "pass_at_1": 1.0,
+        "bounds": [
+          1.0,
+          1.0
+        ]
+      },
+      "tier": {
+        "P0": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "P1": {
+          "n": 3,
+          "submitted": 3,
+          "receipts": 3,
+          "complete": 3,
+          "passed": 3,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 3,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "kind": {
+        "合成": {
+          "n": 5,
+          "submitted": 5,
+          "receipts": 5,
+          "complete": 5,
+          "passed": 5,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 5,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "实测": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stage": {
+        "06-extra": {
+          "n": 6,
+          "submitted": 6,
+          "receipts": 6,
+          "complete": 6,
+          "passed": 6,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 6,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "source": {
+        "3D NAND 阈值校准": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "DRAM 调度": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "HBM-Power": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "SRAM 冗余修复": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "SSD 回收决策": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        },
+        "晶圆厂批调度": {
+          "n": 1,
+          "submitted": 1,
+          "receipts": 1,
+          "complete": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0,
+          "judged": 1,
+          "observed": 1.0,
+          "pass_at_1": 1.0,
+          "bounds": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "separate_native_layout": {
+    "subset_of": "original",
+    "n": 3,
+    "validated": 3,
+    "mean_quality": 77.85145232739934,
+    "per_case": {
+      "freepdk45.OpenRAM.cell_6t": {
+        "jobs": {
+          "artifact": "passed",
+          "drc": "passed",
+          "lvs": "passed",
+          "geometry": "passed",
+          "parasitics": "passed",
+          "nominal": "passed"
+        },
+        "score": 93.71018577527515,
+        "components": {
+          "G": 1.0,
+          "E": 0.893527689910222,
+          "Q": 0.9828009828009828
+        },
+        "area_um2": 0.559625,
+        "model": "native offline",
+        "local_passed": true
+      },
+      "freepdk45.OpenRAM.sense_amp": {
+        "jobs": {
+          "artifact": "passed",
+          "drc": "passed",
+          "lvs": "passed",
+          "geometry": "passed",
+          "parasitics": "passed",
+          "nominal": "passed"
+        },
+        "score": 56.52829546009547,
+        "components": {
+          "G": 1.0,
+          "E": 0.5111496949453125,
+          "Q": 1.0
+        },
+        "area_um2": 3.72,
+        "model": "native offline",
+        "local_passed": true
+      },
+      "freepdk45.OpenRAM.write_driver": {
+        "jobs": {
+          "artifact": "passed",
+          "drc": "passed",
+          "lvs": "passed",
+          "geometry": "passed",
+          "parasitics": "passed",
+          "nominal": "passed"
+        },
+        "score": 83.31587574682744,
+        "components": {
+          "G": 1.0,
+          "E": 0.7959938357320742,
+          "Q": 1.0
+        },
+        "area_um2": 1.798,
+        "model": "native offline",
+        "local_passed": true
+      }
+    }
+  },
+  "accounting": {
+    "input_tokens": 1480748,
+    "output_tokens": 544002,
+    "reasoning_tokens": 468372,
+    "usage_records": 71
+  }
+}

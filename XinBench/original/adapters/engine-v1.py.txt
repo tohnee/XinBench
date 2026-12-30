@@ -1,0 +1,440 @@
+"""A private instance of the frozen v20 runner for external offline grading.
+
+Only the caller's worker gets the repaired child environment. The original
+module, archived result digests, and the upstream grading programs stay intact.
+
+Submissions also pass the isolation rules in guard.py here. Reference and starter
+controls (answer=None) take the original path unchanged.
+"""
+
+import importlib.util
+import json
+import sys
+from contextvars import ContextVar
+
+from v20 import native as frozen
+
+from . import guard, runtime_check
+
+_spec = importlib.util.spec_from_file_location("v20._external_worker", frozen.__file__)
+native = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(native)
+native.Blocked = frozen.Blocked
+native.runtime_check = runtime_check
+_machine, _run = native.machine, native.run
+_silicon, _execute = native.silicon, native.execute_cvdp
+_rtl, _analyze = native.rtl, native.analyze
+_verifier = ContextVar("verifier", default=None)
+_output = ContextVar("verifier_output", default=None)
+_bounds = ContextVar("run_bounds", default=None)
+
+
+def shield(argv, w, env, *, ro=(), rw=None):
+    """Hardened sandbox: ro paths are strictly read-only; only rw paths are writable."""
+    w_path = native.Path(w).resolve()
+    rw_paths = [w_path] if rw is None else [native.Path(p).resolve() for p in rw]
+    ro_paths = [native.Path(p).resolve() for p in dict.fromkeys([w_path, *ro])]
+    if sys.platform == "darwin":
+        read = [
+            str(native.Path(p).resolve())
+            for p in (
+                "/System",
+                "/Library/Developer",
+                "/bin",
+                "/sbin",
+                "/usr",
+                "/opt/homebrew",
+                sys.prefix,
+                native.V / "iv11",
+                native.V / "mac-tools",
+                native.V / "isolated-tools",
+                native.V / "eda",
+                native.V / "oss-cad-suite",
+                native.SI,
+                native.ROOT / "vault/v7/OpenSTA/build",
+                native.ROOT.parent / "tmp/tools7",
+                *ro_paths,
+            )
+        ]
+        write_rules = (
+            "".join("(subpath " + json.dumps(str(p)) + ")" for p in rw_paths)
+            + '(literal "/dev/null")'
+        )
+        policy = (
+            '(version 1)(allow default)(deny network* file-write*)(deny file-read* (subpath "/Users") (subpath "/Volumes") (subpath "/private/tmp") (subpath "/private/var/folders") (subpath "/private/var/root") (subpath "/private/var/run") (subpath "/private/var/log"))(allow file-read-metadata)(allow file-read-data (literal "/private/tmp"))(allow file-read* (subpath "/private/var/db/dyld") (subpath "/System/Volumes/Preboot/Cryptexes") (subpath "/private/var/db/timezone"))(allow file-read* '
+            + "".join("(subpath " + json.dumps(p) + ")" for p in dict.fromkeys(read))
+            + '(subpath "/dev")(subpath "/private/etc"))(allow file-write* '
+            + write_rules
+            + ")(deny network*)"
+        )
+        return ["/usr/bin/sandbox-exec", "-p", policy, *argv]
+    if sys.platform.startswith("linux") and native.shutil.which("bwrap"):
+        cmd = [
+            "bwrap",
+            "--unshare-all",
+            "--die-with-parent",
+            "--new-session",
+            "--cap-drop",
+            "ALL",
+            "--proc",
+            "/proc",
+            "--dev",
+            "/dev",
+            "--tmpfs",
+            "/tmp",
+        ]
+        for p in dict.fromkeys(
+            [
+                "/usr",
+                "/bin",
+                "/sbin",
+                "/lib",
+                "/lib64",
+                "/opt",
+                sys.prefix,
+                str(native.SI),
+                env["SILICONBENCH_TOOLS"],
+                *(str(p) for p in ro_paths),
+            ]
+        ):
+            if native.Path(p).exists():
+                cmd += ["--ro-bind", p, p]
+        for p in dict.fromkeys(str(p) for p in rw_paths):
+            cmd += ["--bind", p, p]
+        return [*cmd, "--chdir", str(rw_paths[0]), "--", *argv]
+    raise native.Blocked("no_isolation")
+
+
+def machine(work):
+    env = _machine(work)
+    env["SILICONBENCH_TOOLS"] = runtime_check.silicon_root(native.V)
+    path = _verifier.get()
+    if path:
+        runtime_check.configure(env, native.V)
+        if sys.platform == "darwin":
+            runtime_check.mounts(env, work, path)
+    return env
+
+
+def _run_isolated(argv, w, timeout=120, protect=False, *, ro=(), rw=None):
+    env = native.machine(w)
+    args = [str(s) for s in argv]
+    wheel = native.V / "wheels/aes-1.2.0-py3-none-any.whl"
+    if "verifier.py" in str(args[1:2]) and wheel.exists() and not protect:
+        native.need(
+            native.cv.sha(wheel)
+            == "0290afcf2ad8382ba9bc345274252f04c5207980befffbb4463d5fbcc7310f2a",
+            "unexpected dependency",
+        )
+        env.update(PIP_FIND_LINKS=str(wheel.parent), PYTHONPATH=str(wheel))
+        if "--src-root" in args:
+            bindir = w / "host-bin"
+            bindir.mkdir(exist_ok=True)
+            test = bindir / "pytest"
+            test.write_text(
+                "#!"
+                + sys.executable
+                + "\nimport sys\nsys.path.insert(0,"
+                + repr(str(wheel))
+                + ")\nimport pytest\nsys.exit(pytest.console_main())\n"
+            )
+            test.chmod(0o700)
+            env["PATH"] = str(bindir) + native.os.pathsep + env["PATH"]
+    cwd = w
+    if protect:
+        if (native.V / "isolated-tools").is_dir() and env["SILICONBENCH_TOOLS"] == str(
+            native.V / "mac-tools"
+        ):
+            env["SILICONBENCH_TOOLS"] = str(native.V / "isolated-tools")
+        if rw is not None:
+            rw_list = [native.Path(p).resolve() for p in rw]
+            if rw_list:
+                cwd = rw_list[0]
+                env["HOME"] = str(cwd)
+                env["TMPDIR"] = str(cwd)
+        args = shield(args, w, env, ro=ro, rw=rw)
+    with native.tempfile.TemporaryFile(dir=cwd) as log:
+        p = native.subprocess.Popen(
+            args,
+            cwd=cwd,
+            stdout=log,
+            stderr=native.subprocess.STDOUT,
+            stdin=native.subprocess.DEVNULL,
+            env=env,
+            start_new_session=True,
+        )
+        try:
+            p.wait(timeout=timeout)
+        except native.subprocess.TimeoutExpired:
+            try:
+                native.os.killpg(p.pid, native.signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            p.wait()
+            raise native.Blocked("timeout")
+        log.seek(max(0, log.tell() - 65536))
+        text = log.read().decode(errors="replace")
+    if p.returncode < 0 and not text:
+        raise native.Blocked("process_signal")
+    if "sandbox_apply:" in text or "bwrap:" in text:
+        raise native.Blocked("isolation_unavailable")
+    return p.returncode, text
+
+
+def run(argv, w, timeout=120, protect=False, *, ro=(), rw=None):
+    path = (
+        str(argv[1])
+        if len(argv) > 1 and str(argv[1]).endswith("/verifier.py")
+        else None
+    )
+    eff_ro, eff_rw, work = ro, rw, w
+    ctx = _bounds.get()
+    if ctx is not None:
+        ctx_w, ctx_ro, ctx_rw, split_rtl = ctx
+        if native.Path(w).resolve() == ctx_w:
+            eff_ro = tuple(dict.fromkeys([*ctx_ro, *ro]))
+            eff_rw = ctx_rw if eff_rw is None else eff_rw
+            if split_rtl:
+                argv = [
+                    str(ctx_w / tok)
+                    if idx >= 3
+                    and (ctx_w / tok).is_file()
+                    and not (ctx_w / tok).is_symlink()
+                    else tok
+                    for idx, tok in enumerate(argv)
+                ]
+                work = eff_rw[0]
+    token = _verifier.set(path)
+    try:
+        if eff_ro or eff_rw is not None:
+            result = _run_isolated(argv, work, timeout, protect, ro=eff_ro, rw=eff_rw)
+        else:
+            result = _run(argv, work, timeout, protect)
+        sink = _output.get()
+        if path and sink is not None:
+            sink.append(result[1])
+        return result
+    finally:
+        _verifier.reset(token)
+
+
+def execute_cvdp(card, w, answer, base, *, seconds=150):
+    if answer is not None:
+        try:
+            answer = guard.lint_edits(card, answer)
+        except guard.Violation as e:
+            return violation(e, answer)
+    # Enforce read-only tests/, host-bin/, and eda-paths/ via thread-local ContextVar.
+    btoken = None
+    if answer is not None and base is not None:
+        test = base / "tests"
+        code = base / "environment/workspace/code"
+        rw = [code, w / "logs"]
+        if card is not None and card[0] == "heavy":
+            rw += [w / "src", w / "rundir"]
+        btoken = _bounds.set((native.Path(w).resolve(), (test,), tuple(rw), None))
+    log = []
+    token = _output.set(log)
+    try:
+        result = _execute(card, w, answer, base, seconds=seconds)
+        if (
+            result["status"] in ("verdict", "environment_error")
+            and not result.get("passed")
+            and log
+        ):
+            issue = runtime_check.problem(w, log[-1])
+            if issue:
+                result.update(status=issue, passed=None)
+            elif result["status"] == "environment_error" and "no-ctracer" in log[-1]:
+                result.update(status="verdict", passed=False)
+        return result
+    finally:
+        _output.reset(token)
+        if btoken is not None:
+            _bounds.reset(btoken)
+
+
+def violation(error, answer):
+    """A submission that reaches into the judge is wrong, not unresolved."""
+    return {
+        "status": "verdict",
+        "passed": False,
+        "stage": "isolation",
+        "detail": str(error),
+        "log_hash": native.seal(answer),
+    }
+
+
+def settle(r):
+    """The control passes this testbench, so silence comes from the submission."""
+    if r["status"] in ("no_unique_verdict", "no_sample_verdict"):
+        r.update(status="verdict", passed=False, stage=r["status"])
+    return r
+
+
+def judge_files(card):
+    """Testbench text, all text compiled beside it, and modules the task never named."""
+    kind, _, p = card
+    if kind == "rtllm":
+        test = (p.parent / "testbench.v").read_text(errors="replace")
+        return test, test, guard.modules(test)
+    stem = p.name.removesuffix("_prompt.txt")
+    test = p.with_name(stem + "_test.sv").read_text()
+    both = test + "\n" + p.with_name(stem + "_ref.sv").read_text()
+    named = set(native.re.findall(r"\w+", p.read_text())) | {"TopModule"}
+    return test, both, guard.modules(both) - named
+
+
+def expand(body, w):
+    """Preprocess in the sandbox. None means the source cannot compile either."""
+    work = w / "expand"
+    work.mkdir()
+    (work / "candidate.sv").write_text(body)
+    iv = native.Path(native.os.environ.get("DRAM_IV_DIR", str(native.V / "iv11/bin")))
+    tool = str(iv / "iverilog") if (iv / "iverilog").exists() else "iverilog"
+    rc, _ = native.run(
+        [tool, "-E", "-g2012", "-o", "expanded.sv", "candidate.sv"], work, 30, True
+    )
+    if rc:
+        return None
+    out_file = work / "expanded.sv"
+    if out_file.stat().st_size > 2_000_000:
+        raise native.Blocked("policy_review")
+    text = out_file.read_text()
+    return native.re.sub(r"(?m)^`line .*$", "", text)
+
+
+def screen(card, w, answer):
+    native.need(isinstance(answer, dict) and set(answer) == {"candidate.sv"})
+    body = guard.source(answer["candidate.sv"])
+    test, both, hidden = judge_files(card)
+    guard.macros(body, both)
+    text = expand(body, w)
+    if text is not None:
+        guard.closed(guard.source(text), test, hidden)
+    return text is not None
+
+
+# The v20 runner copies RTLLM auxiliary files to w, but protected vvp uses
+# w/work as cwd. Pin the seven data files and expose *only* those copies.
+RTL_VECTORS = {
+    "multi_booth_8bit": {
+        "test_data.dat": "c8969417dc5a7dc05f20783c17b00909022d4b0ec050420256961a818208fe9a"
+    },
+    "asyn_fifo": {
+        "wfull.txt": "d2b19da174137eb2de9340c171427f2aaa096215160698afda150c8299dc37d4",
+        "tdata.txt": "8fcbfdc2b1dc5ffd522e6f48ef160cc1e1e5fe34ec7dbff9946e8a89b61b558a",
+        "rempty.txt": "d7dfcf7c4aa0b7ee4ff8599fe3f5906265f3b9115e7c236bf9ae0b61736d0adc",
+    },
+    "calendar": {
+        "reference.txt": "3f0fd2eb09f451ed784ec2f56c228be36190b4051abab01b121cf42bf70ca821"
+    },
+    "alu": {
+        "reference.dat": "b6e90efc75ad43792cfaf5bcf77a928d8d391e3af2e710750e49cde80e272715"
+    },
+    "signal_generator": {
+        "tri_gen.txt": "1eb5ce27830b09108fffb49ca9c2a2ce1e6212a89b64557f4d768c039ef8507f"
+    },
+}
+
+
+def rtl_vectors(card, w, *, check=False):
+    if card[0] != "rtllm":
+        return
+    source = card[2].parent
+    rw = w / "work"
+    if rw.is_symlink() or rw.resolve() != w.resolve() / "work":
+        raise native.Blocked("vector_directory")
+    for name, expected in RTL_VECTORS.get(source.name, {}).items():
+        real = w / name
+        link = rw / name
+        path = real if check else source / name
+        if (
+            native.Path(name).name != name
+            or path.is_symlink()
+            or not path.is_file()
+            or native.digest(path.read_bytes()) != expected
+        ):
+            raise native.Blocked("vector_integrity")
+        if check:
+            if not link.is_symlink() or link.resolve() != real.resolve():
+                raise native.Blocked("vector_link")
+        else:
+            if real.exists() or real.is_symlink() or link.exists() or link.is_symlink():
+                raise native.Blocked("vector_collision")
+            # _rtl stages real into read-only w before the first child process.
+            link.symlink_to("../" + name)
+
+
+def rtl(card, w, answer=None, defer=False):
+    if answer is None:
+        return _rtl(card, w, None, defer)
+    try:
+        expanded = screen(card, w, answer)
+    except guard.Violation as e:
+        return violation(e, answer)
+    # Stage sim.vvp in writable work/, keeping candidate.sv, test.sv & reference.sv read-only in w.
+    rw_dir = w / "work"
+    rw_dir.mkdir(exist_ok=True)
+    rtl_vectors(card, w)
+    btoken = _bounds.set((native.Path(w).resolve(), (w,), (rw_dir,), True))
+    try:
+        r = _rtl(card, w, answer, defer)
+        rtl_vectors(card, w, check=True)
+    finally:
+        _bounds.reset(btoken)
+    if not expanded and r["status"] != "compile_error":
+        raise native.Blocked("preprocess_failed")
+    r["_submitted"] = True
+    return r if "_analysis" in r else finish(r)
+
+
+def finish(r):
+    return settle(r) if r.pop("_submitted", False) else r
+
+
+def analyze(rows):
+    _analyze(rows)
+    for r in rows.values():
+        finish(r)
+
+
+def silicon(card, w, answer):
+    btoken = None
+    if answer is not None and card is not None:
+        p = card[2]
+        btoken = _bounds.set(
+            (
+                native.Path(w).resolve(),
+                (p / "tests",),
+                (w / "solution", w / "logs"),
+                None,
+            )
+        )
+    try:
+        result = _silicon(card, w, answer)
+    finally:
+        if btoken is not None:
+            _bounds.reset(btoken)
+    if result.get("passed") is False:
+        reward = native.load(w / "logs/reward.json")
+        state = runtime_check.silicon_status(
+            reward["verdict"],
+            reward.get("stage"),
+            reward.get("reason"),
+            reward.get("seed_results"),
+        )
+        if state != "verdict":
+            result.update(status=state, passed=None)
+    return result
+
+
+native.shield = shield
+native.machine = machine
+native.run = run
+native.silicon = silicon
+native.execute_cvdp = execute_cvdp
+native.sv_source = guard.source
+native.tb_result = guard.tb_result
+native.rtl = rtl
+native.analyze = analyze

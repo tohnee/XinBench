@@ -1,0 +1,27 @@
+* NGSPICE file created from sense_amp.ext - technology: freepdk45
+
+.subckt sense_amp LBPORT_002cef152e44ea2c_0 LBPORT_002cef152e44ea2c_1 LBPORT_002cef152e44ea2c_2
++ LBPORT_002cef152e44ea2c_3 LBPORT_002cef152e44ea2c_4 LBPORT_002cef152e44ea2c_5
+M1000 a_294_88# a_121_12# LBPORT_002cef152e44ea2c_4 LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.18u l=50n
++  ad=19.8f pd=0.58u as=19.8f ps=0.58u
+M1001 a_78_180# LBPORT_002cef152e44ea2c_3 LBPORT_002cef152e44ea2c_1 LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.72u l=50n
++  ad=64.8f pd=0.935u as=79.2f ps=1.66u
+M1002 a_57_24# a_121_12# a_78_180# LBPORT_002cef152e44ea2c_5 NMOS_VTG w=0.27u l=50n
++  ad=20.25f pd=0.42u as=35.1f ps=0.8u
+M1003 LBPORT_002cef152e44ea2c_4 a_121_12# a_78_180# LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.54u l=50n
++  ad=40.5f pd=0.69u as=64.8f ps=0.935u
+M1004 a_121_12# a_78_180# LBPORT_002cef152e44ea2c_4 LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.54u l=50n
++  ad=64.8f pd=0.935u as=40.5f ps=0.69u
+M1005 a_294_88# a_121_12# LBPORT_002cef152e44ea2c_5 LBPORT_002cef152e44ea2c_5 NMOS_VTG w=90n l=50n
++  ad=9.9f pd=0.4u as=9.9f ps=0.4u
+M1006 LBPORT_002cef152e44ea2c_2 a_294_88# LBPORT_002cef152e44ea2c_4 LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.54u l=50n
++  ad=59.39999f pd=1.3u as=59.39999f ps=1.3u
+M1007 LBPORT_002cef152e44ea2c_2 a_294_88# LBPORT_002cef152e44ea2c_5 LBPORT_002cef152e44ea2c_5 NMOS_VTG w=0.27u l=50n
++  ad=29.7f pd=0.76u as=29.7f ps=0.76u
+M1008 LBPORT_002cef152e44ea2c_0 LBPORT_002cef152e44ea2c_3 a_121_12# LBPORT_002cef152e44ea2c_4 PMOS_VTG w=0.72u l=50n
++  ad=79.2f pd=1.66u as=64.8f ps=0.935u
+M1009 a_57_24# LBPORT_002cef152e44ea2c_3 LBPORT_002cef152e44ea2c_5 LBPORT_002cef152e44ea2c_5 NMOS_VTG w=0.27u l=50n
++  ad=29.7f pd=0.76u as=29.7f ps=0.76u
+M1010 a_121_12# a_78_180# a_57_24# LBPORT_002cef152e44ea2c_5 NMOS_VTG w=0.27u l=50n
++  ad=35.1f pd=0.8u as=20.25f ps=0.42u
+.ends

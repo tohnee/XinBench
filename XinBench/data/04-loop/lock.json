@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-29T16:45:40.703612+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "04-loop",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "9e9c7a1d16d6dd86242a521e348bcf9cf9c5235702f4092642e23e8f7e8420a0",
+    "private": "fa73e6db4db9c81a2945f29a6a52a92e891fecf24daa90b0da1a263b8d615dd9",
+    "ids": [
+      "DEV-OR-03",
+      "DEV-OY-03",
+      "DEV-MQ-03"
+    ]
+  },
+  "digest": "ebbec81e89e4261c55691fd4534b09ca535595c76c562b69d44e1bc4ad4f4a17"
+}

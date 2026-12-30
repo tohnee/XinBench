@@ -1,0 +1,226 @@
+"""Offline host runtime guard for the original graders. Never rewrite submissions or tests."""
+
+import hashlib
+import os
+import re
+from contextvars import ContextVar
+from functools import lru_cache
+from pathlib import Path
+
+AES = "0290afcf2ad8382ba9bc345274252f04c5207980befffbb4463d5fbcc7310f2a"
+MISSING = re.compile(
+    r"(?im)(?:ModuleNotFoundError:|No module named ['\"]|Permission denied|"
+    r"Operation not permitted|cannot import name|INTERNALERROR|unrecognized arguments:|"
+    r"No matching distribution found for |coverage module is not available|"
+    r"(?:^|\s)(?:verilator|iverilog|vvp|yosys|pytest|pip|python3): (?:command )?not found|"
+    r"verilator executable not found|"
+    r"\b(?:iverilog|ivl|vvp|verilator|yosys)\b[^\n]{0,8192}?"
+    r"(?:non-zero exit status 139|Segmentation fault|SIGSEGV)|"
+    r"\bSegmentation fault[^\n]+/(?:ivl|vvp|verilator_bin)\b)"
+)
+MOUNT = re.compile(
+    r"(?im)(?:/(?:tests/src|code/(?:rtl|vmodel|src|external))/[^\n]{1,400}"
+    r"(?:No such file or directory|not found)|"
+    r"(?:Cannot find file containing|Unable to open|Include file|No such file or directory:)[^\n]{0,40}"
+    r"/(?:tests/src|code/(?:rtl|vmodel|src|external))/)"
+)
+# Candidate-writable logs (build/sim/lint_results.log) must not be allowed to
+# erase a legitimate FAIL via candidate-triggerable strings like Permission denied
+# or /code/... No such file or directory. Only unforgeable host/tool/mount errors
+# qualify when scanning candidate-writable logs.
+LOG_INFRA = re.compile(
+    r"(?im)(?:ModuleNotFoundError:|No module named ['\"]|cannot import name|"
+    r"INTERNALERROR|unrecognized arguments:|No matching distribution found for |"
+    r"coverage module is not available|"
+    r"(?:^|\s)(?:verilator|iverilog|vvp|yosys|pytest|pip|python3): (?:command )?not found|"
+    r"verilator executable not found|"
+    r"\b(?:iverilog|ivl|vvp|verilator|yosys)\b[^\n]{0,8192}?"
+    r"(?:non-zero exit status 139|Segmentation fault|SIGSEGV)|"
+    r"\bSegmentation fault[^\n]+/(?:ivl|vvp|verilator_bin)\b)"
+)
+LOG_MOUNT = re.compile(
+    r"(?im)(?:/tests/src/[^\n]{1,400}(?:No such file or directory|not found)|"
+    r"(?:Cannot find file containing|Unable to open|Include file|No such file or directory:)[^\n]{0,40}/tests/src/)"
+)
+
+
+@lru_cache(maxsize=8)
+def _verified(path, size, mtime_ns):
+    return size < 1024 * 1024 and hashlib.sha256(path.read_bytes()).hexdigest() == AES
+
+
+def configure(env, vault):
+    """Only affect the verifier child. Use the pinned local tool and wheel even in the sandbox."""
+    root = vault / "isolated-tools"
+    bin_dir = root / "verilator-v5.038/bin"
+    if all(
+        os.access(bin_dir / name, os.X_OK) for name in ("verilator", "verilator_bin")
+    ):
+        dirs = [t for t in env["PATH"].split(os.pathsep) if t != str(bin_dir)]
+        env["PATH"] = os.pathsep.join([str(bin_dir), *dirs])
+    wheel = root / "external-run-bin/aes-1.2.0-py3-none-any.whl"
+    if wheel.is_file() and not wheel.is_symlink():
+        st = wheel.stat()
+        if _verified(wheel, st.st_size, st.st_mtime_ns):
+            env["PIP_FIND_LINKS"] = str(wheel.parent)
+    # pip implements --no-warn-conflicts with store_false. Do not scan unrelated
+    # global .pth files in the read-restricted grader sandbox.
+    env.update(
+        PIP_NO_INDEX="1", PIP_DISABLE_PIP_VERSION_CHECK="1", PIP_NO_WARN_CONFLICTS="0"
+    )
+
+
+def _logs(root):
+    # The upstream wrapper redirects stderr, and may return reward=0 without a clue.
+    # No unbounded reads, symlinks or named pipes from an untrusted workspace.
+    for path in root.rglob("*.log"):
+        if path.name not in {"lint_results.log", "build.log", "sim.log"}:
+            continue
+        if (
+            path.is_symlink()
+            or not path.is_file()
+            or not path.resolve().is_relative_to(root)
+        ):
+            continue
+        with path.open("rb") as src:
+            data = src.read(65536)
+            if len(data) == 65536:
+                src.seek(max(65536, path.stat().st_size - 65536))
+                data += b"\n" + src.read(65536)
+            yield data.decode(errors="replace")
+
+
+def problem(root, tail):
+    if tail:
+        if MOUNT.search(tail):
+            return "native_compose_required"
+        cleaned = re.sub(
+            r"(?im)^.*CoverageWarning: Couldn.t import C tracer: No module named .coverage.tracer. \(no-ctracer\).*$",
+            "",
+            tail,
+        )
+        if MISSING.search(cleaned):
+            return "environment_error"
+    for text in _logs(root.resolve()):
+        if LOG_MOUNT.search(text):
+            return "native_compose_required"
+        cleaned = re.sub(
+            r"(?im)^.*CoverageWarning: Couldn.t import C tracer: No module named .coverage.tracer. \(no-ctracer\).*$",
+            "",
+            text,
+        )
+        if LOG_INFRA.search(cleaned):
+            return "environment_error"
+    return None
+
+
+def silicon_status(verdict, stage, reason="", seeds=(), *, require_seed=False, tail=""):
+    """Keep grader failures separate from an explicit, possibly early, seed failure.
+
+    The upstream wrapper can return rc=0 and FAIL with stage=all when a worker
+    times out *after* one or more successful seeds. Pre-seed policy rejection
+    is a valid verdict. Caller-supplied legacy stage-only checks stay supported.
+    """
+    if verdict == "FAIL":
+        if stage == "timeout" or re.search(
+            r"(?m)^(?:subprocess\.)?TimeoutExpired: Command .+ timed out after \d+(?:\.\d+)? seconds\b",
+            tail,
+        ):
+            return "timeout"
+        details = [str(reason)]
+        if seeds is not None and not isinstance(seeds, (list, tuple)):
+            return "incomplete_seeds"
+        for seed in seeds or ():
+            if isinstance(seed, dict) and seed.get("verdict") == "FAIL":
+                if seed.get("stage") == "timeout":
+                    return "timeout"
+                if seed.get("stage") in {
+                    "environment",
+                    "grader_error",
+                    "grader_exception",
+                }:
+                    return "environment_error"
+                details.extend(str(seed.get(k, "")) for k in ("reason", "detail"))
+        for detail in details:
+            if re.search(r"(?im)^(?:grader )?tool execution timed out\b", detail):
+                return "timeout"
+            if re.search(
+                r"(?im)^(?:Icarus (?:RTL simulation|compile)|Gate-level (?:compile|Zero-X parity simulation)|Verilator|Yosys|OpenROAD)\b[^\n]*failed",
+                detail,
+            ) and re.search(r"(?m)^TIMEOUT after [0-9]+s[ \t\r]*\s*\Z", detail):
+                return "timeout"
+        if stage in {"environment", "grader_error", "grader_exception"}:
+            return "environment_error"
+        if stage in {"all", "done", "unknown", "error"}:
+            return "incomplete_seeds"
+        if seeds:
+            # The script breaks on the first failing seed. All earlier
+            # reports must be successful and the terminal failure explicit.
+            if not all(
+                isinstance(seed, dict) and seed.get("verdict") == expected
+                for seed, expected in zip(
+                    seeds, ["PASS"] * (len(seeds) - 1) + ["FAIL"], strict=True
+                )
+            ):
+                return "incomplete_seeds"
+        elif require_seed and stage != "policy":
+            return "incomplete_seeds"
+    return "verdict"
+
+
+def mounts(env, work, verifier):
+    """Translate existing input paths at the tool boundary only, never touch RTL or checks."""
+    import shlex
+    import shutil
+
+    base = Path(verifier).resolve().parent
+    src = base / "src"
+    if not src.is_dir() or not src.resolve().is_relative_to(work.resolve()):
+        return
+    bin_dir = work / "eda-paths"
+    bin_dir.mkdir(mode=0o700, exist_ok=True)
+    for tool in ("verilator", "iverilog"):
+        exe = shutil.which(tool, path=env["PATH"])
+        if not exe:
+            continue
+        # Never use eval. Paths not in the read-only test input are forwarded unchanged.
+        program = (
+            "#!/bin/bash\nset -eu\nsrc=" + shlex.quote(str(src)) + "\n"
+            'argv=()\nfor arg in "$@"; do\n'
+            '  if [[ "$arg" == /tests/src/* && "$arg" != */../* ]]; then\n'
+            '    real="$src/${arg#/tests/src/}"\n'
+            '    if [[ -f "$real" && ! -L "$real" ]]; then arg="$real"; fi\n'
+            '  fi\n  argv+=("$arg")\ndone\nexec ' + shlex.quote(exe) + ' "${argv[@]}"\n'
+        )
+        dest = bin_dir / tool
+        dest.write_text(program)
+        dest.chmod(0o700)
+    env["PATH"] = str(bin_dir) + os.pathsep + env["PATH"]
+
+
+_local_tools = ContextVar("siliconbench_tool_root", default=None)
+
+
+def with_tools(root, fn, *args, **kwargs):
+    """Set inside the worker. A temporary driver must never become process-wide."""
+    token = _local_tools.set(str(root))
+    try:
+        return fn(*args, **kwargs)
+    finally:
+        _local_tools.reset(token)
+
+
+def silicon_root(vault):
+    override = _local_tools.get()
+    if override is not None:
+        return override
+    base = os.environ.get("SILICONBENCH_TOOLS")
+    if base and Path(base).is_dir():
+        return base
+    stable = vault / "isolated-tools/external-abc"
+    if all(
+        os.access(stable / t, os.X_OK)
+        for t in ("iverilog-v13/bin/iverilog", "oss-cad-suite/bin/yosys")
+    ):
+        return str(stable)
+    return str(vault / "mac-tools")

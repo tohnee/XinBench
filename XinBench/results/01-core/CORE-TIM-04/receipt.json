@@ -1,0 +1,27 @@
+{
+  "stdout_digest": "46bc89dabe9ce0f0272b0ef8fdad70547946360b8678a814d3c024f32e44e6f2",
+  "stderr_digest": "05684e72e797d7804a1b8acab972e9b4115fb2b3db9463941fcb2001db30fade",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "item.completed",
+    "turn.started",
+    "item.completed",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "error",
+    "reasoning",
+    "agent_message"
+  ],
+  "tool_events": 1,
+  "status": "protocol_error",
+  "id": "CORE-TIM-04",
+  "ticket": "2395315c1d2f38620d42e704a51e956cb11ea73215965e1bf38c7f2721f212c9",
+  "end": "2026-12-29T16:46:19.648423+00:00",
+  "seconds": 75.741,
+  "receipt_sha256": "aee45312c1fec9f67e55eb62fda49c9f0b244e24351b0e1ca3044b5f5f8a58cd"
+}

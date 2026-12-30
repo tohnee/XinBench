@@ -1,0 +1,46 @@
+{
+  "6t": {
+    "url": "https://raw.githubusercontent.com/ShenShan123/OpenYield/05f34cdb6840a72201be6339323ebac77c876b2d/size_optimization/openyield_v2/datasets/train_6t.csv",
+    "sha256": "9112ac1c96e457dd2c3e2bd5e15132e4970dcf54df689a666cbbd3fc5f0b042b"
+  },
+  "10t": {
+    "url": "https://raw.githubusercontent.com/ShenShan123/OpenYield/05f34cdb6840a72201be6339323ebac77c876b2d/size_optimization/openyield_v2/datasets/train_10t.csv",
+    "sha256": "e20d7806062969cb0623964bab082631e8f73a1d7e41b9d7a690fd5186194b8b"
+  },
+  "ground_truth_random": {
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/HBM-Power/4642c61f856cbd9d5d3f37d56214e5dbfa663703/data/ground_truth_random.csv",
+    "sha256": "3c1444634dbdbc9a4596c7ab05cc5d9049bacf27e9161912bdf079de4f134632"
+  },
+  "cal": {
+    "url": "https://raw.githubusercontent.com/wrl297/Calchas/9d3955cf0a1687731f35baa8e38aa7bc25108773/Data/raw_data/dataset(opensource).csv",
+    "sha256": "088c3ca6b54b9757f16500646060711f6b60716dc29932d182c12571d0556af1"
+  },
+  "fail": {
+    "url": "https://raw.githubusercontent.com/alibaba-edu/dcbrain/07314287ca0858b9a7d8dba951c96394487e2be2/ssd_open_data/ssd_failure_tag.csv.zip",
+    "sha256": "fdafbc51e08c67aeb3b077363efdaa417fa017adad877ef8029fb683ad4b3264"
+  },
+  "lib": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/compiler/tests/golden/sram_2_16_1_freepdk45_TT_1p0V_25C.lib",
+    "sha256": "c009a674063738d3ab7a96bf9bd2b9e30819306e66ba3ae738b22fb291198361"
+  },
+  "tr": {
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/MQSim/51f0f2d3fed92d88ef4a0fa61a38024b07bf9d16/traces/tpcc-small.trace",
+    "sha256": "404dd97c3fd4bf605c23abb1f57823226d31da9ed5caeb37b01236496a81fa56"
+  },
+  "cfg": {
+    "url": "https://raw.githubusercontent.com/CMU-SAFARI/MQSim/51f0f2d3fed92d88ef4a0fa61a38024b07bf9d16/ssdconfig.xml",
+    "sha256": "78a57737f6a388461b37dda07c795ee70c7319ae2741aecc2391b77167cf3618"
+  },
+  "march": {
+    "url": "https://raw.githubusercontent.com/ranaumarnadeem/autoMBIST/4aa04267b894d54b10ba1c13a2f71c8726257e30/src/autombist/algos/march_c.alg",
+    "sha256": "a70c346932256f17f2e465db8f5f7c6de22451b5d619b18d881e1da94ba2b3c4"
+  },
+  "bira": {
+    "url": "https://raw.githubusercontent.com/ranaumarnadeem/autoMBIST/4aa04267b894d54b10ba1c13a2f71c8726257e30/src/autombist/repair/bira.py",
+    "sha256": "f558b58f5200d9e6868010f4e11536f61814f55913016c9102ac9ce9294faab6"
+  },
+  "btypes": {
+    "url": "https://raw.githubusercontent.com/ranaumarnadeem/autoMBIST/4aa04267b894d54b10ba1c13a2f71c8726257e30/src/autombist/repair/types.py",
+    "sha256": "93660ee07b8fe08b008f4d96ae94b986e0d273250a90cd114d6d8a8d22e7bbad"
+  }
+}

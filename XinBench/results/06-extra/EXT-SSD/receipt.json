@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "d1184c42513d9214e1b80929ffa4fb7bce584a04d9122c03baad18362d732324",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16874,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 364,
+    "reasoning_output_tokens": 340
+  },
+  "answer": "[98,20,6,72632,6,4,0,5]",
+  "answer_sha256": "4d96642bb40cd30c1e6cf185ae33ffaa7b6e0e4735699081abf58aba329b3ab1",
+  "id": "EXT-SSD",
+  "ticket": "51f2fcc543f32c2024d2e18e80aea6c3ede620ca8704ef6e78a52e7354106170",
+  "end": "2026-12-29T17:02:46.567379+00:00",
+  "seconds": 20.503,
+  "receipt_sha256": "c7d37b57842c9ead751263e70fa5ff1431f69f244a46d1a3385abc8eb3b8a248"
+}

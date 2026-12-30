@@ -1,0 +1,34 @@
+{
+  "stdout_digest": "48bcaafc43f8e304a124934ea8d74c1d94a2c775d6588cddca8c06f102c8da5e",
+  "stderr_digest": "4fcfe4c17c5927aad8e3490b41408a32eeb3940cd60670bda1afb36e4d838aea",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "error",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16762,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 71
+  },
+  "answer": "[5,299,314,328,2]",
+  "answer_sha256": "7832f6ca2a0e3828b0752b3dba15356e23c9e99ef22a9d1a49b3bd5bdf03ca05",
+  "id": "CORE-TIM-05",
+  "ticket": "b3b4eeb1b29f878c94950fed07ddade1fcf3515dd21c54cb9f30266ecd662e0e",
+  "end": "2026-12-29T16:46:48.435685+00:00",
+  "seconds": 103.974,
+  "receipt_sha256": "9eb440f78226e812ae0492f07793b0b3d05741a46f5eaf96d98782c7a8fce264"
+}

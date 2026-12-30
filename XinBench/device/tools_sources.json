@@ -1,0 +1,38 @@
+{
+  "cell": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/sp_lib/cell_1rw.sp",
+    "sha256": "77c530da6a8f570b4b20a9628d733b3bf7b1f99b51e89212b8a26340f81d6ff0"
+  },
+  "nomN": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/NMOS_VTG.inc",
+    "sha256": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197"
+  },
+  "nomP": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_nom/PMOS_VTG.inc",
+    "sha256": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1"
+  },
+  "ssN": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ss/NMOS_VTG.inc",
+    "sha256": "ff8ed69bf40da2e87ae27fc671838b6bb9dd2e7ea6f9307ec678c6d5f294a97c"
+  },
+  "ssP": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ss/PMOS_VTG.inc",
+    "sha256": "29eba16e9e2900ebe2b397f0852e57da93eeacfde7a2d9fa6e35dc7edb9331a5"
+  },
+  "ffN": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ff/NMOS_VTG.inc",
+    "sha256": "a65b3b53f062fcbf29ae2ce3775c7871f7bd37bbbb5766487833cb06eeb82580"
+  },
+  "ffP": {
+    "url": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/technology/freepdk45/models/tran_models/models_ff/PMOS_VTG.inc",
+    "sha256": "72d1223a4ecb4ab8c66687eb9d2a248d9b1c8753b237a01e24edf9ccd32daad6"
+  },
+  "mq.tar.gz": {
+    "url": "https://codeload.github.com/CMU-SAFARI/MQSim/tar.gz/51f0f2d3fed92d88ef4a0fa61a38024b07bf9d16",
+    "sha256": "503fbdde978338f43349d94128d9f2731c470f2c3f5f2408339ab529e614472b"
+  },
+  "oyspec": {
+    "url": "https://raw.githubusercontent.com/ShenShan123/OpenYield/05f34cdb6840a72201be6339323ebac77c876b2d/size_optimization/openyield_v2/optimization_spec.py",
+    "sha256": "419b756087dded256b940e234f325ecb5a69809d27d68b15c58d7441955b2ad2"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "b88dc3cf40e18ecb64d70010cc062587b6f223b9237d9c7b333a48ff542ed08a",
+  "stderr_digest": "c27e9d78dd8c75858843c15f901986fad2c034e1c65d6fd9b23c83cfee286bc1",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16805,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 66
+  },
+  "answer": "[1,600,8,90,129,31]",
+  "answer_sha256": "1581264efa3a4eb0c4371b9554f9da713327a0d5973ed338b44e30d232455a2c",
+  "id": "FAB-GAA-02",
+  "ticket": "11d985d877f5a319938b1faebea7e5d03c9eac1c67059c84a794895d702cd2fb",
+  "end": "2026-12-29T16:36:41.154588+00:00",
+  "seconds": 38.205,
+  "receipt_sha256": "e2a90de742c5099c418d422917ee6025a697438ab8131d728f514e5202afbe48"
+}

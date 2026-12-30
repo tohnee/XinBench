@@ -1,0 +1,27 @@
+{
+  "id": "cvdp_copilot_sdram_controller_0001",
+  "prompt_sha256": "a5c10ee1d1958fac264cdfa8a31e71525ada3ae9275237020f537cf16557f5ce",
+  "ok": true,
+  "blocker": "",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "5183162d8e3efd754bbd9d8529db645a7746452961beb209be4cd0052697d087",
+      "detail": "ivate/tmp/tmp9ye66rw6/task/no_commercial/cid002/cvdp_copilot_sdram_controller_0001/environment/workspace/code/rundir/sim_build\n=========================== short test summary info ============================\nFAILED ../../../../tests/src/test_runner.py::test_sdram_controller[0] - subpr...\n============================== 1 failed in 4.17s ===============================\n",
+      "mode": "empty",
+      "answer_sha256": "f6c02f5f964ebac9379a818420c236bd63d7914b13978ac2a22e1077477d0447",
+      "seconds": 69.61
+    },
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "3750932d36be6ed922ab6332cdcd9bdeeebd4b48e1ef23b0ea4a935b5f92c6c9",
+      "detail": "ot_sdram_controller_0001/environment/workspace/code/rundir/sim_build\nERROR    Icarus:runner.py:572 ERROR: Failed 1 of 1 tests.\n=========================== short test summary info ============================\nFAILED ../../../../tests/src/test_runner.py::test_sdram_controller[0] - Syste...\n============================== 1 failed in 11.32s ==============================\n",
+      "mode": "wrong",
+      "answer_sha256": "a2ccb6cb94283b948e939016318f21ccd54e363ffd6cea3f4a4ef55c4b4eded2",
+      "seconds": 21.037
+    }
+  ],
+  "seconds": 90.648
+}

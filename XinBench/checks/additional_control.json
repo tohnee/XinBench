@@ -1,0 +1,13 @@
+{
+  "diagnostic": "additional_control",
+  "counts_in_model_score": false,
+  "sha256": "2fb9136360fec5e08c910f207f444f42d83637988a23aaf5155cd437b8df1f4c",
+  "result": {
+    "status": "verdict",
+    "passed": true,
+    "log_hash": "2aa8a436100a4ebb6d829c6c2d2f36b08ececf13aa5e3ab60797b93b53336017"
+  },
+  "lines": [
+    "PASSED"
+  ]
+}

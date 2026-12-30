@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-12-29T16:44:03.657179+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "01-core",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "480c7ab2fa8b610b395dee5e6d3b60869cad569c01578f91f2d6197068a8a440",
+    "private": "7c932c51df348d1e1e53170f5e9ac25e1e100ba574399439c0e567142d7b8fb1",
+    "ids": [
+      "CORE-TIM-01",
+      "CORE-TIM-02",
+      "CORE-TIM-03",
+      "CORE-TIM-04",
+      "CORE-TIM-05",
+      "CORE-TIM-06",
+      "CORE-JW-01",
+      "CORE-JW-02",
+      "CORE-SCH-01",
+      "CORE-SCH-02"
+    ]
+  },
+  "digest": "96bf24b964b62090fbe7a47e03a5b11ae161cc14c43eb24610b2f13b5c21fb71"
+}

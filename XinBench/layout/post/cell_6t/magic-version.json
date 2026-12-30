@@ -1,0 +1,7 @@
+{
+  "tool_version": "8.3.701",
+  "execution": "local native",
+  "executable": "/workspace/XinBench/layout/.tool/magic/bin/magic",
+  "sha256": "2a05f2276b515f6183745006f1fef8cd9bfd6a5aafe68d3aae2f15cbddb1b769",
+  "tclmagic_sha256": "b32f3ac74dba89365f8a99b06f665cf1e6107b4286878f98f09e77e7c953b4b2"
+}

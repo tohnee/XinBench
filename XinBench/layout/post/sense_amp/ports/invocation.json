@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/workspace/dram-bench/.venv/bin/python",
+    "-I",
+    "-B",
+    "magic_ports.py"
+  ],
+  "returncode": 0,
+  "missing": [],
+  "outputs": {
+    "extraction.gds": {
+      "sha256": "10473aea82983b658ca6d60aa265f392e3f824139ee8a3eca28595cac6d14cfe",
+      "format": "gds",
+      "bytes": 7012
+    },
+    "preparation-check.json": {
+      "sha256": "0e48a41e9367c152fc5df665a3730d2897e2db48284dddeb08f24c2e82e69b81",
+      "format": "json",
+      "bytes": 436
+    }
+  }
+}

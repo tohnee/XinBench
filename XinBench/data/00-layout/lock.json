@@ -1,0 +1,33 @@
+{
+  "frozen_at": "2026-12-29T16:49:55.636589+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "00-layout",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "b807e0e5df0c11abeadcba664792cfd255a0733136d37bb1daf07ed72a4db80c",
+    "private": "b35be402d6c5f05a011eea6f71bcf2cff8a38b45b2f3b2a06a6c447cb88097e2",
+    "ids": [
+      "freepdk45.OpenRAM.cell_6t",
+      "freepdk45.OpenRAM.sense_amp",
+      "freepdk45.OpenRAM.write_driver"
+    ]
+  },
+  "digest": "460efed81d9c67b4d58b505b04dcb4306bafe7e2dadd13aa737d55c3776aa734"
+}

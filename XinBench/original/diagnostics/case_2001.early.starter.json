@@ -1,0 +1,22 @@
+{
+  "id": "case_2001",
+  "passed": null,
+  "score": null,
+  "diagnostic_verdict": false,
+  "scope": "diagnostic_only",
+  "input_kind": "starter",
+  "extended": false,
+  "adapter_sha256": "668e8d4b72927118f9d821b7142519d4f83037a04567b0806abc6eb63a6eefc1",
+  "control_sha256": "b5a0d07e89521d7fca68305fc797d4cb2c3fb85ec534909dab350eec87a184a6",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "verified_stage": "behavior",
+  "control_input_sha256": "29935bb1e300b1adc37fba72fffc0d8b2f3ff22bd0586bea4c1718c30131f1df",
+  "status": "verdict",
+  "stage": "behavior",
+  "log_hash": "29b45043f4e7429f4ac5790a9e171df493f00eeb3f01bef5a12953bf08556f0b",
+  "detail_sha256": "1a32ddc4dcefe9ceb41960f2570049b739f099112c928d782c0e55bf482d13c0",
+  "observed_rejection": true,
+  "diagnosis": "functional_reject",
+  "evidence": "se 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n<upstream>/vault/v3/si/tasks/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+  "seconds": 6.165
+}

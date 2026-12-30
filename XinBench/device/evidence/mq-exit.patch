@@ -1,0 +1,15 @@
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -1,3 +1,4 @@
++#include <cstdlib>
+ #include <iostream>
+ #include <fstream>
+ #include <ctime>
+@@ -304,6 +305,7 @@
+ 
+ 		PRINT_MESSAGE("Writing results to output file .......");
+ 		collect_results(ssd, host, (workload_defs_file_path.substr(0, workload_defs_file_path.find_last_of(".")) + "_scenario_" + std::to_string(cntr) + ".xml").c_str());
++		if (io_scenarios->size() == 1) { std::exit(EXIT_SUCCESS); }
+ 	}
+     cout << "Simulation complete; Press any key to exit." << endl;
+ 

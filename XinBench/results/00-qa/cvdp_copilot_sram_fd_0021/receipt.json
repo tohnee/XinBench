@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "9addc185502de1d676276895556cb6504eedf02b8ac17b4bfd3402172417f3d9",
+  "stderr_digest": "2d36380f401dec8e775fa0fa9f4b7aa4ea2fe6f32a6f517572b3aea5c0c6fba1",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 21072,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 450,
+    "reasoning_output_tokens": 313
+  },
+  "answer": "ce      = 1;\na_we    = 0;\na_oe    = 1;\nb_we    = 1;\nb_oe    = 0;\na_addr  = $random();\nb_addr  = a_addr;\nb_wdata = $random();\n\nce      = 1;\na_we    = 1;\na_oe    = 0;\nb_we    = 0;\nb_oe    = 1;\na_addr  = $random();\nb_addr  = $random();\na_wdata = $random();\nwhile(a_addr == b_addr) begin\n   b_addr = $random();\nend",
+  "answer_sha256": "69c90b6b650b9f3fc00d106e0b3d7601a0bf1c5c5a0e356464a1f98b48eb855c",
+  "id": "cvdp_copilot_sram_fd_0021",
+  "ticket": "36380d4968e206a1c806024ab740ac48fd5d5df784ce7fb965d49058807fec27",
+  "end": "2026-12-29T16:35:25.543715+00:00",
+  "seconds": 86.804,
+  "receipt_sha256": "1911d17f69e7b4655c4711b6b5a997176fe09d4f44262933454ff55b08ee8151"
+}

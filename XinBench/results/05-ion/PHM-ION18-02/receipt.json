@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "fea49a13df05b3872ce31945ca892520e2a5841fd2d4f827aacb5d2273286627",
+  "stderr_digest": "b6f0eb58d35e2bc609e8abac1a867c5d8708513279a27cfd482d20752fdd5f01",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16797,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 174
+  },
+  "answer": "[8,9,2,5,15,7]",
+  "answer_sha256": "9641504293ed222acebb2bc0126c12c56171cbea5e35929736652eb05218c4b1",
+  "id": "PHM-ION18-02",
+  "ticket": "89cf0142e45af7173ec389ddb69105e8fc896bc6539705f3bf22c90dfed90fb8",
+  "end": "2026-12-29T16:49:45.768681+00:00",
+  "seconds": 46.795,
+  "receipt_sha256": "d7cb5894827be06bdc16a476e95379e7c236f654e16eb2f027c834daac33c5ba"
+}

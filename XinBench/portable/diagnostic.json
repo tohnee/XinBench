@@ -1,0 +1,102 @@
+{
+  "mode": "standalone_parse_only_not_scored",
+  "slang": "slang version 12.1.0+42710c788",
+  "sha256": "6f4c10809f4540e6320a951fef742c6380df98edefb161b1618130e8e5182876",
+  "flags": [
+    "--parse-only",
+    "--disable-local-includes",
+    "--max-include-depth",
+    "0",
+    "--Minclude",
+    "includes"
+  ],
+  "rows": [
+    {
+      "id": "cvdp_agentic_dram_controller_0001",
+      "expected_paths": [
+        "rtl/dramcntrl.sv",
+        "verif/dramcntrl_tb.sv"
+      ],
+      "exact_paths": false,
+      "units": {
+        "dramcntrl.sv": {
+          "sha256": "dcfb0908501f0685e6fc85396af9ad895c8850103105fa3b049fef169163e3b1",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        },
+        "dramcntrl_tb.sv": {
+          "sha256": "29f2e4ce0b18c9a68607d9d1a0ce9b4d9621bf8cf9f4dd48fd082d56225131c3",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        }
+      },
+      "all_parsed": true
+    },
+    {
+      "id": "cvdp_agentic_dram_controller_0004",
+      "expected_paths": [
+        "verif/dramcntrl_tb.sv"
+      ],
+      "exact_paths": true,
+      "units": {
+        "verif/dramcntrl_tb.sv": {
+          "sha256": "8a1e2cdddebcc3cc5e4c5e6ebd26cf426f7db15e2c83802e5ae7ff1790852c73",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        }
+      },
+      "all_parsed": true
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0024",
+      "expected_paths": [
+        "verif/cvdp_sram_fd_tb.sv"
+      ],
+      "exact_paths": true,
+      "units": {
+        "verif/cvdp_sram_fd_tb.sv": {
+          "sha256": "eddb6ed950480d9c51f01560d4b8844512035f31e6eed62656eca0a76d4f2f58",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        }
+      },
+      "all_parsed": true
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0026",
+      "expected_paths": [
+        "verif/cvdp_sram_fd_tb.sv"
+      ],
+      "exact_paths": true,
+      "units": {
+        "verif/cvdp_sram_fd_tb.sv": {
+          "sha256": "6d085420aa80fb470ef6a1dd82581538130e94ac78650cf4e911036c44ebf8c6",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        }
+      },
+      "all_parsed": true
+    },
+    {
+      "id": "cvdp_copilot_sram_fd_0028",
+      "expected_paths": [
+        "rtl/cvdp_sram_fd.sv"
+      ],
+      "exact_paths": true,
+      "units": {
+        "rtl/cvdp_sram_fd.sv": {
+          "sha256": "80b80a210ad5762b8d5430d92b64d81ce7d1acc0bfffb7b29950c2723858ec68",
+          "returncode": 0,
+          "diagnostics": [],
+          "include_count": 0
+        }
+      },
+      "all_parsed": true
+    }
+  ]
+}

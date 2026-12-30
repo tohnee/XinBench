@@ -1,0 +1,106 @@
+{
+  "origin": {
+    "path": "vendor/DRAMBench.tar.gz",
+    "sha256": "7518b2ed44fa49001bd8747272102f1d7d72735fb22a284d3516c5e5e17807be",
+    "size": 103850,
+    "origin": "https://github.com/normal-computing-oss/DRAMBench",
+    "revision": "4ab21b554022d7965ddd722cdcf8976499a81017",
+    "url": "https://codeload.github.com/normal-computing-oss/DRAMBench/tar.gz/4ab21b554022d7965ddd722cdcf8976499a81017",
+    "tree": "18f22374a9d588bea1de76b8b46b0f9a80697c54662327b3c7e1cc01986d6863"
+  },
+  "metric_sha256": "02335836367ca3849b2d1537cb2d4e7fde1744ea04309f68bacf9aa735218376",
+  "tasks": [
+    {
+      "index": 0,
+      "constructor": "DDR2",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 96.448
+    },
+    {
+      "index": 1,
+      "constructor": "DDR3",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 88.854
+    },
+    {
+      "index": 2,
+      "constructor": "DDR4",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 85.446
+    },
+    {
+      "index": 3,
+      "constructor": "GDDR5",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 123.273
+    },
+    {
+      "index": 4,
+      "constructor": "GDDR6",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 109.945
+    },
+    {
+      "index": 5,
+      "constructor": "HBM2",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 498.466
+    },
+    {
+      "index": 6,
+      "constructor": "LPDDR2_S2",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 58.092
+    },
+    {
+      "index": 7,
+      "constructor": "LPDDR2_S4",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 44.232
+    },
+    {
+      "index": 8,
+      "constructor": "LPDDR3",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 79.705
+    },
+    {
+      "index": 9,
+      "constructor": "LPDDR4",
+      "depth": 1,
+      "reference_self_jaccard": 1.0,
+      "reference_self_timing_recall": 1.0,
+      "official_model_score": null,
+      "seconds": 192.05
+    }
+  ],
+  "depth": 1,
+  "model_score": null
+}

@@ -1,0 +1,53 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * write_driver nominal characterization
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          1
+xdut.bl_bar                           0.999996
+din                                          0
+xdut.wen_bar                       8.54625e-06
+wen                                          1
+xdut.int1                             0.211447
+bl                                   0.0150365
+xdut.int2                           0.00749875
+xdut.int3                             0.994329
+br                                    0.988626
+xdut.int4                             0.786545
+mid                                        0.5
+pa_00                              4.90018e-06
+bpa_00#branch                                0
+vdd#branch                        -4.90018e-06
+vmid#branch                        3.66252e-08
+ven#branch                        -1.37636e-09
+vdin#branch                        3.45495e-09
+
+
+No. of Data Rows : 12146
+
+  Measurements for Transient Analysis
+
+bl_low              =  1.50365e-02
+br_high             =  9.88626e-01
+bl_high             =  9.86067e-01
+br_low              =  2.67075e-02
+z_bl                =  5.01559e-01
+z_br                =  5.02350e-01
+supply              =  2.17427e-05 from=  0.00000e+00 to=  2.00010e-09
+data_delay_bl       =  5.40899e-11 targ=  5.59090e-10 trig=  5.05000e-10
+data_delay_br       =  6.29461e-11 targ=  5.67946e-10 trig=  5.05000e-10
+data_delay_fall_bl  =  6.78364e-11 targ=  1.07284e-09 trig=  1.00500e-09
+data_delay_fall_br  =  4.74971e-11 targ=  1.05250e-09 trig=  1.00500e-09
+
+binary raw file "waveform.raw"
+ngspice-47 done

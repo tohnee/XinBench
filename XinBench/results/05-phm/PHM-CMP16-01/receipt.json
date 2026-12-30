@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "8ef059f8df2d65bf4dd4b4b69671709b82026138d3546809716b4dc355859ada",
+  "stderr_digest": "d68223eaa91d18ec273707c9b7f49e7d1c9b1491a4f1aa3883e178cddd209fb9",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16838,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 255,
+    "reasoning_output_tokens": 227
+  },
+  "answer": "[11,3663,88.38,27.27,23.15,-412.23]",
+  "answer_sha256": "5bfae75ce0f8832b96e47ef3262242de9b961d467fa8eaefac7bfd1605b52a92",
+  "id": "PHM-CMP16-01",
+  "ticket": "bbc4a13b711d9aaa87e63cb517f298a00a88e9b0d8794133622e9ba7dd010d8b",
+  "end": "2026-12-29T16:50:30.828056+00:00",
+  "seconds": 37.727,
+  "receipt_sha256": "d988b1581c37208656f134b046e73a850a2580b7469454dc6d4d3f58ab751fb8"
+}

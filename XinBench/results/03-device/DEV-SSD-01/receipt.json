@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "7be89c620eeb9f5d86f17d0fa1b4d05abece874238f82076b2fad775805a0396",
+  "stderr_digest": "ebd88df3bd5abf5b1b65f55e9d7f8b5a6c77d46708081bb9cbcdb629467abce6",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16802,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 314,
+    "reasoning_output_tokens": 297
+  },
+  "answer": "[104,4,11,5,41]",
+  "answer_sha256": "15931c3f7fc685b97c3c37b13c60025b7f87a65e62f491563df3e1e930c31daa",
+  "id": "DEV-SSD-01",
+  "ticket": "e52266ea9fdae399d1bd3509a364adf1bb60e5bb6756df65ec744e1835dedcc9",
+  "end": "2026-12-29T16:37:45.795624+00:00",
+  "seconds": 37.845,
+  "receipt_sha256": "1c9092dc5fb4d30592f4bfcbabe9be6e9f8a09bda82fd1091a8141a664697c12"
+}

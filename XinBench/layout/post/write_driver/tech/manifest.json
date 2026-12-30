@@ -1,0 +1,14 @@
+{
+  "files": {
+    "freepdk45.tech": {
+      "sha256": "5ba31255cf0feafd417e27ecbb1473d51a47dda6f324e13a73130b12729e9cf1",
+      "format": "text",
+      "bytes": 44860
+    }
+  },
+  "provenance": {
+    "repository": "https://github.com/rjordans/freepdk45-open-pdks.git",
+    "commit": "784b1a483a5f4de362d6f3629378de1199453f3c",
+    "license": "Component licenses in libs.tech/klayout/LICENSE and libs.tech/ngspice/APACHE-LICENSE-2.0.txt"
+  }
+}

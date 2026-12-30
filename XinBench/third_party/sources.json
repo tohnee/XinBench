@@ -1,0 +1,190 @@
+{
+  "CVDP/dataset/LICENSE": {
+    "bytes": 11873,
+    "member": "XinBench/portable/dataset/LICENSE",
+    "method": "archive",
+    "sha256": "cedcd612607018ad841d87d7f1c877630778a50c71692610fe76acdc22700719",
+    "source": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/blob/5b807d945f6a99aa645f7e43a64a2115e281b4bf/LICENSE"
+  },
+  "CVDP/dataset/NOTICE": {
+    "bytes": 6813,
+    "member": "XinBench/portable/dataset/NOTICE",
+    "method": "archive",
+    "sha256": "3d8753e57eab52910ccb61a1ee09113c43e9382ccd98d5860b5621aff8d932dd",
+    "source": "https://huggingface.co/datasets/nvidia/cvdp-benchmark-dataset/blob/5b807d945f6a99aa645f7e43a64a2115e281b4bf/NOTICE"
+  },
+  "CVDP/runner/LICENSE": {
+    "bytes": 10763,
+    "member": "XinBench/portable/vendor/nvidia/LICENSE",
+    "method": "archive",
+    "sha256": "94fc060effda8b8b950639c87ece92aa212ab25024434350b5bd6623f6d26a88",
+    "source": "https://github.com/NVlabs/cvdp_benchmark/blob/b78edfa428e055dfd9795bb81e8e53792f603588/LICENSE"
+  },
+  "CVDP/runner/NOTICE": {
+    "bytes": 340,
+    "member": "XinBench/portable/vendor/nvidia/NOTICE",
+    "method": "archive",
+    "sha256": "c491a9d0c0009898573ced736db87c82d62598f5baed750cba80374e00353f37",
+    "source": "https://github.com/NVlabs/cvdp_benchmark/blob/b78edfa428e055dfd9795bb81e8e53792f603588/NOTICE"
+  },
+  "ICLayout/FreePDK45/LICENSE": {
+    "bytes": 10174,
+    "method": "direct",
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "source": "https://raw.githubusercontent.com/rjordans/freepdk45-open-pdks/784b1a483a5f4de362d6f3629378de1199453f3c/LICENSE"
+  },
+  "ICLayout/LICENSE": {
+    "bytes": 1082,
+    "method": "direct",
+    "sha256": "53ad90c39de8bfbf55bc3d1fba147a258fc9fc8be8c92f94cf9fb23f73396e3d",
+    "source": "https://huggingface.co/datasets/lizhangmai/ICLayout-Bench/raw/f4eaa1dbae749edfa234721822cfa184ec029f78/LICENSE"
+  },
+  "ICLayout/OpenRAM-1.2.50/LICENSE": {
+    "bytes": 1681,
+    "method": "direct",
+    "sha256": "c69f58c01ba06780d2f90ada5d199b61482724723f1ee2f036e19fc14db1f3f9",
+    "source": "https://raw.githubusercontent.com/VLSIDA/OpenRAM/2f7b3866418ac1ce17ad959207a1489033d8c577/LICENSE"
+  },
+  "ICLayout/OpenRAM/LICENSE": {
+    "bytes": 37116,
+    "method": "direct",
+    "sha256": "d29a6a57d1e1d9d206bd89c9d38bd54cdd1161b436158599fbaf0ca48bafe693",
+    "source": "https://huggingface.co/datasets/lizhangmai/ICLayout-Bench/raw/f4eaa1dbae749edfa234721822cfa184ec029f78/tasks/freepdk45/OpenRAM/LICENSE"
+  },
+  "ICLayout/OpenRAM/NOTICE": {
+    "bytes": 2665,
+    "method": "direct",
+    "sha256": "5173819a05b68826dbd7ba83a651115fdead5bd3af2508d67b69231d4aded10c",
+    "source": "https://huggingface.co/datasets/lizhangmai/ICLayout-Bench/raw/f4eaa1dbae749edfa234721822cfa184ec029f78/tasks/freepdk45/OpenRAM/NOTICE"
+  },
+  "SiliconBench/SHL-0.51.txt": {
+    "bytes": 11399,
+    "method": "direct",
+    "sha256": "3a8703a66bc3ac9a0c001549499b2528b01bc0e5a12c6fd968f7551e5b320448",
+    "source": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/SHL-0.51.txt"
+  },
+  "SiliconBench/Snitch/LICENSE": {
+    "bytes": 11357,
+    "method": "direct",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://raw.githubusercontent.com/pulp-platform/snitch/0fb308e47fc21c72f782a95438808e68aa016c35/LICENSE"
+  },
+  "SiliconBench/Snitch/hw/LICENSE": {
+    "bytes": 10397,
+    "method": "direct",
+    "sha256": "b41106a9d0de1cf6ab4ea56bedf677503085c0570248f37fe2cdf657a5e72601",
+    "source": "https://raw.githubusercontent.com/pulp-platform/snitch/0fb308e47fc21c72f782a95438808e68aa016c35/hw/LICENSE"
+  },
+  "SiliconBench/case_2001/LICENSE": {
+    "bytes": 11358,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_2001/environment/public/LICENSE",
+    "method": "archive",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_2001/environment/public/LICENSE"
+  },
+  "SiliconBench/case_2001/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_2001/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_2001/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_23010/code/LICENSE": {
+    "bytes": 10504,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23010/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "0f232029d97359752ac8a67f20e5fd6a703bb3af80f812ebff927a059a84cccb",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23010/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_23010/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23010/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23010/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_23013/code/LICENSE": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23013/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23013/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_23013/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23013/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23013/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_23014/code/LICENSE": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23014/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23014/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_23014/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_23014/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_23014/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_25010/code/LICENSE": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25010/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25010/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_25010/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25010/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25010/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_25017/code/LICENSE": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25017/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25017/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_25017/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25017/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25017/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_25018/code/LICENSE": {
+    "bytes": 11358,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25018/environment/public/code/LICENSE",
+    "method": "archive",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25018/environment/public/code/LICENSE"
+  },
+  "SiliconBench/case_25018/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_25018/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_25018/environment/public/pdk/LICENSE.IHP"
+  },
+  "SiliconBench/case_9014/LICENSE": {
+    "bytes": 1527,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_9014/environment/public/LICENSE",
+    "method": "archive",
+    "sha256": "b0ace3b667b34d741066fbf836b7ddaaccf0240fe469a986e580163ea014e69b",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_9014/environment/public/LICENSE"
+  },
+  "SiliconBench/case_9014/pdk/LICENSE.IHP": {
+    "bytes": 11357,
+    "member": "XinBench/upstream/inputs.zip!/SiliconBench/tasks/case_9014/environment/public/pdk/LICENSE.IHP",
+    "method": "archive",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "source": "https://github.com/hkust-zhiyao/SiliconBench/blob/00013f96c553e33902b1dfb569c1933facf8bf05/tasks/case_9014/environment/public/pdk/LICENSE.IHP"
+  }
+}

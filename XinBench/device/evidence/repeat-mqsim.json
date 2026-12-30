@@ -1,0 +1,51 @@
+{
+  "choice": 3,
+  "records": [
+    {
+      "stock": [
+        1,
+        500,
+        "tpcc",
+        6999,
+        6408,
+        37956,
+        "491ae2e7c0bcefac2b14d9c8ea5825c539e807de91738c4e3dbafd686edd2c8d",
+        -5
+      ],
+      "adapted": [
+        1,
+        500,
+        "tpcc",
+        6999,
+        6408,
+        37956,
+        "491ae2e7c0bcefac2b14d9c8ea5825c539e807de91738c4e3dbafd686edd2c8d",
+        0
+      ],
+      "original_full_xml_match": true
+    },
+    {
+      "stock": [
+        1,
+        500,
+        "wsrch",
+        24783,
+        188,
+        2144,
+        "c957f50726aeee470b20e243cf3129fb4caa1d96753c8486fd5f0ed33777d6cd",
+        -5
+      ],
+      "adapted": [
+        1,
+        500,
+        "wsrch",
+        24783,
+        188,
+        2144,
+        "c957f50726aeee470b20e243cf3129fb4caa1d96753c8486fd5f0ed33777d6cd",
+        0
+      ],
+      "original_full_xml_match": true
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "freepdk45.OpenRAM.write_driver",
+  "case_sha256": "e0d4a1ae8a941260611d660197ea3b52bf6d6e4d113323888b6e8fc899676c1f",
+  "adapters": {
+    "eda/backends/magic.py": "71236a01a225e28e194f74f4148b81e32fa0dfafeff9293c78fb4976e94b60e4",
+    "eda/backends/ngspice.py": "7737127096c7ea9b33ebe490125ec8d88b4088c07753ef368f9e7bb1abe8a6c8",
+    "eda/_scripts/magic_netlist.py": "46bfd1bb0d12df87766e94e6086ccd1d2043c9ec85322593fbfe0548dfbd33dc",
+    "eda/_scripts/magic_ports.py": "6494d4cba0728fcdad83ba1ac2e01dd9f5457ca92b0ebe4489be4d2aae8306bf",
+    "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+    "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406"
+  },
+  "mode": "local native replay",
+  "models_sha256": {
+    "NMOS_VTG.inc": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197",
+    "NMOS_VTL.inc": "1c80d86657f3b37c6c5465691b5de68883ad08797ccd2dc25c591ff1d0682426",
+    "PMOS_VTG.inc": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1",
+    "PMOS_VTL.inc": "9b5d6a5ffda16b8fb06f2a0b2824db8c8e1731275509e3bccedbe80994b1a430"
+  },
+  "original_tech_sha256": "f6d8f7936f449cec8d19068881cccf1f79773a07dad2abee4dcb68c33b3a538e",
+  "frozen_baseline": {
+    "bl_high": {
+      "unit": "V",
+      "value": 0.986067
+    },
+    "bl_low": {
+      "unit": "V",
+      "value": 0.0150365
+    },
+    "br_high": {
+      "unit": "V",
+      "value": 0.988626
+    },
+    "br_low": {
+      "unit": "V",
+      "value": 0.0267075
+    },
+    "data_delay_bl": {
+      "unit": "s",
+      "value": 5.40899e-11
+    },
+    "data_delay_br": {
+      "unit": "s",
+      "value": 6.29461e-11
+    },
+    "data_delay_fall_bl": {
+      "unit": "s",
+      "value": 6.78364e-11
+    },
+    "data_delay_fall_br": {
+      "unit": "s",
+      "value": 4.74971e-11
+    },
+    "supply": {
+      "unit": "W",
+      "value": 2.17427e-05
+    },
+    "z_bl": {
+      "unit": "V",
+      "value": 0.501559
+    },
+    "z_br": {
+      "unit": "V",
+      "value": 0.50235
+    }
+  },
+  "jobs": {
+    "artifact": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "drc": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "lvs": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "geometry": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {
+        "area": {
+          "value": 1.7979999999999998,
+          "unit": "um2"
+        }
+      }
+    },
+    "parasitics": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {},
+      "outputs": {
+        "netlist": {
+          "sha256": "57f6a5bdc3aa6ec4de8061c8bc9f4e1c347d30833ce4a8994ffcff75a03cec4d",
+          "format": "spice",
+          "bytes": 10678
+        }
+      }
+    },
+    "nominal": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {
+        "bl_high": {
+          "value": 0.976355,
+          "unit": "V"
+        },
+        "bl_low": {
+          "value": 0.0151799,
+          "unit": "V"
+        },
+        "br_high": {
+          "value": 0.988542,
+          "unit": "V"
+        },
+        "br_low": {
+          "value": 0.0430978,
+          "unit": "V"
+        },
+        "data_delay_bl": {
+          "value": 7.50564e-11,
+          "unit": "s"
+        },
+        "data_delay_br": {
+          "value": 7.35242e-11,
+          "unit": "s"
+        },
+        "data_delay_fall_bl": {
+          "value": 8.86031e-11,
+          "unit": "s"
+        },
+        "data_delay_fall_br": {
+          "value": 5.52713e-11,
+          "unit": "s"
+        },
+        "supply": {
+          "value": 2.59167e-05,
+          "unit": "W"
+        },
+        "z_bl": {
+          "value": 0.496194,
+          "unit": "V"
+        },
+        "z_br": {
+          "value": 0.507089,
+          "unit": "V"
+        }
+      },
+      "outputs": {
+        "waveform": {
+          "sha256": "5aa6dad07098ac9fe1c7dac3488dd799a9db6466d05583902a27bebd53bccae1",
+          "format": "ngspice-raw",
+          "bytes": 680497
+        }
+      }
+    }
+  },
+  "score": {
+    "method": "layout",
+    "value": 83.31587574682744,
+    "maximum": 100,
+    "reference": 100,
+    "components": {
+      "G": 1.0,
+      "E": 0.7959938357320742,
+      "Q": 1.0
+    },
+    "dimensions": {
+      "response": 0.7900400776045082,
+      "supply": 0.8389455509788843
+    },
+    "metrics": {
+      "supply": 0.8389455509788843,
+      "data_delay": 0.7900400776045082
+    },
+    "credited_metrics": {
+      "supply": 0.8389455509788843,
+      "data_delay": 0.7900400776045082
+    },
+    "area": {
+      "metric": "functional_area",
+      "value": 1.7979999999999998,
+      "target": 1.8,
+      "Q": 1.0011123470522805,
+      "credited_quality": 1.0
+    },
+    "weights": {
+      "data_delay": 0.7,
+      "functional_area": 0.2,
+      "supply": 0.1
+    }
+  },
+  "source_nominal": {
+    "status": "passed",
+    "reason": "",
+    "measurements": {
+      "bl_high": {
+        "value": 0.986067,
+        "unit": "V"
+      },
+      "bl_low": {
+        "value": 0.0150365,
+        "unit": "V"
+      },
+      "br_high": {
+        "value": 0.988626,
+        "unit": "V"
+      },
+      "br_low": {
+        "value": 0.0267075,
+        "unit": "V"
+      },
+      "data_delay_bl": {
+        "value": 5.40899e-11,
+        "unit": "s"
+      },
+      "data_delay_br": {
+        "value": 6.29461e-11,
+        "unit": "s"
+      },
+      "data_delay_fall_bl": {
+        "value": 6.78364e-11,
+        "unit": "s"
+      },
+      "data_delay_fall_br": {
+        "value": 4.74971e-11,
+        "unit": "s"
+      },
+      "supply": {
+        "value": 2.17427e-05,
+        "unit": "W"
+      },
+      "z_bl": {
+        "value": 0.501559,
+        "unit": "V"
+      },
+      "z_br": {
+        "value": 0.50235,
+        "unit": "V"
+      }
+    },
+    "outputs": {
+      "waveform": {
+        "sha256": "6c01f76ca610e5a30cbe9127a034ada9d1155e37b1d9fb25406d588b5a1c2a76",
+        "format": "ngspice-raw",
+        "bytes": 680497
+      }
+    }
+  },
+  "source_exact_match": true,
+  "answer_sha256": "e65254695b55bf97fdebbe0c8457ccdb8178ed4662ef765a9c8cd21117843050",
+  "gds_sha256": "3027c91d769dbbc2de4360218c29089f54b53d83afcc1b14965bb75e3a665b9c",
+  "validation_sha256": "57aaecfa8ad4cec8a09f31a74a85a0ef944fd523ff51849a45c601e675b26db0",
+  "magic_warnings": [
+    "WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048575]",
+    "Warning: Calma reading is not undoable!  I hope that's OK.",
+    "CIF file read warning: Input off lambda grid by 2/5; grid redefined.",
+    "Warning: via1 at 233 97 smaller than extract section allows"
+  ],
+  "magic_nets": [
+    "Total Nets: 12",
+    "Nets extracted: 12 (1.000000)",
+    "Nets output: 12 (1.000000)"
+  ],
+  "rc_cards": {
+    "M": 12,
+    "R": 58,
+    "C": 73
+  }
+}

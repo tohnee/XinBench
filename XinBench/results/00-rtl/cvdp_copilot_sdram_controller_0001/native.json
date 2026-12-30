@@ -1,0 +1,19 @@
+{
+  "answer": "cf393b53a24146183e7c1bea4688728d47a9732f5fdaa2aad060211e6b002917",
+  "ctrl": "b15f8bcf0ed5cbada920e2034267a4b07fe4a617d9e884a8a5bf10ac190aeea4",
+  "grader": "5041a9212fd70ef1b7fd358dc29d1ed929be45e560273a43641164acf62b05d6",
+  "result": {
+    "passed": false,
+    "score": 0.0,
+    "id": "cvdp_copilot_sdram_controller_0001",
+    "status": "verdict",
+    "log_hash": "87b063f0e2ea15ff2cde7894c8298423491ecd6b03c002036d798274a4b6230e",
+    "answer_sha256": "cf393b53a24146183e7c1bea4688728d47a9732f5fdaa2aad060211e6b002917",
+    "prompt_sha256": "a5c10ee1d1958fac264cdfa8a31e71525ada3ae9275237020f537cf16557f5ce",
+    "control_sha256": "b15f8bcf0ed5cbada920e2034267a4b07fe4a617d9e884a8a5bf10ac190aeea4",
+    "score_type": "upstream_verdict",
+    "seconds": 30.656
+  },
+  "at": "2026-12-29T16:40:45.454221+00:00",
+  "digest": "04100ff8d7fb8386c78934cfa0c2da3c18780767a0f6fd14547f999cf7a83f78"
+}

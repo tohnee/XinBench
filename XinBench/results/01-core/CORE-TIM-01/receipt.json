@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "b352b2dd7e8fdfd01a98c771b82c090feeaf85009a3aed6aacf9010f1029bb19",
+  "stderr_digest": "28b5aef327d898ffd727902e23637100be155ed2774ed70df830717ef1684967",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16809,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 233,
+    "reasoning_output_tokens": 206
+  },
+  "answer": "[2,12,18,26,44,50,60,70,94,7]",
+  "answer_sha256": "8871aa26f9b2fdd8ba749c452e9378ee22163fe144bbde9ad9ac38ab14d557f3",
+  "id": "CORE-TIM-01",
+  "ticket": "1f060555f4f6177907c4a3beb47bba20cd81a8260db276c8d8ad8e6904a05812",
+  "end": "2026-12-29T16:45:13.208756+00:00",
+  "seconds": 63.316,
+  "receipt_sha256": "47e626ad08067d698f2f5b3c7d5d7c3257437b9075b402611574d71ff82a3642"
+}

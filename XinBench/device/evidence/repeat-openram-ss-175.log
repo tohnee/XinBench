@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: openram access ratio sweep
+
+Doing analysis at TEMP = 85.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 5541
+
+  Measurements for Transient Analysis
+
+disturb             =  1.53104e-01 at=  2.99500e-10
+keep                =  8.07056e-06
+finalq              =  8.99971e-01
+write_delay         =  1.77588e-11 targ=  6.22759e-10 trig=  6.05000e-10
+
+
+Total analysis time (seconds) = 2.65607
+
+Total elapsed time (seconds) = 2.869 
+
+Total DRAM available = 16384.000 MB.
+DRAM currently available = 2401.984 MB.
+Maximum ngspice program size =   10.484 MB.
+Current ngspice program size =    8.844 MB.
+

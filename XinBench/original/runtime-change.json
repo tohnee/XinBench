@@ -1,0 +1,14 @@
+{
+  "observation": "2026-12-30T00:53:16+08:00",
+  "scope": "SiliconBench failure handling, seed prefix and subprocess timeout checks only. No official test changed.",
+  "versions": {
+    "v1": {
+      "tools/external_run/engine.py": "36c556a5e47e8760fdc52414d4e70c7484dc24636017f8deeb18562bed5781d4",
+      "tools/external_run/runtime_check.py": "9097bfacd33105a8ce185c3b2d14495c470af12fcb49be72edc28bb7aab89591"
+    },
+    "v2": {
+      "tools/external_run/engine.py": "4dfa575e62185ce762fece6dcf63095d44ebe5428135d20f9c29fd8db6b78293",
+      "tools/external_run/runtime_check.py": "de055d996b43ef949250bcc562f707d0f18c2c0698934a83ba83661d8dbb64cf"
+    }
+  }
+}

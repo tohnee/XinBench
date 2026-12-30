@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "fd3027b464b56431b6db869cdc9dd161fd5a14c4c1d9251eaa4c73dfcc7d42d8",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16803,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1432,
+    "reasoning_output_tokens": 1403
+  },
+  "answer": "[24,136,40,1,3,2,7,4,5,6,8]",
+  "answer_sha256": "ab628b9a8c54cd43ca0d5ca82091a783e54a740cedf22b8009f2cf7051d5654f",
+  "id": "CORE-SCH-02",
+  "ticket": "04a64eae5f803f5ac897e6ba8af11fb0dd039886b0d1cc8835ec73d6d8b784cc",
+  "end": "2026-12-29T16:50:52.158198+00:00",
+  "seconds": 68.548,
+  "receipt_sha256": "fda2d2dda44c3ebe2e23c9227f35101a34fd60094a527e9daa2ad994317c9151"
+}

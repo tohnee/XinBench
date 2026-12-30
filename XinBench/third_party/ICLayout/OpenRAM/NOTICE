@@ -1,0 +1,50 @@
+OpenRAM FreePDK45 circuit notices
+
+Official project: https://github.com/VLSIDA/OpenRAM
+
+cell_6t and write_driver
+Source: https://github.com/VLSIDA/OpenRAM/tree/f48272bde6138945f262a11e754c6f85093edd0c
+Version: official OpenRAM Release 1.0.
+Selected circuits: technology/freepdk45/sp_lib/cell_6t.sp and technology/freepdk45/sp_lib/write_driver.sp.
+These assets were originally imported through ferdous313/OpenRAM at commit
+420a33e731d7d80bf9c7cd54ffbeec3603259847. The retained SPICE bytes are identical
+to the official Release 1.0 files. The corresponding GPL-3.0 text is in LICENSE.
+
+The cell_6t reference preserves technology/freepdk45/gds_lib/cell_6t.gds
+from Release 1.0 byte for byte, under the corresponding GPL-3.0 terms.
+
+The write_driver reference uses technology/freepdk45/gds_lib/write_driver.gds
+from official OpenRAM 1.2.50, commit
+2f7b3866418ac1ce17ad959207a1489033d8c577, under BSD-3-Clause.
+Only the enable label changes from en to wen to match the retained Release 1.0
+SPICE interface; all reference geometry is unchanged.
+
+sense_amp
+Source: https://github.com/VLSIDA/OpenRAM/tree/2f7b3866418ac1ce17ad959207a1489033d8c577
+Version: official OpenRAM 1.2.50.
+Selected circuit: technology/freepdk45/sp_lib/sense_amp.sp.
+The corresponding BSD-3-Clause text is in LICENSE.
+The eleven-transistor netlist, including its two-stage output buffer, is
+preserved byte for byte.
+
+The reference is a selected-cell export of
+technology/freepdk45/gds_lib/sense_amp.gds from the same 1.2.50 commit.
+All seven original 65 nm VIA1 cuts and their M1/M2 enclosures are preserved.
+A 70 nm wide M2 strap joins the existing ground-pin islands for standalone
+use. BL/BR labels move into the interiors of their existing metal rails for
+Magic RC extraction. Transistor, contact, well and threshold geometry,
+circuit topology, device dimensions and port names are preserved.
+Reference adaptations are local to this task and do not change the process
+rules or repair solver submissions.
+
+Verification resources
+All three tasks select unmodified official OpenRAM 1.2.50 KLayout DRC/LVS
+decks and transistor model resources through tasks/freepdk45/pdk.toml.
+The official KLayout PEX entry point is not implemented at this version.
+Distributed RC extraction therefore retains the separately pinned community
+FreePDK45 Magic technology and the declared model/unit adaptations.
+No complete official OpenRAM PEX or manufacturing signoff is claimed.
+
+No model files, Cadence technology files or Calibre SVRF are distributed here.
+FreePDK45 process collateral has separate upstream terms; the repository
+licenses must not be treated as license grants for separately sourced PDK assets.

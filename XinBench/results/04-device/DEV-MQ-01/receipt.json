@@ -1,0 +1,36 @@
+{
+  "stdout_digest": "92a95e4515e6d515c35a4998d5c144af55c458ad7891e95d6cb2ab1d2294aedc",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "error",
+    "error",
+    "error",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16824,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 257
+  },
+  "answer": "[4,17,20,174,146]",
+  "answer_sha256": "004f5617e201843a95fce70f414338baa51add78ca8201cce4bc011d4ea3e565",
+  "id": "DEV-MQ-01",
+  "ticket": "b1a6faf5e6c01dd4141f36db93b227539d75657528a0505d26e8d1dbd4703f33",
+  "end": "2026-12-29T16:45:13.048409+00:00",
+  "seconds": 137.774,
+  "receipt_sha256": "2982e42bae39302a0f937e98d176a15b94949a59a4ee0e1fe6eb6f8c645cefa0"
+}

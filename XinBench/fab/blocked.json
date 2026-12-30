@@ -1,0 +1,44 @@
+[
+  {
+    "source": "DRAM SEM",
+    "id": "687cedcd195d26269b0d2630",
+    "status": "catalog_only",
+    "evidence": "images 1150 + label.csv，登录后才可下载，未取图像和标签",
+    "proxy": "FAB-SEM"
+  },
+  {
+    "source": "GAA SRAM",
+    "id": "6a15c38ef175604afc64c641",
+    "status": "catalog_only",
+    "evidence": "17、33、35号 die × 保持/写/读，共9 CSV，未登录下载",
+    "proxy": "FAB-GAA"
+  },
+  {
+    "source": "3D NAND",
+    "id": "694c0e15195d261fbbe14dd0",
+    "status": "catalog_only",
+    "evidence": "125度保持、存储窗口、循环耐久 × ERS/PGM 共6 CSV，未登录下载",
+    "proxy": "FAB-NAND"
+  },
+  {
+    "source": "生产物流",
+    "id": "69da701bf175606608eb24bf",
+    "status": "catalog_only",
+    "evidence": "AMR 稼动率目录含 agv_status_log.sql 等9个 SQL 和 OEE.png，未登录下载",
+    "proxy": "FAB-AMR"
+  },
+  {
+    "source": "PHM 2016 CMP",
+    "id": "PHM16",
+    "status": "official_full_data_unavailable",
+    "evidence": "官网三个 ZIP 链接返回 404，Dropbox 返回错误页。增补组 ../phm/items.json 已核验第三方训练镜像并构造汇总题，未取得原赛完整答案。",
+    "proxy": "FAB-PHM16"
+  },
+  {
+    "source": "PHM 2018",
+    "id": "PHM18",
+    "status": "partial_official_sensor_data",
+    "evidence": "增补组 ../phm/ion_items.json 读取官方 5 GB 包前4 MiB，取 10001 条传感器记录。未下载全包或取得 TTF 真值。",
+    "proxy": "FAB-PHM18"
+  }
+]

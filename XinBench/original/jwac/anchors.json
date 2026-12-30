@@ -1,0 +1,167 @@
+[
+  {
+    "url": "http://www.cs.utah.edu/~shevgoor/runsim_all",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/",
+    "status": 200,
+    "method": "GET",
+    "size": 10452,
+    "sha256": "6eea50bd94363f4a01f8de9f7f8b4358d6a8d46548c0f6386e5b77321716e93c"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper1-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 12076,
+    "sha256": "6b2cdee564a94f44b48fca61cedb809417b48c318195a2cba848b4c155525f82"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper1-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 230,
+    "sha256": "4b50c7f0b5db1914e86567a1121a78a20876958ae88b1256ea74619787bae0cc"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper2-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 28370,
+    "sha256": "1f34e1b360ee85bca9b55df9263a7d1698b1aa9ab402279b948feaf73341db15"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper2-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 227,
+    "sha256": "9626b2b83d4c82ad6d8dd375c1a4672f0ffe9a75e0c4a27af5df8a03700c6b11"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper3-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 25040,
+    "sha256": "5ddf3e4f81639be705bfc86d4babe8949547e52f643ed45ebb6e5b2836f98d5a"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper3-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 227,
+    "sha256": "9626b2b83d4c82ad6d8dd375c1a4672f0ffe9a75e0c4a27af5df8a03700c6b11"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper4-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 18722,
+    "sha256": "ac108a5538742b9c818a28e588b4f20b0df7c9a1ad3ac1a7c3e05770e6b08fdb"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper4-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 227,
+    "sha256": "9626b2b83d4c82ad6d8dd375c1a4672f0ffe9a75e0c4a27af5df8a03700c6b11"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper5-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 35852,
+    "sha256": "5ef46a6d1e4c09d7d84e3d6bcdffe335d27b8ec3173c6bebf53bd70971d62b58"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper5-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 227,
+    "sha256": "9626b2b83d4c82ad6d8dd375c1a4672f0ffe9a75e0c4a27af5df8a03700c6b11"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper6-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 17604,
+    "sha256": "2fec39c1db1d2eb87678235fa32dc3faba7fe244b4fae427158425b75dd48215"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper6-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 730,
+    "sha256": "0e2080e1e2dce75c7078e5a8ce82234388085a783c20fffde055282b1cee8424"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper7-scheduler-edp.c",
+    "status": 200,
+    "method": "GET",
+    "size": 51667,
+    "sha256": "e564bf5577586d85192669d1328c8f406edddc55bb6e5c18835af19700cddab7"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper7-scheduler-perf.c",
+    "status": 200,
+    "method": "GET",
+    "size": 53733,
+    "sha256": "503ad8d6466db0b603a909f07fa7dbab6d4900a62d168a95b09e7ead2af0ec1e"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper7-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 227,
+    "sha256": "9626b2b83d4c82ad6d8dd375c1a4672f0ffe9a75e0c4a27af5df8a03700c6b11"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper9-scheduler.c",
+    "status": 200,
+    "method": "GET",
+    "size": 12191,
+    "sha256": "64a38239b1d5b64a94e80fd574eceb716b5873635ac67a93ff65430fa98e61aa"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/code/paper9-scheduler.h",
+    "status": 200,
+    "method": "GET",
+    "size": 372,
+    "sha256": "f83b837588030f6f31569cc1ba64217c64a08166921ec8f46d100b1482abf0f3"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/jwac_msc_workloads_first18_workloads.tar.gz",
+    "status": 200,
+    "method": "HEAD",
+    "size": 395822692,
+    "sha256": ""
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/jwac_msc_workloads_last_14_workloads.tar.gz",
+    "status": 200,
+    "method": "HEAD",
+    "size": 240547998,
+    "sha256": ""
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/results_table.html",
+    "status": 200,
+    "method": "GET",
+    "size": 16000,
+    "sha256": "da8b8c897c1808e3f2d12b0364621ec88636531ca32f5631218f86d837e84928"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/jwac12/runscript2.txt",
+    "status": 200,
+    "method": "GET",
+    "size": 10513,
+    "sha256": "e47a4c4b206175b6aaa4b38a9b18795a6278ee870892207346a904bc6396baf5"
+  },
+  {
+    "url": "https://users.cs.utah.edu/~rajeev/usimm-v1.3.tar.gz",
+    "status": 200,
+    "method": "HEAD",
+    "size": 396108783,
+    "sha256": ""
+  }
+]

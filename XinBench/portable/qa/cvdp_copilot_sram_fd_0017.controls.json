@@ -1,0 +1,42 @@
+{
+  "id": "cvdp_copilot_sram_fd_0017",
+  "prompt_sha256": "439643b9b9994ddfaf785badc74ecf2362fd72b32512e7917b172c9ef700e61a",
+  "ok": true,
+  "blocker": "",
+  "controls": [
+    {
+      "status": "metric",
+      "metric": "BLEU-2",
+      "value": 1.0,
+      "rouge2": 1.0,
+      "dual_pass": true,
+      "category": 6,
+      "mode": "identity",
+      "answer_sha256": "d577e26ad965485f03b691bc6c2fde5598e025917b80e30da5951b987b0ec71e",
+      "seconds": 34.289
+    },
+    {
+      "status": "metric",
+      "metric": "BLEU-2",
+      "value": 0,
+      "rouge2": 0.0,
+      "dual_pass": false,
+      "category": 6,
+      "mode": "empty",
+      "answer_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "seconds": 0.002
+    },
+    {
+      "status": "metric",
+      "metric": "BLEU-2",
+      "value": 0,
+      "rouge2": 0.0,
+      "dual_pass": false,
+      "category": 6,
+      "mode": "wrong",
+      "answer_sha256": "67e1916262e946a944a0f7194e797ef8feaee9edfe5aa344c5ee1177a101aec1",
+      "seconds": 0.006
+    }
+  ],
+  "seconds": 34.297
+}

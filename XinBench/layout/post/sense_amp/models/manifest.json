@@ -1,0 +1,29 @@
+{
+  "files": {
+    "tran_models/models_nom/NMOS_VTG.inc": {
+      "sha256": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197",
+      "format": "text",
+      "bytes": 5507
+    },
+    "tran_models/models_nom/NMOS_VTL.inc": {
+      "sha256": "1c80d86657f3b37c6c5465691b5de68883ad08797ccd2dc25c591ff1d0682426",
+      "format": "text",
+      "bytes": 5506
+    },
+    "tran_models/models_nom/PMOS_VTG.inc": {
+      "sha256": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1",
+      "format": "text",
+      "bytes": 5629
+    },
+    "tran_models/models_nom/PMOS_VTL.inc": {
+      "sha256": "9b5d6a5ffda16b8fb06f2a0b2824db8c8e1731275509e3bccedbe80994b1a430",
+      "format": "text",
+      "bytes": 5662
+    }
+  },
+  "provenance": {
+    "repository": "https://github.com/VLSIDA/OpenRAM.git",
+    "commit": "2f7b3866418ac1ce17ad959207a1489033d8c577",
+    "license": "Apache-2.0 notice in technology/freepdk45/models/APACHE-LICENSE-2.0.txt"
+  }
+}

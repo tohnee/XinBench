@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "2120e6d9fd863ea10ab267bdc10c8c9b8299fdc5544228c2e4601050acfeba48",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16848,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 210,
+    "reasoning_output_tokens": 187
+  },
+  "answer": "[-2,0,0,3,0,5,1,5]",
+  "answer_sha256": "82ebddbbf6cd97ed110b41105540f0019958d4140d49a709f88de94539c0cd5b",
+  "id": "DEV-OR-02",
+  "ticket": "e31932f2900c6acff988f0cc12222a4d90b3c78265d3b0181777368192d4014a",
+  "end": "2026-12-29T16:42:55.269000+00:00",
+  "seconds": 50.013,
+  "receipt_sha256": "889712b9222263ed081a99a8e3f758ecd15007c671910fada297ca9febd606b0"
+}

@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-12-29T16:33:41.135291+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "02-fab",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "c3ba7c14c97a5e0a135b0cb8d14ce2afb8edeb4598db4052a3f7bb7257bff384",
+    "private": "738e2badd62d0a4c574148b487d2dcb71e5ea10a57173627b14194b7f9d1e668",
+    "ids": [
+      "FAB-SEM-01",
+      "FAB-SEM-02",
+      "FAB-GAA-01",
+      "FAB-GAA-02",
+      "FAB-NAND-01",
+      "FAB-NAND-02"
+    ]
+  },
+  "digest": "c48d4d61ff8e6da021332869ef8d8013d01c57301dc52df64036f9eab91af9bc"
+}

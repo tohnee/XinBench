@@ -1,0 +1,23 @@
+{
+  "command": [
+    "ngspice",
+    "-b",
+    "-o",
+    "ngspice.log",
+    "deck.spice"
+  ],
+  "returncode": 0,
+  "missing": [],
+  "outputs": {
+    "ngspice.log": {
+      "sha256": "23c64c2bed4aff10da634dc78a65822f4266fa7fc37261dde9318d28381cbd0e",
+      "format": "text",
+      "bytes": 1369
+    },
+    "waveform.raw": {
+      "sha256": "09d0efc0c48091100cb2dc2e01bdc0554196b39604932cb39f1d326f6188300d",
+      "format": "ngspice-raw",
+      "bytes": 226109
+    }
+  }
+}

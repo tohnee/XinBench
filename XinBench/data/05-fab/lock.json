@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-12-29T16:33:41.219328+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "05-fab",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "1f9a3e37431e85d3f52e4a283c6218e5b3d359a2dc5f99b3418f70dcac42070a",
+    "private": "c9f9a16528e8ff17d05e1b3cf50a9f05704ddf6657e960e4de52e7ad77f69416",
+    "ids": [
+      "FAB-AMR-01",
+      "FAB-AMR-02",
+      "FAB-SECOM-01",
+      "FAB-SECOM-02",
+      "FAB-SMAT-01",
+      "FAB-SMAT-02",
+      "FAB-PHM16-01",
+      "FAB-PHM16-02",
+      "FAB-PHM18-01",
+      "FAB-PHM18-02"
+    ]
+  },
+  "digest": "6cae5c7875abfe53e6f69db06c3aa176b54a0502ee07b424a54fab8d9783b43b"
+}

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="518" viewBox="0 0 660 518">
+<rect width="660" height="518" rx="12" fill="#0c2532"/>
+<g font-family="Menlo,monospace" fill="#e5f7f4">
+<text x="23" y="30" font-size="17" font-weight="bold">write_driver</text>
+<text x="638" y="29" text-anchor="end" font-size="12">1550 × 1160 nm</text>
+<rect x="86.1422" y="270.3190" width="487.7155" height="154.1810" stroke="#5889b4" stroke-width=".75" stroke-opacity=".85" fill="#5889b4" fill-opacity="0.06"><title>L2  0,0  1550,490</title></rect>
+<rect x="86.1422" y="59.5000" width="487.7155" height="210.8190" stroke="#c6a7fe" stroke-width=".75" stroke-opacity=".85" fill="#c6a7fe" fill-opacity="0.12"><title>L3  0,490  1550,1160</title></rect>
+<rect x="86.1422" y="270.3190" width="217.1121" height="154.1810" stroke="#87dfc6" stroke-width=".75" stroke-opacity=".85" fill="#87dfc6" fill-opacity="0.14"><title>L4  0,0  690,490</title></rect>
+<rect x="303.2543" y="270.3190" width="53.4914" height="91.2500" stroke="#87dfc6" stroke-width=".75" stroke-opacity=".85" fill="#87dfc6" fill-opacity="0.14"><title>L4  690,200  860,490</title></rect>
+<rect x="356.7457" y="270.3190" width="217.1121" height="154.1810" stroke="#87dfc6" stroke-width=".75" stroke-opacity=".85" fill="#87dfc6" fill-opacity="0.14"><title>L4  860,0  1550,490</title></rect>
+<rect x="303.2543" y="59.5000" width="53.4914" height="62.9310" stroke="#87dfc6" stroke-width=".75" stroke-opacity=".85" fill="#87dfc6" fill-opacity="0.14"><title>L4  690,960  860,1160</title></rect>
+<rect x="303.2543" y="361.5690" width="53.4914" height="62.9310" stroke="#eaaed0" stroke-width=".75" stroke-opacity=".85" fill="#eaaed0" fill-opacity="0.16"><title>L5  690,0  860,200</title></rect>
+<rect x="86.1422" y="59.5000" width="217.1121" height="210.8190" stroke="#eaaed0" stroke-width=".75" stroke-opacity=".85" fill="#eaaed0" fill-opacity="0.16"><title>L5  0,490  690,1160</title></rect>
+<rect x="303.2543" y="122.4310" width="53.4914" height="147.8879" stroke="#eaaed0" stroke-width=".75" stroke-opacity=".85" fill="#eaaed0" fill-opacity="0.16"><title>L5  690,490  860,960</title></rect>
+<rect x="356.7457" y="59.5000" width="217.1121" height="210.8190" stroke="#eaaed0" stroke-width=".75" stroke-opacity=".85" fill="#eaaed0" fill-opacity="0.16"><title>L5  860,490  1550,1160</title></rect>
+<rect x="86.1422" y="59.5000" width="487.7155" height="365.0000" stroke="#f7db85" stroke-width=".75" stroke-opacity=".85" fill="#f7db85" fill-opacity="0.08"><title>L6  0,0  1550,1160</title></rect>
+<rect x="103.4483" y="350.5560" width="187.2198" height="56.6379" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  55,55  650,235</title></rect>
+<rect x="369.3319" y="350.5560" width="187.2198" height="56.6379" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  900,55  1495,235</title></rect>
+<rect x="315.8405" y="375.7284" width="28.3190" height="31.4655" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  730,55  820,155</title></rect>
+<rect x="103.4483" y="76.8060" width="187.2198" height="113.2759" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  55,745  650,1105</title></rect>
+<rect x="369.3319" y="76.8060" width="187.2198" height="113.2759" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  900,745  1495,1105</title></rect>
+<rect x="315.8405" y="76.8060" width="28.3190" height="31.4655" stroke="#58e3a7" stroke-width=".75" stroke-opacity=".85" fill="#58e3a7" fill-opacity="0.67"><title>L1  730,1005  820,1105</title></rect>
+<rect x="136.4871" y="59.5000" width="15.7328" height="365.0000" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  160,0  210,1160</title></rect>
+<rect x="136.4871" y="282.9052" width="36.1853" height="23.5991" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  160,375  275,450</title></rect>
+<rect x="202.5647" y="59.5000" width="15.7328" height="365.0000" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  370,0  420,1160</title></rect>
+<rect x="194.6983" y="234.1336" width="23.5991" height="23.5991" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  345,530  420,605</title></rect>
+<rect x="241.8966" y="286.0517" width="15.7328" height="138.4483" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  495,0  545,440</title></rect>
+<rect x="402.3707" y="286.0517" width="15.7328" height="138.4483" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1005,0  1055,440</title></rect>
+<rect x="241.8966" y="286.0517" width="176.2069" height="17.3060" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  495,385  1055,440</title></rect>
+<rect x="317.4138" y="286.0517" width="23.5991" height="28.3190" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  735,350  810,440</title></rect>
+<rect x="241.8966" y="59.5000" width="15.7328" height="195.0862" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  495,540  545,1160</title></rect>
+<rect x="402.3707" y="59.5000" width="15.7328" height="195.0862" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1005,540  1055,1160</title></rect>
+<rect x="241.8966" y="237.2802" width="176.2069" height="17.3060" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  495,540  1055,595</title></rect>
+<rect x="317.4138" y="226.2672" width="23.5991" height="28.3190" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  735,540  810,630</title></rect>
+<rect x="441.7026" y="59.5000" width="15.7328" height="365.0000" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1130,0  1180,1160</title></rect>
+<rect x="441.7026" y="234.1336" width="23.5991" height="23.5991" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1130,530  1205,605</title></rect>
+<rect x="507.7802" y="59.5000" width="15.7328" height="365.0000" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1340,0  1390,1160</title></rect>
+<rect x="487.3276" y="282.9052" width="36.1853" height="23.5991" stroke="#ff8561" stroke-width=".75" stroke-opacity=".85" fill="#ff8561" fill-opacity="0.84"><title>L9  1275,375  1390,450</title></rect>
+<rect x="166.3793" y="404.0474" width="327.2414" height="20.4526" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  255,0  1295,65</title></rect>
+<rect x="166.3793" y="371.0086" width="23.5991" height="53.4914" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  255,0  330,170</title></rect>
+<rect x="317.4138" y="371.0086" width="23.5991" height="53.4914" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  735,0  810,170</title></rect>
+<rect x="470.0216" y="371.0086" width="23.5991" height="53.4914" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  1220,0  1295,170</title></rect>
+<rect x="166.3793" y="59.5000" width="327.2414" height="23.5991" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  255,1085  1295,1160</title></rect>
+<rect x="166.3793" y="59.5000" width="23.5991" height="119.5690" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  255,780  330,1160</title></rect>
+<rect x="317.4138" y="59.5000" width="23.5991" height="56.6379" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  735,980  810,1160</title></rect>
+<rect x="470.0216" y="59.5000" width="23.5991" height="119.5690" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  1220,780  1295,1160</title></rect>
+<rect x="103.4483" y="125.5776" width="23.5991" height="267.4569" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  55,100  130,950</title></rect>
+<rect x="103.4483" y="202.6681" width="114.8491" height="23.5991" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  55,630  420,705</title></rect>
+<rect x="194.6983" y="202.6681" width="23.5991" height="66.0776" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  345,495  420,705</title></rect>
+<rect x="532.9526" y="125.5776" width="23.5991" height="267.4569" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  1420,100  1495,950</title></rect>
+<rect x="267.0690" y="103.5517" width="23.5991" height="280.0431" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  575,130  650,1020</title></rect>
+<rect x="369.3319" y="103.5517" width="23.5991" height="280.0431" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  900,130  975,1020</title></rect>
+<rect x="149.0733" y="248.2931" width="23.5991" height="69.2241" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  200,340  275,560</title></rect>
+<rect x="441.7026" y="223.1207" width="23.5991" height="70.7974" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  1130,415  1205,640</title></rect>
+<rect x="317.4138" y="281.3319" width="23.5991" height="67.6509" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  735,240  810,455</title></rect>
+<rect x="487.3276" y="271.8922" width="23.5991" height="77.0905" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  1275,240  1350,485</title></rect>
+<rect x="317.4138" y="186.9353" width="23.5991" height="72.3707" stroke="#4997f2" stroke-width=".75" stroke-opacity=".85" fill="#4997f2" fill-opacity="0.56"><title>L11  735,525  810,755</title></rect>
+<rect x="150.6466" y="260.8793" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  205,455  270,520</title></rect>
+<rect x="443.2759" y="260.8793" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  1135,455  1200,520</title></rect>
+<rect x="318.9871" y="315.9440" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  740,280  805,345</title></rect>
+<rect x="488.9009" y="315.9440" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  1280,280  1345,345</title></rect>
+<rect x="318.9871" y="199.5216" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  740,650  805,715</title></rect>
+<rect x="534.5259" y="199.5216" width="20.4526" height="20.4526" stroke="#f4e6a7" stroke-width=".75" stroke-opacity=".85" fill="#f4e6a7" fill-opacity="0.91"><title>L12  1425,650  1490,715</title></rect>
+<rect x="306.4009" y="314.3707" width="215.5388" height="23.5991" stroke="#ffcf60" stroke-width=".75" stroke-opacity=".85" fill="#ffcf60" fill-opacity="0.57"><title>L13  700,275  1385,350</title></rect>
+<rect x="138.0603" y="259.3060" width="338.2543" height="23.5991" stroke="#ffcf60" stroke-width=".75" stroke-opacity=".85" fill="#ffcf60" fill-opacity="0.57"><title>L13  165,450  1240,525</title></rect>
+<rect x="306.4009" y="197.9483" width="261.1638" height="23.5991" stroke="#ffcf60" stroke-width=".75" stroke-opacity=".85" fill="#ffcf60" fill-opacity="0.57"><title>L13  700,645  1530,720</title></rect>
+<rect x="105.0216" y="359.9957" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  60,140  125,205</title></rect>
+<rect x="167.9526" y="383.5948" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  260,65  325,130</title></rect>
+<rect x="268.6422" y="352.1293" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  580,165  645,230</title></rect>
+<rect x="318.9871" y="383.5948" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  740,65  805,130</title></rect>
+<rect x="370.9052" y="352.1293" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  905,165  970,230</title></rect>
+<rect x="471.5948" y="383.5948" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1225,65  1290,130</title></rect>
+<rect x="534.5259" y="359.9957" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1425,140  1490,205</title></rect>
+<rect x="105.0216" y="138.1638" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  60,845  125,910</title></rect>
+<rect x="167.9526" y="146.0302" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  260,820  325,885</title></rect>
+<rect x="167.9526" y="95.6853" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  260,980  325,1045</title></rect>
+<rect x="268.6422" y="163.3362" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  580,765  645,830</title></rect>
+<rect x="268.6422" y="116.1379" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  580,915  645,980</title></rect>
+<rect x="318.9871" y="83.0991" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  740,1020  805,1085</title></rect>
+<rect x="370.9052" y="163.3362" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  905,765  970,830</title></rect>
+<rect x="370.9052" y="116.1379" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  905,915  970,980</title></rect>
+<rect x="471.5948" y="146.0302" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1225,820  1290,885</title></rect>
+<rect x="471.5948" y="95.6853" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1225,980  1290,1045</title></rect>
+<rect x="534.5259" y="138.1638" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1425,845  1490,910</title></rect>
+<rect x="150.6466" y="284.4784" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  205,380  270,445</title></rect>
+<rect x="196.2716" y="235.7069" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  350,535  415,600</title></rect>
+<rect x="318.9871" y="292.3448" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  740,355  805,420</title></rect>
+<rect x="318.9871" y="227.8405" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  740,560  805,625</title></rect>
+<rect x="443.2759" y="235.7069" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1135,535  1200,600</title></rect>
+<rect x="488.9009" y="284.4784" width="20.4526" height="20.4526" stroke="#fffceb" stroke-width=".75" stroke-opacity=".85" fill="#fffceb" fill-opacity="0.88"><title>L10  1280,380  1345,445</title></rect>
+<text x="182.112" y="275.892" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">din</text>
+<text x="278.082" y="233.414" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">bl</text>
+<text x="380.345" y="233.414" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">br</text>
+<text x="429.116" y="330.957" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">wen</text>
+<text x="306.401" y="76.086" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">vdd</text>
+<text x="306.401" y="419.060" stroke="#0c2532" stroke-width="3" paint-order="stroke" text-anchor="middle" font-size="13" font-weight="bold">gnd</text>
+<rect x="23" y="473" width="9" height="9" fill="#58e3a7"/><text x="38" y="482" font-size="11">active</text>
+<rect x="108" y="473" width="9" height="9" fill="#ff8561"/><text x="123" y="482" font-size="11">poly</text>
+<rect x="193" y="473" width="9" height="9" fill="#fffceb"/><text x="208" y="482" font-size="11">contact</text>
+<rect x="278" y="473" width="9" height="9" fill="#4997f2"/><text x="293" y="482" font-size="11">M1</text>
+<rect x="363" y="473" width="9" height="9" fill="#ffcf60"/><text x="378" y="482" font-size="11">M2</text>
+<path d="M567.07 470 H630" stroke="#f3ffff" stroke-width="2"/><text x="630" y="491" font-size="11" text-anchor="end">200 nm</text>
+</g></svg>

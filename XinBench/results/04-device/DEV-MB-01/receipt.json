@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "1ad0818fc4c7c45f7c787ec0f78cf163b63f7cd88faca2dfeea48989b05117d1",
+  "stderr_digest": "57960a92609f09ae00a6e8ee465c229b828f09961712566569bd6bb69b481495",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16796,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 316,
+    "reasoning_output_tokens": 289
+  },
+  "answer": "[1,4,2,3,1,0,0,0,0,1]",
+  "answer_sha256": "4180bed29549d75ab8bbb5744a44e056c7941ab49eafd3e5fb9b5d1ac3795b1d",
+  "id": "DEV-MB-01",
+  "ticket": "aa101bf4f9203cede170f652c7b8ac9b4a6d3b1e8f02d70b4b8ed0b7c8b27058",
+  "end": "2026-12-29T16:43:29.725279+00:00",
+  "seconds": 71.819,
+  "receipt_sha256": "293d9cea339a5b3b5e4e2e5b887bd0e0c58497d2f5052f80638bc1f7f81a0706"
+}

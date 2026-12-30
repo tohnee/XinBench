@@ -1,0 +1,13 @@
+{
+  "version": "3.11.7 (main, Dec  4 2023, 18:10:11) [Clang 15.0.0 (clang-1500.1.0.2.5)]",
+  "bira": {
+    "url": "https://raw.githubusercontent.com/ranaumarnadeem/autoMBIST/4aa04267b894d54b10ba1c13a2f71c8726257e30/src/autombist/repair/bira.py",
+    "sha256": "f558b58f5200d9e6868010f4e11536f61814f55913016c9102ac9ce9294faab6"
+  },
+  "types": {
+    "url": "https://raw.githubusercontent.com/ranaumarnadeem/autoMBIST/4aa04267b894d54b10ba1c13a2f71c8726257e30/src/autombist/repair/types.py",
+    "sha256": "93660ee07b8fe08b008f4d96ae94b986e0d273250a90cd114d6d8a8d22e7bbad"
+  },
+  "assertions": "analyze + verify_solution + unique exhaustive 2x2 allocation",
+  "result": "DEV-MB-01 [1, 4, 2, 3, 1, 0, 0, 0, 0, 1]"
+}

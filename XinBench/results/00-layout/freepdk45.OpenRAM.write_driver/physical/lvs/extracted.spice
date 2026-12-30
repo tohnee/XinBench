@@ -1,0 +1,42 @@
+
+* cell write_driver
+* pin bl
+* pin br
+* pin din
+* pin gnd
+* pin vdd
+* pin wen
+.SUBCKT write_driver 5 6 1 12 11 2
+* net 1 din
+* net 2 wen
+* net 5 bl
+* net 6 br
+* net 11 vdd
+* net 12 gnd
+* device instance $1 r0 *1 1.03,0.925 PMOS_VTG
+M$1 7 3 6 11 PMOS_VTG L=0.05U W=0.36U AS=0.0378P AD=0.0135P PS=0.93U PD=0.435U
+* device instance $2 r0 *1 1.155,0.925 PMOS_VTG
+M$2 11 1 7 11 PMOS_VTG L=0.05U W=0.36U AS=0.0135P AD=0.0288P PS=0.435U PD=0.52U
+* device instance $3 r0 *1 1.365,0.925 PMOS_VTG
+M$3 3 2 11 11 PMOS_VTG L=0.05U W=0.36U AS=0.0288P AD=0.0378P PS=0.52U PD=0.93U
+* device instance $4 r0 *1 0.185,0.925 PMOS_VTG
+M$4 11 1 4 11 PMOS_VTG L=0.05U W=0.36U AS=0.0378P AD=0.0288P PS=0.93U PD=0.52U
+* device instance $5 r0 *1 0.395,0.925 PMOS_VTG
+M$5 8 4 11 11 PMOS_VTG L=0.05U W=0.36U AS=0.0288P AD=0.0135P PS=0.52U PD=0.435U
+* device instance $6 r0 *1 0.52,0.925 PMOS_VTG
+M$6 5 3 8 11 PMOS_VTG L=0.05U W=0.36U AS=0.0135P AD=0.0378P PS=0.435U PD=0.93U
+* device instance $7 r0 *1 1.03,0.145 NMOS_VTG
+M$7 9 2 6 12 NMOS_VTG L=0.05U W=0.18U AS=0.0189P AD=0.00675P PS=0.57U PD=0.255U
+* device instance $8 r0 *1 1.155,0.145 NMOS_VTG
+M$8 12 1 9 12 NMOS_VTG L=0.05U W=0.18U AS=0.00675P AD=0.0144P PS=0.255U PD=0.34U
+* device instance $9 r0 *1 1.365,0.145 NMOS_VTG
+M$9 3 2 12 12 NMOS_VTG L=0.05U W=0.18U AS=0.0144P AD=0.0189P PS=0.34U PD=0.57U
+* device instance $10 r0 *1 0.185,0.145 NMOS_VTG
+M$10 12 1 4 12 NMOS_VTG L=0.05U W=0.18U AS=0.0189P AD=0.0144P PS=0.57U PD=0.34U
+* device instance $11 r0 *1 0.395,0.145 NMOS_VTG
+M$11 10 4 12 12 NMOS_VTG L=0.05U W=0.18U AS=0.0144P AD=0.00675P PS=0.34U
++ PD=0.255U
+* device instance $12 r0 *1 0.52,0.145 NMOS_VTG
+M$12 5 2 10 12 NMOS_VTG L=0.05U W=0.18U AS=0.00675P AD=0.0189P PS=0.255U
++ PD=0.57U
+.ENDS write_driver

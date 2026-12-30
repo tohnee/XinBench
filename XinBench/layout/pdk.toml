@@ -1,0 +1,513 @@
+[agent]
+id = "freepdk45"
+support_profiles = [
+    "models",
+    "klayout",
+    "openram-physical",
+    "openram-models",
+    "magic-vtg",
+    "magic-vtl",
+]
+
+[agent.sources.freepdk45]
+installation = true
+path = "freepdk45"
+# Reviewed tool resources only; upstream libraries/examples contain task solutions.
+paths = [
+    "libs.tech/klayout/tech",
+    "libs.tech/klayout/LICENSE",
+    "libs.tech/klayout/README.md",
+    "libs.tech/magic",
+    "libs.tech/netgen",
+    "libs.tech/ngspice",
+]
+
+[agent.environment]
+ICLAYOUT_BENCH_PDK = "freepdk45"
+PDK_ROOT = "/resources/pdks"
+PDK_PATH = "/resources/pdks/freepdk45"
+KLAYOUT_PATH = "/resources/pdks/freepdk45/libs.tech/klayout"
+
+[source]
+repository = "https://github.com/rjordans/freepdk45-open-pdks.git"
+commit = "784b1a483a5f4de362d6f3629378de1199453f3c"
+license = "Component licenses in libs.tech/klayout/LICENSE and libs.tech/ngspice/APACHE-LICENSE-2.0.txt"
+
+[profiles.klayout.files."upstream/drc.lydrc"]
+path = "freepdk45/libs.tech/klayout/tech/freepdk45/drc/drc_freepdk45.lydrc"
+format = "text"
+
+[profiles.klayout.files."upstream/lvs.lylvs"]
+path = "freepdk45/libs.tech/klayout/tech/freepdk45/lvs/lvs_freepdk45.lylvs"
+format = "text"
+
+[profiles.klayout.files."LICENSE.klayout"]
+path = "freepdk45/libs.tech/klayout/LICENSE"
+format = "text"
+
+[profiles.models.files.tran_models]
+path = "freepdk45/libs.tech/ngspice/tran_models"
+format = "directory"
+
+[profiles.magic-vtg.files."freepdk45.tech"]
+path = "freepdk45/libs.tech/magic/freepdk45.tech"
+format = "text"
+
+[[profiles.magic-vtg.files."freepdk45.tech".replace]]
+old = "device msubcircuit pmos pfet *pdiff *pdiff nwell error l=l w=w"
+new = "device mosfet PMOS_VTG pfet pdiff,pdc nwell"
+
+[[profiles.magic-vtg.files."freepdk45.tech".replace]]
+old = "device msubcircuit nmos nfet *ndiff *ndiff psub,space/w error l=l w=w"
+new = "device mosfet NMOS_VTG nfet ndiff,ndc psub,space/w"
+
+[[profiles.magic-vtg.files."freepdk45.tech".replace]]
+old = " lambda  0.025"
+new = " lambda  2.5"
+
+[profiles.magic-vtl.files."freepdk45.tech"]
+path = "freepdk45/libs.tech/magic/freepdk45.tech"
+format = "text"
+
+[[profiles.magic-vtl.files."freepdk45.tech".replace]]
+old = "device msubcircuit pmos pfet *pdiff *pdiff nwell error l=l w=w"
+new = "device mosfet PMOS_VTL pfet pdiff,pdc nwell"
+
+[[profiles.magic-vtl.files."freepdk45.tech".replace]]
+old = "device msubcircuit nmos nfet *ndiff *ndiff psub,space/w error l=l w=w"
+new = "device mosfet NMOS_VTL nfet ndiff,ndc psub,space/w"
+
+[[profiles.magic-vtl.files."freepdk45.tech".replace]]
+old = " lambda  0.025"
+new = " lambda  2.5"
+
+[backends.drc]
+type = "klayout-docker"
+
+[backends.drc.settings]
+image = "iclayout-eda-open:local"
+timeout_seconds = 120
+check = "drc"
+support = "klayout"
+deck = "upstream/drc.lydrc"
+required_categories = [
+    "'WELL.1'",
+    "'WELL.3'",
+    "'WELL.4'",
+    "'VT.1'",
+    "'POLY.1'",
+    "'POLY.3'",
+    "'POLY.4'",
+    "'POLY.5'",
+    "'POLY.6'",
+    "'ACTIVE.1'",
+    "'ACTIVE.2'",
+    "'ACTIVE.3'",
+    "'ACTIVE.4'",
+    "'IMPLANT.1'",
+    "'IMPLANT.2'",
+    "'IMPLANT.3'",
+    "'IMPLANT.4'",
+    "'IMPLANT.5'",
+    "'CONTACT.1'",
+    "'CONTACT.2'",
+    "'CONTACT.3'",
+    "'CONTACT.4'",
+    "'CONTACT.5'",
+    "'CONTACT.6'",
+    "'METAL1.1'",
+    "'METAL1.2'",
+    "'METAL1.3'",
+    "'METAL1.4'",
+    "'METAL1.5'",
+    "'METAL1.6'",
+    "'METAL1.7'",
+    "'METAL1.8'",
+    "'METAL1.9'",
+    "'VIA1.1'",
+    "'VIA1.2'",
+    "'VIA1.3'",
+    "'VIA1.4'",
+    "'METAL2.1'",
+    "'METAL2.2'",
+    "'METAL2.3'",
+    "'METAL2.4'",
+    "'METAL2.5'",
+    "'METAL2.6'",
+    "'METAL2.7'",
+    "'METAL2.8'",
+    "'METAL2.9'",
+    "'VIA2.1'",
+    "'VIA2.2'",
+    "'VIA2.3'",
+    "'VIA2.4'",
+    "'METAL3.1'",
+    "'METAL3.2'",
+    "'METAL3.3'",
+    "'METAL3.4'",
+    "'METAL3.5'",
+    "'METAL3.6'",
+    "'METAL3.7'",
+    "'METAL3.8'",
+    "'METAL3.9'",
+    "'VIA3.1'",
+    "'VIA3.2'",
+    "'VIA3.3'",
+    "'VIA3.4'",
+    "'METAL4.1'",
+    "'METAL4.2'",
+    "'METAL4.6'",
+    "'METAL4.7'",
+    "'METAL4.8'",
+    "'VIA4.1'",
+    "'VIA4.2'",
+    "'VIA4.3'",
+    "'VIA4.4'",
+    "'METAL5.1'",
+    "'METAL5.2'",
+    "'METAL5.6'",
+    "'METAL5.7'",
+    "'METAL5.8'",
+    "'VIA5.1'",
+    "'VIA5.2'",
+    "'VIA5.3'",
+    "'VIA5.4'",
+    "'METAL6.1'",
+    "'METAL6.2'",
+    "'METAL6.6'",
+    "'METAL6.7'",
+    "'METAL6.8'",
+    "'VIA6.1'",
+    "'VIA6.2'",
+    "'VIA6.3'",
+    "'VIA6.4'",
+    "'METAL7.1'",
+    "'METAL7.2'",
+    "'METAL7.7'",
+    "'METAL7.8'",
+    "'METAL7.9'",
+    "'VIA7.3'",
+    "'VIA7.4'",
+    "'METAL8.1'",
+    "'METAL8.2'",
+    "'METAL8.7'",
+    "'METAL8.8'",
+    "'METAL8.9'",
+    "'VIA8.1'",
+    "'VIA8.2'",
+    "'VIA8.3'",
+    "'VIA8.4'",
+    "'METAL9.1'",
+    "'METAL9.2'",
+    "'METAL9.7'",
+    "'METAL9.8'",
+    "'METAL9.9'",
+    "'VIA9.1'",
+    "'VIA9.2'",
+    "'VIA9.3'",
+    "'VIA9.4'",
+    "'METAL10.1'",
+    "'METAL10.2'",
+    "'METAL10.7'",
+    "'METAL10.8'",
+    "'METAL10.9'",
+    "'GRID: vertexes on layer well not on grid of 0.0025'",
+    "'GRID: vertexes on layer active not on grid of 0.0025'",
+    "'GRID: vertexes on layer vtg not on grid of 0.0025'",
+    "'GRID: vertexes on layer vth not on grid of 0.0025'",
+    "'GRID: vertexes on layer pplus not on grid of 0.0025'",
+    "'GRID: vertexes on layer nplus not on grid of 0.0025'",
+    "'GRID: vertexes on layer poly not on grid of 0.0025'",
+    "'GRID: vertexes on layer thkox not on grid of 0.0025'",
+    "'GRID: vertexes on layer cont not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal1 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via1 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal2 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via2 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal3 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via3 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal4 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via4 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal5 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via5 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal6 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via6 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal7 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via7 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal8 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via8 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal9 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via9 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal10 not on grid of 0.0025'",
+    "METAL1_ANTENNA",
+    "METAL2_ANTENNA",
+    "METAL3_ANTENNA",
+    "METAL4_ANTENNA",
+    "METAL5_ANTENNA",
+    "METAL6_ANTENNA",
+    "METAL7_ANTENNA",
+    "METAL8_ANTENNA",
+    "METAL9_ANTENNA",
+    "METAL10_ANTENNA",
+]
+
+[backends.drc.support_profiles]
+support = "klayout"
+
+[backends.lvs]
+type = "klayout-docker"
+support_profiles = { support = "klayout" }
+
+[backends.lvs.settings]
+image = "iclayout-eda-open:local"
+check = "lvs"
+support = "klayout"
+deck = "upstream/lvs.lylvs"
+default_report = "lvs_report.lvsdb"
+flatten = true
+timeout_seconds = 120
+
+[backends.lvs.settings.layer_names]
+metal1 = "metal1"
+
+# Standard cells retain upstream pin correspondence; full truth-table jobs check the public interface.
+[backends.lvs-standard-cell]
+type = "klayout-docker"
+support_profiles = { support = "klayout" }
+
+[backends.lvs-standard-cell.settings]
+image = "iclayout-eda-open:local"
+check = "lvs"
+support = "klayout"
+deck = "upstream/lvs.lylvs"
+default_report = "lvs_report.lvsdb"
+flatten = true
+port_matching = "native"
+timeout_seconds = 120
+
+[backends.lvs-standard-cell.settings.layer_names]
+metal1 = "metal1"
+
+# Official OpenRAM physical rules and model resources; selected by OpenRAM cases.
+[profiles.openram-physical.source]
+repository = "https://github.com/VLSIDA/OpenRAM.git"
+commit = "2f7b3866418ac1ce17ad959207a1489033d8c577"
+license = "BSD-3-Clause"
+
+[profiles.openram-physical.files."upstream/drc.lydrc"]
+path = "technology/freepdk45/tech/freepdk45.lydrc"
+format = "text"
+
+[profiles.openram-physical.files."upstream/lvs.lylvs"]
+path = "technology/freepdk45/tech/freepdk45.lylvs"
+format = "text"
+
+[profiles.openram-physical.files."LICENSE.openram"]
+path = "LICENSE"
+format = "text"
+
+[profiles.openram-models.source]
+repository = "https://github.com/VLSIDA/OpenRAM.git"
+commit = "2f7b3866418ac1ce17ad959207a1489033d8c577"
+license = "Apache-2.0 notice in technology/freepdk45/models/APACHE-LICENSE-2.0.txt"
+
+[profiles.openram-models.files.tran_models]
+path = "technology/freepdk45/models/tran_models"
+format = "directory"
+
+[profiles.openram-models.files."APACHE-LICENSE-2.0.txt"]
+path = "technology/freepdk45/models/APACHE-LICENSE-2.0.txt"
+format = "text"
+
+[backends.openram-drc]
+type = "klayout-docker"
+
+[backends.openram-drc.settings]
+image = "iclayout-eda-open:local"
+timeout_seconds = 120
+check = "drc"
+support = "openram-physical"
+deck = "upstream/drc.lydrc"
+required_categories = [
+    "'ACTIVE.1'",
+    "'ACTIVE.2'",
+    "'ACTIVE.3'",
+    "'ACTIVE.4'",
+    "'CONTACT.1'",
+    "'CONTACT.2'",
+    "'CONTACT.3'",
+    "'CONTACT.4'",
+    "'CONTACT.5'",
+    "'CONTACT.6'",
+    "'GRID: vertexes on layer active not on grid of 0.0025'",
+    "'GRID: vertexes on layer cont not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal1 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal10 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal2 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal3 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal4 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal5 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal6 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal7 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal8 not on grid of 0.0025'",
+    "'GRID: vertexes on layer metal9 not on grid of 0.0025'",
+    "'GRID: vertexes on layer nplus not on grid of 0.0025'",
+    "'GRID: vertexes on layer poly not on grid of 0.0025'",
+    "'GRID: vertexes on layer pplus not on grid of 0.0025'",
+    "'GRID: vertexes on layer thkox not on grid of 0.0025'",
+    "'GRID: vertexes on layer via1 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via2 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via3 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via4 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via5 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via6 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via7 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via8 not on grid of 0.0025'",
+    "'GRID: vertexes on layer via9 not on grid of 0.0025'",
+    "'GRID: vertexes on layer vtg not on grid of 0.0025'",
+    "'GRID: vertexes on layer vth not on grid of 0.0025'",
+    "'GRID: vertexes on layer well not on grid of 0.0025'",
+    "'IMPLANT.1'",
+    "'IMPLANT.2'",
+    "'IMPLANT.3'",
+    "'IMPLANT.4'",
+    "'IMPLANT.5'",
+    "'METAL1.1'",
+    "'METAL1.2'",
+    "'METAL1.3'",
+    "'METAL1.4'",
+    "'METAL1.5'",
+    "'METAL1.6'",
+    "'METAL1.7'",
+    "'METAL1.8'",
+    "'METAL1.9'",
+    "'METAL10.1'",
+    "'METAL10.2'",
+    "'METAL10.7'",
+    "'METAL10.8'",
+    "'METAL10.9'",
+    "'METAL2.1'",
+    "'METAL2.2'",
+    "'METAL2.3'",
+    "'METAL2.4'",
+    "'METAL2.5'",
+    "'METAL2.6'",
+    "'METAL2.7'",
+    "'METAL2.8'",
+    "'METAL2.9'",
+    "'METAL3.1'",
+    "'METAL3.2'",
+    "'METAL3.3'",
+    "'METAL3.4'",
+    "'METAL3.5'",
+    "'METAL3.6'",
+    "'METAL3.7'",
+    "'METAL3.8'",
+    "'METAL3.9'",
+    "'METAL4.1'",
+    "'METAL4.2'",
+    "'METAL4.6'",
+    "'METAL4.7'",
+    "'METAL4.8'",
+    "'METAL5.1'",
+    "'METAL5.2'",
+    "'METAL5.6'",
+    "'METAL5.7'",
+    "'METAL5.8'",
+    "'METAL6.1'",
+    "'METAL6.2'",
+    "'METAL6.6'",
+    "'METAL6.7'",
+    "'METAL6.8'",
+    "'METAL7.1'",
+    "'METAL7.2'",
+    "'METAL7.7'",
+    "'METAL7.8'",
+    "'METAL7.9'",
+    "'METAL8.1'",
+    "'METAL8.2'",
+    "'METAL8.7'",
+    "'METAL8.8'",
+    "'METAL8.9'",
+    "'METAL9.1'",
+    "'METAL9.2'",
+    "'METAL9.7'",
+    "'METAL9.8'",
+    "'METAL9.9'",
+    "'POLY.1'",
+    "'POLY.3'",
+    "'POLY.4'",
+    "'POLY.5'",
+    "'POLY.6'",
+    "'VIA1.1'",
+    "'VIA1.2'",
+    "'VIA1.3'",
+    "'VIA1.4'",
+    "'VIA2.1'",
+    "'VIA2.2'",
+    "'VIA2.3'",
+    "'VIA2.4'",
+    "'VIA3.1'",
+    "'VIA3.2'",
+    "'VIA3.3'",
+    "'VIA3.4'",
+    "'VIA4.1'",
+    "'VIA4.2'",
+    "'VIA4.3'",
+    "'VIA4.4'",
+    "'VIA5.1'",
+    "'VIA5.2'",
+    "'VIA5.3'",
+    "'VIA5.4'",
+    "'VIA6.1'",
+    "'VIA6.2'",
+    "'VIA6.3'",
+    "'VIA6.4'",
+    "'VIA7.3'",
+    "'VIA7.4'",
+    "'VIA8.1'",
+    "'VIA8.2'",
+    "'VIA8.3'",
+    "'VIA8.4'",
+    "'VIA9.1'",
+    "'VIA9.2'",
+    "'VIA9.3'",
+    "'VIA9.4'",
+    "'VT.1'",
+    "'WELL.1'",
+    "'WELL.4'",
+    "METAL10_ANTENNA",
+    "METAL1_ANTENNA",
+    "METAL2_ANTENNA",
+    "METAL3_ANTENNA",
+    "METAL4_ANTENNA",
+    "METAL5_ANTENNA",
+    "METAL6_ANTENNA",
+    "METAL7_ANTENNA",
+    "METAL8_ANTENNA",
+    "METAL9_ANTENNA",
+]
+
+[backends.openram-drc.support_profiles]
+support = "openram-physical"
+
+[backends.openram-lvs]
+type = "klayout-docker"
+
+[backends.openram-lvs.support_profiles]
+support = "openram-physical"
+
+[backends.openram-lvs.settings]
+image = "iclayout-eda-open:local"
+check = "lvs"
+support = "openram-physical"
+deck = "upstream/lvs.lylvs"
+default_report = "lvs_report.lvsdb"
+flatten = true
+timeout_seconds = 120
+
+[backends.openram-lvs.settings.layer_names]
+metal1 = "metal1"
+
+[backends.openram-drc.settings.variables]
+output = "/workspace/report.db"

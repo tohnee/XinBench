@@ -1,0 +1,36 @@
+{
+  "stdout_digest": "8dad94c62f6f8f8cfb61fda45beffb66c1099451dd491cac5b59f4084cdf594e",
+  "stderr_digest": "ef1ac35c9297466650d8d1482f2fcdaa3b69ce83be977a3eb6c2e362f109361a",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "error",
+    "error",
+    "error",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16881,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 332,
+    "reasoning_output_tokens": 302
+  },
+  "answer": "[150.63345,236,244,241,240,235,237,238,4,2]",
+  "answer_sha256": "00d27721c2b02b13b873ab03a1f6ff0ccb61b65681f562ba02b431d8383ec24e",
+  "id": "FAB-SECOM-02",
+  "ticket": "6c8372ca2608ebeed596d1b4ee4ac0204585cb0d80e8eb5fd2ee252d153a58e7",
+  "end": "2026-12-29T16:48:56.151226+00:00",
+  "seconds": 150.619,
+  "receipt_sha256": "0dd7e7ba3c539ebd6ac1536b95a55a0efe5aedd4366cf6ff0610f29bf9750c19"
+}

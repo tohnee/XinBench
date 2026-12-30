@@ -1,0 +1,26 @@
+{
+  "answer": "397affe910eadd8f1d95998da63efb2e53963bd542de108b6f98a547b02328f3",
+  "ctrl": "aa9f72df671b8b4e6af0af8933b55140fef9b8b912aa41893ec40d8b301dbfbb",
+  "grader": "5041a9212fd70ef1b7fd358dc29d1ed929be45e560273a43641164acf62b05d6",
+  "result": {
+    "passed": true,
+    "score": 1.0,
+    "id": "cvdp_copilot_sram_fd_0017",
+    "status": "metric",
+    "metric": "BLEU-2",
+    "value": 0.47519096331149147,
+    "rouge2": 1.0,
+    "dual_pass": true,
+    "category": 6,
+    "mode": "lexical",
+    "answer_sha256": "397affe910eadd8f1d95998da63efb2e53963bd542de108b6f98a547b02328f3",
+    "prompt_sha256": "439643b9b9994ddfaf785badc74ecf2362fd72b32512e7917b172c9ef700e61a",
+    "control_sha256": "aa9f72df671b8b4e6af0af8933b55140fef9b8b912aa41893ec40d8b301dbfbb",
+    "score_type": "lexical_dual_pass",
+    "bleu2": 0.47519096331149147,
+    "threshold": "BLEU-2 > 0.40 AND ROUGE-2 > 0.40",
+    "seconds": 26.66
+  },
+  "at": "2026-12-29T16:39:40.875303+00:00",
+  "digest": "81d919ad0c9dd81872a3e65c2465af664532934e7729e3b722f9c53200f256a4"
+}

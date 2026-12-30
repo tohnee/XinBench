@@ -1,0 +1,1 @@
+{"top_cell": "write_driver", "ports": ["LBPORT_3027c91d769dbbc2_0", "LBPORT_3027c91d769dbbc2_1", "LBPORT_3027c91d769dbbc2_2", "LBPORT_3027c91d769dbbc2_3", "LBPORT_3027c91d769dbbc2_4", "LBPORT_3027c91d769dbbc2_5"], "reject_aliased_ports": true, "allow_aliased_ports": false, "model_interface": false}

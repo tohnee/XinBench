@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "445647c595c14cf50b339e28588fae724a66e0665cd69481cb919d329e43367d",
+  "stderr_digest": "fa19504fad5fb706b361e09bedffc22bd00bc879d363364efe60d206a41f3045",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16821,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 165
+  },
+  "answer": "[73,4,1,1,2,45]",
+  "answer_sha256": "e0e8e74780d452d82fd0fcf3f9bf588563cdd6d10d6ff55562594f5f79b59b56",
+  "id": "FAB-SEM-02",
+  "ticket": "d328bafd5610f3088e46c863753cfb7dffc874dd9aecae12bc255e44c3abfc65",
+  "end": "2026-12-29T16:36:02.944835+00:00",
+  "seconds": 66.125,
+  "receipt_sha256": "4c8e51b77b7293ed6e989034af07dfa146da58846edec28b5f58273157c7e16b"
+}

@@ -1,0 +1,47 @@
+{
+  "command": [
+    "/workspace/dram-bench/.venv/bin/python",
+    "-I",
+    "-B",
+    "magic_netlist.py"
+  ],
+  "returncode": 0,
+  "missing": [],
+  "outputs": {
+    "extracted.spice": {
+      "sha256": "57f6a5bdc3aa6ec4de8061c8bc9f4e1c347d30833ce4a8994ffcff75a03cec4d",
+      "format": "spice",
+      "bytes": 10678
+    },
+    "complete.txt": {
+      "sha256": "ccfd7095eabb55743355d4913a7964aeaf178fc4eddad254790be570612c7d06",
+      "format": "text",
+      "bytes": 20
+    },
+    "interface-check.json": {
+      "sha256": "c7ce778ed8ead2eb9f986e17672422e2f1deed2f26c6646498056029e64417b0",
+      "format": "json",
+      "bytes": 247
+    },
+    "extraction.ext": {
+      "sha256": "a16f4d0f28038311f273ea595b1ac498364dc13c684265e5d12e3aea6eb93124",
+      "format": "magic-ext",
+      "bytes": 5100
+    },
+    "resistance.ext": {
+      "sha256": "a94796a89936b732a633968aac16fc18f56f9d25ae8befaf1a230c9c24a2e738",
+      "format": "magic-ext",
+      "bytes": 10214
+    },
+    "feedback.tcl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "format": "tcl",
+      "bytes": 0
+    },
+    "topology.spice": {
+      "sha256": "3763cb31c1e8b7bf9a149dfb94e19ba9693f999222b7e64d81dc0ba2a35280a8",
+      "format": "spice",
+      "bytes": 2067
+    }
+  }
+}

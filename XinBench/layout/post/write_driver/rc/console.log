@@ -1,0 +1,49 @@
+
+Magic 8.3 revision 701 - Compiled on .
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048575]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Loading "extract.tcl" from command line.
+Input style gdsii: scaleFactor=5, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive obsm1 obsm2 obsm3 obsm4 obsm5 obsm6 obsm7 obsm8 obsm9 obsm10 glass fillblock comment obscomment 
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "write_driver".
+CIF file read warning: Input off lambda grid by 2/5; grid redefined.
+The selected label is not a port.
+The selected label is not a port.
+The selected label is not a port.
+The selected label is not a port.
+The selected label is not a port.
+The selected label is not a port.
+The following types are not handled by extraction and will be treated as non-electrical types:
+    obsactive obsm1 obsm2 obsm3 obsm4 obsm5 obsm6 obsm7 obsm8 obsm9 obsm10 glass fillblock comment obscomment 
+Extraction style is now "spice3(sim)"
+Extracting write_driver into write_driver.ext:
+Processing write_driver
+exttospice finished.
+Extracting LBPORT_3027c91d769dbbc2_0
+Warning: via1 at 233 97 smaller than extract section allows
+Extracting LBPORT_3027c91d769dbbc2_1
+Extracting LBPORT_3027c91d769dbbc2_2
+Extracting LBPORT_3027c91d769dbbc2_3
+Extracting LBPORT_3027c91d769dbbc2_4
+Extracting LBPORT_3027c91d769dbbc2_5
+Extracting a_11_11#
+Extracting a_211_11#
+Extracting a_211_149#
+Extracting a_84_11#
+Extracting a_84_149#
+Extracting a_99_108#
+Total Nets: 12
+Nets extracted: 12 (1.000000)
+Nets output: 12 (1.000000)
+exttospice finished.

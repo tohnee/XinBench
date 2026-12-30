@@ -1,0 +1,29 @@
+{
+  "id": "case_23010",
+  "prompt_sha256": "967c53e404f9bde7f006944fee7b6c2b06c475e289d1e0bb0cd468ad2c7988a4",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'functional'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "f0aecec09a609f19592f0154569b8c97e3a2825967471e5cf9b0f951f6929ae2",
+      "stage": "functional",
+      "detail": "0 in non-INT8 mode at t=5515000\n[ERR] Spurious extension bank A_MEN=0011 in non-INT8 mode at t=5525000\n[ERR] Done interrupt mismatch at t=6445000: got=01 exp=10\n[ERR] Done interrupt mismatch at t=8135000: got=10 exp=01\n[ERR] Done interrupt mismatch at t=8935000: got=01 exp=10\nSUMMARY: beats=156 intrs=0 errors=145 ext_men_viol=59\nTEST_FAIL\n/private/tmp/tmp9v74agtw/solution/case_23010_grade_4q3bvxup/tb_cacc.v:414: $finish(1) called at 9065000 (1ps)",
+      "mode": "starter",
+      "answer_sha256": "518b9624f623b6415387e0b33005329294bdb8ad0b1f0ec2a98f6ee7745a5056",
+      "seconds": 8.856
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "ac5b9f7f995798cda601ce92026d372226154f04b85eaefc91f00724bb65616e",
+      "stage": "timeout",
+      "detail": "Grader step timed out: Command '['<upstream>/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/private/tmp/tmp0cs2tofj/solution/case_23010_grade_r6pcaxyx/pnr.tcl']' timed out after 600 seconds",
+      "mode": "oracle",
+      "answer_sha256": "438ae8c899e0c2a268800c95bfe52c859dc0d159ca3ad016d1ea770a1ef31252",
+      "seconds": 727.418
+    }
+  ],
+  "seconds": 736.548
+}

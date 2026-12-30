@@ -1,0 +1,63 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * cell_6t nominal characterization
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          1
+bl                                 8.77829e-09
+wl                                           1
+xdut.net10                         1.45867e-06
+br                                           1
+xdut.net4                             0.999984
+data                                         0
+bar                                          1
+wr                                           1
+pre                                          0
+diff0                                        1
+diff1                                       -1
+pa_00                                        1
+pa_01                                        1
+pa_02                                       -1
+pa_03                                       -1
+pa_04                              3.98379e-09
+bpa_04#branch                                0
+vdd#branch                        -3.98379e-09
+bpa_03#branch                                0
+bpa_02#branch                                0
+bpa_01#branch                                0
+bpa_00#branch                                0
+bdiff1#branch                                0
+bdiff0#branch                                0
+bbar#branch                       -9.99922e-13
+vwl#branch                        -4.17094e-10
+vpre#branch                                  0
+vwrite#branch                                0
+vdata#branch                       8.77829e-10
+
+
+No. of Data Rows : 7127
+
+  Measurements for Transient Analysis
+
+read0               =  7.85858e-01
+repeat0             =  7.85858e-01
+read1               =  7.85858e-01
+repeat1             =  7.85858e-01
+supply              =  5.93911e-06 from=  0.00000e+00 to=  7.00000e-09
+read_delay_0_1      =  1.31755e-11 targ=  1.01818e-09 trig=  1.00500e-09
+read_delay_0_2      =  1.31755e-11 targ=  2.01818e-09 trig=  2.00500e-09
+read_delay_1_5      =  1.31755e-11 targ=  5.01818e-09 trig=  5.00500e-09
+read_delay_1_6      =  1.31755e-11 targ=  6.01818e-09 trig=  6.00500e-09
+
+binary raw file "waveform.raw"
+ngspice-47 done

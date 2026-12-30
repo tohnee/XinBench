@@ -1,0 +1,21 @@
+{
+  "id": "case_2001",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "ok": false,
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "stage": "behavior",
+      "log_hash": "29b45043f4e7429f4ac5790a9e171df493f00eeb3f01bef5a12953bf08556f0b",
+      "openroad": "26Q2-1164-g08f67ee5ec",
+      "calls": [],
+      "mode": "starter",
+      "answer_sha256": "29935bb1e300b1adc37fba72fffc0d8b2f3ff22bd0586bea4c1718c30131f1df"
+    }
+  ],
+  "blocker": "Linux guest failed TimeoutExpired",
+  "execution": "linux_openroad",
+  "version": "26Q2-1164-g08f67ee5ec",
+  "seconds": 596.072
+}

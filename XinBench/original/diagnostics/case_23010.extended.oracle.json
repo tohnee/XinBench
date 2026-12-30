@@ -1,0 +1,34 @@
+{
+  "id": "case_23010",
+  "passed": null,
+  "score": null,
+  "diagnostic_verdict": true,
+  "scope": "diagnostic_only",
+  "input_kind": "oracle",
+  "extended": true,
+  "adapter_sha256": "668e8d4b72927118f9d821b7142519d4f83037a04567b0806abc6eb63a6eefc1",
+  "control_sha256": "117ba91bc52a5250f2d071d3c0126d0cf021bdcb5619a8c787be66024cd2e8a9",
+  "prompt_sha256": "967c53e404f9bde7f006944fee7b6c2b06c475e289d1e0bb0cd468ad2c7988a4",
+  "verified_stage": "functional",
+  "control_input_sha256": "438ae8c899e0c2a268800c95bfe52c859dc0d159ca3ad016d1ea770a1ef31252",
+  "timeout_change": {
+    "file": "tests/private/grader/run.py",
+    "original_sha256": "12831fb43b02cf4fea745185576bd5803fdb4a8a7c3779cc65e25d43ff7cb14a",
+    "temporary_sha256": "02c682764975e75ee6e51fa3fa48a650fb62b5cde968edea938727955dd13101",
+    "openroad_seconds": [
+      600,
+      1800
+    ],
+    "outer_seconds": [
+      1200,
+      4200
+    ]
+  },
+  "status": "verdict",
+  "stage": "done",
+  "log_hash": "df550c906c08a239ed37f7607916ce3e2ffb02fecbf872562eb6f6ff979034c3",
+  "detail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "observed_rejection": false,
+  "diagnosis": "extended_all_seeds_pass",
+  "seconds": 750.795
+}

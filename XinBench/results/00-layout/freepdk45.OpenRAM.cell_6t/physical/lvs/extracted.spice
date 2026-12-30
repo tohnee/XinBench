@@ -1,0 +1,30 @@
+
+* cell cell_6t
+* pin bl
+* pin br
+* pin gnd
+* pin vdd
+* pin wl
+.SUBCKT cell_6t 2 3 7 6 1
+* net 1 wl
+* net 2 bl
+* net 3 br
+* net 6 vdd
+* net 7 gnd
+* device instance $1 r0 *1 0.355,0.505 PMOS_VTG
+M$1 6 5 4 6 PMOS_VTG L=0.05U W=0.09U AS=0.00945P AD=0.007425P PS=0.39U PD=0.255U
+* device instance $2 r0 *1 0.57,0.505 PMOS_VTG
+M$2 5 4 6 6 PMOS_VTG L=0.05U W=0.09U AS=0.007425P AD=0.00945P PS=0.255U PD=0.39U
+* device instance $3 r0 *1 0.185,0.1925 NMOS_VTG
+M$3 2 1 4 7 NMOS_VTG L=0.05U W=0.135U AS=0.0115625P AD=0.014175P PS=0.34U
++ PD=0.48U
+* device instance $4 r0 *1 0.37,0.1575 NMOS_VTG
+M$4 7 5 4 7 NMOS_VTG L=0.05U W=0.205U AS=0.0115625P AD=0.0138375P PS=0.34U
++ PD=0.34U
+* device instance $5 r0 *1 0.555,0.1575 NMOS_VTG
+M$5 5 4 7 7 NMOS_VTG L=0.05U W=0.205U AS=0.0138375P AD=0.0115625P PS=0.34U
++ PD=0.34U
+* device instance $6 r0 *1 0.74,0.1925 NMOS_VTG
+M$6 3 1 5 7 NMOS_VTG L=0.05U W=0.135U AS=0.0115625P AD=0.014175P PS=0.34U
++ PD=0.48U
+.ENDS cell_6t

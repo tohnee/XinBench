@@ -1,0 +1,321 @@
+{
+  "id": "freepdk45.OpenRAM.sense_amp",
+  "top": "sense_amp",
+  "converted": true,
+  "status": "unjudged",
+  "transport": "passed",
+  "score": null,
+  "answer_sha256": "b1e0b5425a09811616b3ab9e7ff9796b91fbc643e58a494d11a82498dfbcf0f3",
+  "artifact": {
+    "status": "passed",
+    "reason": "",
+    "details": {}
+  },
+  "outline": {
+    "status": "passed",
+    "reason": "",
+    "details": {
+      "width_nm": 2000,
+      "height_nm": 1860,
+      "area_um2": 3.72
+    },
+    "upstream_bbox_probe": {
+      "status": "passed",
+      "reason": "",
+      "details": {
+        "native_lvs": false,
+        "constraints": {
+          "outline": {
+            "passed": true,
+            "width_um": 2.0,
+            "height_um": 1.86
+          }
+        },
+        "measurements": {
+          "area": {
+            "value": 3.72,
+            "unit": "um2"
+          }
+        }
+      }
+    }
+  },
+  "drc": {
+    "status": "passed",
+    "reason": "",
+    "details": {
+      "categories": [
+        "'ACTIVE.1'",
+        "'ACTIVE.2'",
+        "'ACTIVE.3'",
+        "'ACTIVE.4'",
+        "'CONTACT.1'",
+        "'CONTACT.2'",
+        "'CONTACT.3'",
+        "'CONTACT.4'",
+        "'CONTACT.5'",
+        "'CONTACT.6'",
+        "'GRID: vertexes on layer active not on grid of 0.0025'",
+        "'GRID: vertexes on layer cont not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal1 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal10 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal2 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal3 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal4 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal5 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal6 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal7 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal8 not on grid of 0.0025'",
+        "'GRID: vertexes on layer metal9 not on grid of 0.0025'",
+        "'GRID: vertexes on layer nplus not on grid of 0.0025'",
+        "'GRID: vertexes on layer poly not on grid of 0.0025'",
+        "'GRID: vertexes on layer pplus not on grid of 0.0025'",
+        "'GRID: vertexes on layer thkox not on grid of 0.0025'",
+        "'GRID: vertexes on layer via1 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via2 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via3 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via4 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via5 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via6 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via7 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via8 not on grid of 0.0025'",
+        "'GRID: vertexes on layer via9 not on grid of 0.0025'",
+        "'GRID: vertexes on layer vtg not on grid of 0.0025'",
+        "'GRID: vertexes on layer vth not on grid of 0.0025'",
+        "'GRID: vertexes on layer well not on grid of 0.0025'",
+        "'IMPLANT.1'",
+        "'IMPLANT.2'",
+        "'IMPLANT.3'",
+        "'IMPLANT.4'",
+        "'IMPLANT.5'",
+        "'METAL1.1'",
+        "'METAL1.2'",
+        "'METAL1.3'",
+        "'METAL1.4'",
+        "'METAL1.5'",
+        "'METAL1.6'",
+        "'METAL1.7'",
+        "'METAL1.8'",
+        "'METAL1.9'",
+        "'METAL10.1'",
+        "'METAL10.2'",
+        "'METAL10.7'",
+        "'METAL10.8'",
+        "'METAL10.9'",
+        "'METAL2.1'",
+        "'METAL2.2'",
+        "'METAL2.3'",
+        "'METAL2.4'",
+        "'METAL2.5'",
+        "'METAL2.6'",
+        "'METAL2.7'",
+        "'METAL2.8'",
+        "'METAL2.9'",
+        "'METAL3.1'",
+        "'METAL3.2'",
+        "'METAL3.3'",
+        "'METAL3.4'",
+        "'METAL3.5'",
+        "'METAL3.6'",
+        "'METAL3.7'",
+        "'METAL3.8'",
+        "'METAL3.9'",
+        "'METAL4.1'",
+        "'METAL4.2'",
+        "'METAL4.6'",
+        "'METAL4.7'",
+        "'METAL4.8'",
+        "'METAL5.1'",
+        "'METAL5.2'",
+        "'METAL5.6'",
+        "'METAL5.7'",
+        "'METAL5.8'",
+        "'METAL6.1'",
+        "'METAL6.2'",
+        "'METAL6.6'",
+        "'METAL6.7'",
+        "'METAL6.8'",
+        "'METAL7.1'",
+        "'METAL7.2'",
+        "'METAL7.7'",
+        "'METAL7.8'",
+        "'METAL7.9'",
+        "'METAL8.1'",
+        "'METAL8.2'",
+        "'METAL8.7'",
+        "'METAL8.8'",
+        "'METAL8.9'",
+        "'METAL9.1'",
+        "'METAL9.2'",
+        "'METAL9.7'",
+        "'METAL9.8'",
+        "'METAL9.9'",
+        "'POLY.1'",
+        "'POLY.3'",
+        "'POLY.4'",
+        "'POLY.5'",
+        "'POLY.6'",
+        "'VIA1.1'",
+        "'VIA1.2'",
+        "'VIA1.3'",
+        "'VIA1.4'",
+        "'VIA2.1'",
+        "'VIA2.2'",
+        "'VIA2.3'",
+        "'VIA2.4'",
+        "'VIA3.1'",
+        "'VIA3.2'",
+        "'VIA3.3'",
+        "'VIA3.4'",
+        "'VIA4.1'",
+        "'VIA4.2'",
+        "'VIA4.3'",
+        "'VIA4.4'",
+        "'VIA5.1'",
+        "'VIA5.2'",
+        "'VIA5.3'",
+        "'VIA5.4'",
+        "'VIA6.1'",
+        "'VIA6.2'",
+        "'VIA6.3'",
+        "'VIA6.4'",
+        "'VIA7.3'",
+        "'VIA7.4'",
+        "'VIA8.1'",
+        "'VIA8.2'",
+        "'VIA8.3'",
+        "'VIA8.4'",
+        "'VIA9.1'",
+        "'VIA9.2'",
+        "'VIA9.3'",
+        "'VIA9.4'",
+        "'VT.1'",
+        "'WELL.1'",
+        "'WELL.4'",
+        "METAL10_ANTENNA",
+        "METAL1_ANTENNA",
+        "METAL2_ANTENNA",
+        "METAL3_ANTENNA",
+        "METAL4_ANTENNA",
+        "METAL5_ANTENNA",
+        "METAL6_ANTENNA",
+        "METAL7_ANTENNA",
+        "METAL8_ANTENNA",
+        "METAL9_ANTENNA"
+      ],
+      "violations": 0,
+      "by_category": {},
+      "waived_violations": 0,
+      "unwaived_violations": 0,
+      "waived_by_category": {},
+      "unwaived_by_category": {},
+      "waivers": [],
+      "report_sha256": "2c2005c06f3d3fbda34da67bc32c6e244e925dd06a884fa9fb3a650c78a830f2",
+      "deck_sha256": "67c0f801fb219d4a761cc458749c4b61cc50258f4adfc49fbcd036d60c3ea596"
+    }
+  },
+  "lvs": {
+    "status": "passed",
+    "reason": "",
+    "details": {
+      "circuits": [
+        {
+          "layout": "sense_amp",
+          "reference": "SENSE_AMP",
+          "status": "Match"
+        }
+      ],
+      "ports": [
+        {
+          "layout": "bl",
+          "reference": "BL",
+          "status": "Match"
+        },
+        {
+          "layout": "br",
+          "reference": "BR",
+          "status": "Match"
+        },
+        {
+          "layout": "dout",
+          "reference": "DOUT",
+          "status": "Match"
+        },
+        {
+          "layout": "en",
+          "reference": "EN",
+          "status": "Match"
+        },
+        {
+          "layout": "gnd",
+          "reference": "GND",
+          "status": "Match"
+        },
+        {
+          "layout": "vdd",
+          "reference": "VDD",
+          "status": "Match"
+        }
+      ],
+      "report_sha256": "7584d4ab19d985fa43bb6e8e3250773b3d3fce74c4c2d63de6fd1fce4bbc36a6",
+      "deck_sha256": "42c3e4ea22e2924b1e9cabffc8fe5606df88b702c4e97c3dd4af3f17aa09f8e2"
+    }
+  },
+  "geometry": {
+    "status": "passed",
+    "reason": "",
+    "details": {
+      "native_lvs": true,
+      "constraints": {
+        "outline": {
+          "passed": true,
+          "width_um": 2.0,
+          "height_um": 1.86
+        }
+      },
+      "measurements": {
+        "area": {
+          "value": 3.72,
+          "unit": "um2"
+        }
+      }
+    }
+  },
+  "extraction": {
+    "status": "unjudged",
+    "reason": "not run",
+    "details": {}
+  },
+  "electrical": {
+    "status": "unjudged",
+    "reason": "not run",
+    "details": {}
+  },
+  "inputs": {
+    "case_sha256": "8f8d4dfc174b7c7ebf7ad51d83d8dca4c193c9c701304f4e415b0931737ecaae",
+    "netlist_sha256": "aa8c8a52cd50d1be8021feb86d1b9a3b88b0b0d800f68ea7283b7a26b2c46312",
+    "pdk_sha256": "742a50ec359f9e94a045dd7d38fa0c1312f38b8a415fb1b59b91eb28f1468700",
+    "decks": {
+      "drc": "67c0f801fb219d4a761cc458749c4b61cc50258f4adfc49fbcd036d60c3ea596",
+      "lvs": "42c3e4ea22e2924b1e9cabffc8fe5606df88b702c4e97c3dd4af3f17aa09f8e2"
+    },
+    "source": {
+      "repository": "https://github.com/VLSIDA/OpenRAM.git",
+      "commit": "2f7b3866418ac1ce17ad959207a1489033d8c577",
+      "license": "BSD-3-Clause"
+    }
+  },
+  "rects": 102,
+  "labels": 6,
+  "klayout_db": "0.30.14",
+  "gds_sha256": "002cef152e44ea2c7f472310c3d194ba7803097ffd3f0ffbb9eca473c32065ef",
+  "size": 6874,
+  "dbu_nm": 0.5,
+  "grid_diagnostic_only": {
+    "rectangles_with_non_grid_coordinate": 0,
+    "grid_nm": 2.5
+  },
+  "klayout_cli_sha256": "7b470b468ba9bac178bc2c932384c48b05754a4c8897d60bc36e5746d267c6a7",
+  "klayout_cli": "KLayout 0.30.14",
+  "reason": "Post-layout RC and electrical evaluation not completed"
+}

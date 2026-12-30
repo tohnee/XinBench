@@ -1,0 +1,141 @@
+{
+  "dataset_revision": "5b807d945f6a99aa645f7e43a64a2115e281b4bf",
+  "dataset_version": "1.1.0",
+  "files": {
+    "dataset/LICENSE": "cedcd612607018ad841d87d7f1c877630778a50c71692610fe76acdc22700719",
+    "dataset/NOTICE": "3d8753e57eab52910ccb61a1ee09113c43e9382ccd98d5860b5621aff8d932dd",
+    "dataset/cvdp_agentic_dram_controller_0001.jsonl": "9a9288dad7958ad27de21f245d9375e79ae79adb95a95ee1bb20fdf6db11489d",
+    "dataset/cvdp_agentic_dram_controller_0004.jsonl": "11f22a848d38413787b74b8bb032dc2bdbecea0c87e0646e3ddae54fd6fa326c",
+    "dataset/cvdp_copilot_sdram_controller_0001.jsonl": "745d88d04efca7b54b9307de83f37dd6961618b8ff70dab1e902ad64bc8551a9",
+    "dataset/cvdp_copilot_sram_fd_0017.jsonl": "5afc15f4f2c45cb6c02b7a6cbc60a3de4f5d12214591b764d51082c89237b40e",
+    "dataset/cvdp_copilot_sram_fd_0021.jsonl": "e1774df53836472c0d370e31a4ca2becea5146ba045cda23837a7bb2acc1fcd5",
+    "dataset/cvdp_copilot_sram_fd_0024.jsonl": "cb648aa8f1975e5fee4348aa2da8f3fa928171b2d05d622ddd86365b2d4704d5",
+    "dataset/cvdp_copilot_sram_fd_0026.jsonl": "ff18e055e48e444565d7996dd78c118852f09689a3ecec1ae75240bc140d28c9",
+    "dataset/cvdp_copilot_sram_fd_0028.jsonl": "e7ccbbe9628a26fdffc6ea3efdabf4e37cf8086a49ed9e5febaec6bc1e74f198",
+    "qa/cvdp_copilot_sram_fd_0017.answer.txt": "397affe910eadd8f1d95998da63efb2e53963bd542de108b6f98a547b02328f3",
+    "qa/cvdp_copilot_sram_fd_0017.controls.json": "aa9f72df671b8b4e6af0af8933b55140fef9b8b912aa41893ec40d8b301dbfbb",
+    "qa/cvdp_copilot_sram_fd_0017.native.json": "d85c03646ee852960f40fe36148395cf988e635c7a9cb0c1774d0ad280e970f8",
+    "qa/cvdp_copilot_sram_fd_0021.answer.txt": "69c90b6b650b9f3fc00d106e0b3d7601a0bf1c5c5a0e356464a1f98b48eb855c",
+    "qa/cvdp_copilot_sram_fd_0021.controls.json": "32e8579850294be73876febbd3588d7a8e08474f321a3613696886c21ffbf1e6",
+    "qa/cvdp_copilot_sram_fd_0021.native.json": "8e38c8400e1c6f92b849fda36f16d1c6b825832a97e04b029e61bf81e240ba8f",
+    "vendor/cvdp_benchmark.tar.gz": "ed2f46b2b7c24a28576b4c159d9f13f02e5833f3fd10bb6e952d5c3bcac0009c",
+    "vendor/licenses/PyYAML-6.0.2/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4",
+    "vendor/licenses/nltk-3.9.1/AUTHORS.md": "f13041f9a2b9951a58ba2a092e7327152b42867d1849e8bb8d36b663d72f7824",
+    "vendor/licenses/nltk-3.9.1/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "vendor/licenses/psutil-6.0.0/LICENSE": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10",
+    "vendor/licenses/python_dotenv-1.0.1/LICENSE": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9",
+    "vendor/licenses/regex-2026.12.19/LICENSE.txt": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d",
+    "vendor/mac-arm64-cpython312.zip": "0cf101f7ea75e877b3d7e3a2d6b564b40f712203616ba6e159496ae43f4145d4",
+    "vendor/nltk/translate/bleu_score.py": "a2c523c264cd126d73e701de0898ac588111667b47280c7c9f88c74e11d0712b",
+    "vendor/nltk/util.py": "ebccedb76cfda03f1c9d22f931e354c0f43af2ac26406d2772ec2e04818837fa",
+    "vendor/nvidia/LICENSE": "94fc060effda8b8b950639c87ece92aa212ab25024434350b5bd6623f6d26a88",
+    "vendor/nvidia/NOTICE": "c491a9d0c0009898573ced736db87c82d62598f5baed750cba80374e00353f37",
+    "vendor/nvidia/requirements-harbor.txt": "47ee35ed3466ba70f15da78aa04e8d8081c8b4d41d052e838a47bc0fe8ee75a2",
+    "vendor/nvidia/requirements.txt": "f79bf21e2e98b96016cf7992afb6a4df4bcfac64d07ff811195d22ddf0af6ad2",
+    "vendor/nvidia/src/constants.py": "5efbce38a346c0124a1ada4ff8ad8c02b838474f56c9c0617f021277bc8bc67d",
+    "vendor/nvidia/src/repository.py": "9425b30433ee8339ba98fa7aebea5769c18fe62ffd04f4bd20126066158dcf50",
+    "vendor/nvidia/src/subjective.py": "e8981dc9b654095d6948e6b19ff2b2d499587497839ea08e15c15a48fc59b623"
+  },
+  "qa_runtime": {
+    "dotenv": "python_dotenv-1.0.1",
+    "nltk": "nltk-3.9.1",
+    "psutil": "psutil-6.0.0",
+    "regex": "regex-2026.12.19",
+    "yaml": "PyYAML-6.0.2"
+  },
+  "records": {
+    "cvdp_agentic_dram_controller_0001": {
+      "answer_sha256": "0500e83b8d9d85bb5d2defebbc96550336f050fff08b9b5a891beacdcbcd1ed5",
+      "harness": "ea9729379cd5facb5e13cbe8d741fc5f15f1edec0209dc198dbc8e1b5a6b532c",
+      "kind": "commercial",
+      "prompt_sha256": "58598b620220779615eec97a1cd406bc82b579ca5f1fed08c7b6cd6e6ea689ba",
+      "record_sha256": "d08d68c61d8b10054ff0cd194674706a9785b825c5b35c07960e5c4cda84e647",
+      "split": "cvdp_v1.1.0_agentic_code_generation_commercial.jsonl",
+      "stage": "00-commercial"
+    },
+    "cvdp_agentic_dram_controller_0004": {
+      "answer_sha256": "50e5cbe8fb694397ba6f9a1e6699b6d5d73bed5dfd3315095110e7dd6a42345b",
+      "harness": "3ab8afe33fa6ae1c937d2c7339029543031e6a8f8a6bb34626bd61825675623e",
+      "kind": "commercial",
+      "prompt_sha256": "9274832cdf9cdb3f7ecdd2f0ad0ec91e4568cac519b96c04748b164480ed837a",
+      "record_sha256": "2a9e163b5752b0ae3334e7620be78982e5395e9d99db8f2d4aeb05cc5b1c4f3e",
+      "split": "cvdp_v1.1.0_agentic_code_generation_commercial.jsonl",
+      "stage": "00-commercial"
+    },
+    "cvdp_copilot_sdram_controller_0001": {
+      "answer_sha256": "cf393b53a24146183e7c1bea4688728d47a9732f5fdaa2aad060211e6b002917",
+      "harness": "14147e71f705c0e223dbea32d683e372719814ed10c2b895c6d29dc805f34b7b",
+      "kind": "code",
+      "prompt_sha256": "a5c10ee1d1958fac264cdfa8a31e71525ada3ae9275237020f537cf16557f5ce",
+      "record_sha256": "9b01c82fcf29979effd3aaa47e2872eabf78233ca6034295ed95f665a4a78f07",
+      "split": "cvdp_v1.1.0_nonagentic_code_generation_no_commercial.jsonl",
+      "stage": "00-rtl"
+    },
+    "cvdp_copilot_sram_fd_0017": {
+      "answer_sha256": "397affe910eadd8f1d95998da63efb2e53963bd542de108b6f98a547b02328f3",
+      "harness": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "kind": "qa",
+      "prompt_sha256": "439643b9b9994ddfaf785badc74ecf2362fd72b32512e7917b172c9ef700e61a",
+      "record_sha256": "867b427bbff9fd9a0dfecf1a66cc438b949fe5775a019fa1e98461b058365cee",
+      "reference_sha256": "1e0997c12cd0957f8c5cfbf476544dfc7b6fd3a06bf648a1767f012a07a4ce0d",
+      "split": "cvdp_v1.1.0_nonagentic_code_comprehension.jsonl",
+      "stage": "00-qa"
+    },
+    "cvdp_copilot_sram_fd_0021": {
+      "answer_sha256": "69c90b6b650b9f3fc00d106e0b3d7601a0bf1c5c5a0e356464a1f98b48eb855c",
+      "harness": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "kind": "qa",
+      "prompt_sha256": "936a910547fcc828ebfabfdf8764e42929980bc84bf67cf8758a1b0f9ce35236",
+      "record_sha256": "8e28a599288af3b0f86399b016349a4ba656ccab97099fad7eb0895f60a94055",
+      "reference_sha256": "9e350c910461f74219844c79ea1a90c6ec86dc28a657b58f38ab43bc6ab3659e",
+      "split": "cvdp_v1.1.0_nonagentic_code_comprehension.jsonl",
+      "stage": "00-qa"
+    },
+    "cvdp_copilot_sram_fd_0024": {
+      "answer_sha256": "eddb6ed950480d9c51f01560d4b8844512035f31e6eed62656eca0a76d4f2f58",
+      "harness": "8cc5694e1fbbe116816867d3ed3fab2eb68e8b65413f40fd13e7fbc249104122",
+      "kind": "commercial",
+      "prompt_sha256": "95412aece72d25e01ef1b63615512f16726fa9ba2b8bf019bb698f94f353597b",
+      "record_sha256": "5ec0fd605eebfc78b53d1fc50f382aa4df2bb48bbd54ca29672f29e9d48f9142",
+      "split": "cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl",
+      "stage": "00-commercial"
+    },
+    "cvdp_copilot_sram_fd_0026": {
+      "answer_sha256": "6d085420aa80fb470ef6a1dd82581538130e94ac78650cf4e911036c44ebf8c6",
+      "harness": "75e8aeb75afd8db6938f1cb68ba4924a761b3a61a3d4cd1b81800896cb84e386",
+      "kind": "commercial",
+      "prompt_sha256": "02a914e5970c2c633ea17da20917a7cfe90bfe8dd74bcfc81c2f61bb819279c3",
+      "record_sha256": "c1a57ccf6285ddb64645c505651de66530947864f5ba1eb96fef09e9ed805ca1",
+      "split": "cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl",
+      "stage": "00-commercial"
+    },
+    "cvdp_copilot_sram_fd_0028": {
+      "answer_sha256": "80b80a210ad5762b8d5430d92b64d81ce7d1acc0bfffb7b29950c2723858ec68",
+      "harness": "3bd28602077cca91b7856f55c19b3ac2a6525ae5f7c4d0ea1e4c6f26a7458d35",
+      "kind": "commercial",
+      "prompt_sha256": "ad2b5216e0c87e82802f3c995277631b6340b34f8fa0312fbb63804c408d5149",
+      "record_sha256": "03f8a9c7c09db9075d28234566e60d0cde7f918c5a921364c83f3305917ebd83",
+      "split": "cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl",
+      "stage": "00-commercial"
+    }
+  },
+  "runner_commit": "b78edfa428e055dfd9795bb81e8e53792f603588",
+  "splits": {
+    "cvdp_v1.1.0_agentic_code_generation_commercial.jsonl": [
+      2155365,
+      "a8af33913138329848f846af39ec04576e347cbc7289b0f2ee921aa4f73a252f"
+    ],
+    "cvdp_v1.1.0_nonagentic_code_comprehension.jsonl": [
+      1051259,
+      "1f150413ba2cbbdcd4e48b4c23e6ee6cd0dd91f9f5ead1c1447c39f8095ee054"
+    ],
+    "cvdp_v1.1.0_nonagentic_code_generation_commercial.jsonl": [
+      3494858,
+      "4364c118036f65f0499d231033a28e0524ebb38db4d35fb51800210391ce9dda"
+    ],
+    "cvdp_v1.1.0_nonagentic_code_generation_no_commercial.jsonl": [
+      4913773,
+      "cbcd81295561ebb16e4d857e096f4d9908d042c33aff3b58abf236e868411857"
+    ]
+  }
+}

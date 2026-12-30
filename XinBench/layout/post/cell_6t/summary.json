@@ -1,0 +1,250 @@
+{
+  "id": "freepdk45.OpenRAM.cell_6t",
+  "case_sha256": "10bcbea3238ea99a97b1dc5bc51b28383f6e14db8544f717041469c545d6decd",
+  "adapters": {
+    "eda/backends/magic.py": "71236a01a225e28e194f74f4148b81e32fa0dfafeff9293c78fb4976e94b60e4",
+    "eda/backends/ngspice.py": "7737127096c7ea9b33ebe490125ec8d88b4088c07753ef368f9e7bb1abe8a6c8",
+    "eda/_scripts/magic_netlist.py": "46bfd1bb0d12df87766e94e6086ccd1d2043c9ec85322593fbfe0548dfbd33dc",
+    "eda/_scripts/magic_ports.py": "6494d4cba0728fcdad83ba1ac2e01dd9f5457ca92b0ebe4489be4d2aae8306bf",
+    "evaluation/scoring.py": "01bc8c3531427c9b56828dbc8c5e0591587041c7f469571fd2c38125b2e4a6c7",
+    "evaluation/plans.py": "7e2df32fd9c5db0f1f671036b1ef20632c5d6f74c90d3a1b7cef40cf75b68406"
+  },
+  "mode": "local native replay",
+  "models_sha256": {
+    "NMOS_VTG.inc": "62b301162a0889e52fd0ce590b9e5b6393a507c96b7a4825e4721143bd9a8197",
+    "NMOS_VTL.inc": "1c80d86657f3b37c6c5465691b5de68883ad08797ccd2dc25c591ff1d0682426",
+    "PMOS_VTG.inc": "c72fa9eff863aa40260e68c3226324e24ee9bbb4825c9ccfd63ee2c76aae44b1",
+    "PMOS_VTL.inc": "9b5d6a5ffda16b8fb06f2a0b2824db8c8e1731275509e3bccedbe80994b1a430"
+  },
+  "original_tech_sha256": "f6d8f7936f449cec8d19068881cccf1f79773a07dad2abee4dcb68c33b3a538e",
+  "frozen_baseline": {
+    "read0": {
+      "unit": "V",
+      "value": 0.785858
+    },
+    "read1": {
+      "unit": "V",
+      "value": 0.785858
+    },
+    "read_delay_0_1": {
+      "unit": "s",
+      "value": 1.31755e-11
+    },
+    "read_delay_0_2": {
+      "unit": "s",
+      "value": 1.31755e-11
+    },
+    "read_delay_1_5": {
+      "unit": "s",
+      "value": 1.31755e-11
+    },
+    "read_delay_1_6": {
+      "unit": "s",
+      "value": 1.31755e-11
+    },
+    "repeat0": {
+      "unit": "V",
+      "value": 0.785858
+    },
+    "repeat1": {
+      "unit": "V",
+      "value": 0.785858
+    },
+    "supply": {
+      "unit": "W",
+      "value": 5.93911e-06
+    }
+  },
+  "jobs": {
+    "artifact": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "drc": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "lvs": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {}
+    },
+    "geometry": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {
+        "area": {
+          "value": 0.559625,
+          "unit": "um2"
+        }
+      }
+    },
+    "parasitics": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {},
+      "outputs": {
+        "netlist": {
+          "sha256": "825fbee78082fc61dc041979010d7fee21ddb3b007d67d968d33ea4c4ddc5566",
+          "format": "spice",
+          "bytes": 5464
+        }
+      }
+    },
+    "nominal": {
+      "status": "passed",
+      "reason": "",
+      "measurements": {
+        "read0": {
+          "value": 0.771751,
+          "unit": "V"
+        },
+        "read1": {
+          "value": 0.770005,
+          "unit": "V"
+        },
+        "read_delay_0_1": {
+          "value": 1.29742e-11,
+          "unit": "s"
+        },
+        "read_delay_0_2": {
+          "value": 1.29742e-11,
+          "unit": "s"
+        },
+        "read_delay_1_5": {
+          "value": 1.30381e-11,
+          "unit": "s"
+        },
+        "read_delay_1_6": {
+          "value": 1.30381e-11,
+          "unit": "s"
+        },
+        "repeat0": {
+          "value": 0.771751,
+          "unit": "V"
+        },
+        "repeat1": {
+          "value": 0.770005,
+          "unit": "V"
+        },
+        "supply": {
+          "value": 6.83654e-06,
+          "unit": "W"
+        }
+      },
+      "outputs": {
+        "waveform": {
+          "sha256": "8cf774c50d1e9f29ef2a0af1047b85a821fa43f5f5d1dc84c96e57ff0f18aaff",
+          "format": "ngspice-raw",
+          "bytes": 342392
+        }
+      }
+    }
+  },
+  "score": {
+    "method": "layout",
+    "value": 93.71018577527515,
+    "maximum": 100,
+    "reference": 100,
+    "components": {
+      "G": 1.0,
+      "E": 0.893527689910222,
+      "Q": 0.9828009828009828
+    },
+    "dimensions": {
+      "response": 1.0,
+      "supply": 0.868730400358895
+    },
+    "metrics": {
+      "supply": 0.868730400358895,
+      "read_delay": 1.01053834531105
+    },
+    "credited_metrics": {
+      "supply": 0.868730400358895,
+      "read_delay": 1.0
+    },
+    "area": {
+      "metric": "functional_area",
+      "value": 0.559625,
+      "target": 0.55,
+      "Q": 0.9828009828009828,
+      "credited_quality": 0.9828009828009828
+    },
+    "weights": {
+      "functional_area": 0.5,
+      "read_delay": 0.1,
+      "supply": 0.4
+    }
+  },
+  "source_nominal": {
+    "status": "passed",
+    "reason": "",
+    "measurements": {
+      "read0": {
+        "value": 0.785858,
+        "unit": "V"
+      },
+      "read1": {
+        "value": 0.785858,
+        "unit": "V"
+      },
+      "read_delay_0_1": {
+        "value": 1.31755e-11,
+        "unit": "s"
+      },
+      "read_delay_0_2": {
+        "value": 1.31755e-11,
+        "unit": "s"
+      },
+      "read_delay_1_5": {
+        "value": 1.31755e-11,
+        "unit": "s"
+      },
+      "read_delay_1_6": {
+        "value": 1.31755e-11,
+        "unit": "s"
+      },
+      "repeat0": {
+        "value": 0.785858,
+        "unit": "V"
+      },
+      "repeat1": {
+        "value": 0.785858,
+        "unit": "V"
+      },
+      "supply": {
+        "value": 5.93911e-06,
+        "unit": "W"
+      }
+    },
+    "outputs": {
+      "waveform": {
+        "sha256": "d4877e45f7b876aaa9db4ac87e1b79049cfb52ca2f934be9e67650b1fb98c3a1",
+        "format": "ngspice-raw",
+        "bytes": 342392
+      }
+    }
+  },
+  "source_exact_match": true,
+  "answer_sha256": "8d38674ba085e58cb48899083b145c59fd7dfd73b4e3935ee9df3b8f2df9d91b",
+  "gds_sha256": "08ef8d1c23df028844eb9a6cacf62187ebaa69dd1e5975c63f701623bb668c1e",
+  "validation_sha256": "ec1fac0cfa4b2a2b0b76075f657e3f8de472d1fe401d9ad1a7feaa0fdc384345",
+  "magic_warnings": [
+    "WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048575]",
+    "Warning: Calma reading is not undoable!  I hope that's OK.",
+    "CIF file read warning: Input off lambda grid by 1/5; grid redefined.",
+    "Warning: via1 at 21 7 smaller than extract section allows"
+  ],
+  "magic_nets": [
+    "Total Nets: 7",
+    "Nets extracted: 7 (1.000000)",
+    "Nets output: 7 (1.000000)"
+  ],
+  "rc_cards": {
+    "M": 6,
+    "R": 32,
+    "C": 42
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "case_23013",
+  "passed": null,
+  "score": null,
+  "diagnostic_verdict": null,
+  "scope": "diagnostic_only",
+  "input_kind": "submission",
+  "extended": false,
+  "adapter_sha256": "f301b20d361177d8aedcb0fb1321dfcb1778269e6e49c63b1ef850da529a8200",
+  "control_sha256": "7e0094bfa6420bdfb7c07798c115c1675058e4214610e7c3dcf9cefe89aa4d3e",
+  "prompt_sha256": "024624f89b19c6f1bc4026dc418ed607dc13e0649c5c55ca1df66fb3d94a8e47",
+  "verified_stage": "functional",
+  "answer_sha256": "8d60d9bd835750413d5e2d6f5e0fd4afc49bffd18082f391854a4220d7a4c27e",
+  "stage_probe": {
+    "file": "tests/test.sh",
+    "original_sha256": "592250d005c57d92334a8ab1dccdceb719cd5f29c52cb8319fb6007794670587",
+    "temporary_sha256": "dc0a6783d3e7ef782bb00da885a637ca358ce4661807a3cdab7b802bb6cff150",
+    "seed": 101,
+    "skip_pnr": true,
+    "upstream_grader_modified": false
+  },
+  "status": "verdict",
+  "stage": "functional",
+  "log_hash": "41497c2bb3162efdea9b82ed2cf34f5c62fdad7629586b22d468d92f397a35a3",
+  "detail_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "observed_rejection": false,
+  "diagnosis": "seed101_pre_pnr_pass",
+  "seconds": 74.337,
+  "receipt_sha256": "d7f612a020ed70f38903b60542d75ccc3793c32b26fd4206de622a02d0c3b569"
+}

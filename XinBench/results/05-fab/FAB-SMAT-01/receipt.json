@@ -1,0 +1,34 @@
+{
+  "stdout_digest": "eac93f52563e1825501ef2b0427da0a60ea4de33493a3d14df69747182c3e496",
+  "stderr_digest": "a2e9ce8f1a5b7755ecca8e813ee90bdc545f23959e57c3818247b34a3b3e8ce0",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "error",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16824,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 164
+  },
+  "answer": "[10,3572,4597,2,9822]",
+  "answer_sha256": "db8412816bcbe101aac9681372f7699710beea292f470acf6ac9b5fcf97a6d8c",
+  "id": "FAB-SMAT-01",
+  "ticket": "1115a2ce9140754ed273d0fe26772e4855b3acbf04df4f1411a50f633a8a3388",
+  "end": "2026-12-29T16:48:33.141978+00:00",
+  "seconds": 107.443,
+  "receipt_sha256": "ffeb0dc3879feacdfaec13e2bd9749d791a4170e329c453a5f2f9e57def980c8"
+}

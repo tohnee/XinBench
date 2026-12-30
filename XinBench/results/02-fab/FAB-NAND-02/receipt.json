@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "d170c2e120f011e91fc9ae001f0e9839f7b655865efbc2a80d4561ade80d27aa",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16848,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 208,
+    "reasoning_output_tokens": 184
+  },
+  "answer": "[1000,-1,300,2000,-1,4,7300]",
+  "answer_sha256": "15fc898ad966fd20b804edd9af20fa657e1289108e2c1f5c2710db08cf7fa8b4",
+  "id": "FAB-NAND-02",
+  "ticket": "443562a164842a5186f58292be8aba2f04047d699cc792e8b50ea177741519cb",
+  "end": "2026-12-29T16:37:07.936128+00:00",
+  "seconds": 50.38,
+  "receipt_sha256": "6b399443103303e8c168d3df71d4637a90ae468eef5a67a08836aa419d2e10a9"
+}

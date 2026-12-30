@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "68331dec22de6dcf1f93b67802c4082fd13add4d26ded969469b63e0d3866c68",
+  "stderr_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16926,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 531,
+    "reasoning_output_tokens": 508
+  },
+  "answer": "[2,0,0,0,14,5,5,4]",
+  "answer_sha256": "87969cd249971d92f0e9a3e6c918e2ba34582fe63590d0b39d893d22c5a6383a",
+  "id": "DEV-CAL-02",
+  "ticket": "97e0280151dfad8d08e50cd136635bba3311ed36b380860bfe3b09433146086a",
+  "end": "2026-12-29T16:37:46.629155+00:00",
+  "seconds": 40.317,
+  "receipt_sha256": "125c617e0ccaccb6c1ba415650987c6c454cf152a177ac93c7ca7c0a6b10792d"
+}

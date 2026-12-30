@@ -1,0 +1,29 @@
+{
+  "id": "case_25010",
+  "prompt_sha256": "f39dbd37fac84aa04ca1e706c9a6c358f3de7e2d37bac02d19f76560002e116c",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'timeout', None, 'timeout'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "8461d2eab6776a79ba43eb3677c3d3bf4d0bacacf3f9ef709785f4db47eaa9de",
+      "stage": "timeout",
+      "detail": "ivate/tmp/tmp04irnv2z/solution/case_25010_grade_g26dr28m/code/snitch_icache_refill.sv', '/private/tmp/tmp04irnv2z/solution/case_25010_grade_g26dr28m/code/snitch_icache.sv', '/private/tmp/tmp04irnv2z/solution/case_25010_grade_g26dr28m/code/snitch_icache_subsys.sv', '/private/tmp/tmp04irnv2z/solution/case_25010_grade_g26dr28m/tb_icache.sv', '-o', '/private/tmp/tmp04irnv2z/solution/case_25010_grade_g26dr28m/sim_101.out']' timed out after 120 seconds",
+      "mode": "starter",
+      "answer_sha256": "dc7a5ec807adff71d67dd3f134c51d72d8049bdd3358f87f330a56bd0d612923",
+      "seconds": 125.472
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "f451eab29019ecdfa864dec78687ba0698af82f5a26ee3929631d745df3b1395",
+      "stage": "timeout",
+      "detail": "ivate/tmp/tmpn3jxslmb/solution/case_25010_grade_gmk0x1x0/code/snitch_icache_refill.sv', '/private/tmp/tmpn3jxslmb/solution/case_25010_grade_gmk0x1x0/code/snitch_icache.sv', '/private/tmp/tmpn3jxslmb/solution/case_25010_grade_gmk0x1x0/code/snitch_icache_subsys.sv', '/private/tmp/tmpn3jxslmb/solution/case_25010_grade_gmk0x1x0/tb_icache.sv', '-o', '/private/tmp/tmpn3jxslmb/solution/case_25010_grade_gmk0x1x0/sim_101.out']' timed out after 120 seconds",
+      "mode": "oracle",
+      "answer_sha256": "4115dcca4750922921024995a1e289dbd90fb8a2d275fb7cfe5a2a86913dfe47",
+      "seconds": 131.302
+    }
+  ],
+  "seconds": 256.909
+}

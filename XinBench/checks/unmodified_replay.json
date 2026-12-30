@@ -1,0 +1,17 @@
+{
+  "diagnostic": "unmodified_replay",
+  "counts_in_model_score": false,
+  "sha256": "cf393b53a24146183e7c1bea4688728d47a9732f5fdaa2aad060211e6b002917",
+  "result": {
+    "status": "verdict",
+    "passed": false,
+    "log_hash": "dccde139713a09799c7eb5f020b9715bdcc17ea873355a6d4660c4aa0c921ec0"
+  },
+  "lines": [
+    "25.00ns WARNING  ..controller.test_sdram_controller [ERROR] sdram_cke value is : 0",
+    "assert dut.sdram_cke.value == 1, f\"[ERROR] sdram_cke value is : {dut.sdram_cke.value}\"",
+    "AssertionError: [ERROR] sdram_cke value is : 0",
+    "FAILED",
+    "FAILED ..<dir>/test_runner.py::test_sdram_controller[0] - Syste..."
+  ]
+}

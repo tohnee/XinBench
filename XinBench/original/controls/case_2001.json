@@ -1,0 +1,29 @@
+{
+  "id": "case_2001",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'behavior'), ('oracle', 'verdict', False, 'physical')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "29b45043f4e7429f4ac5790a9e171df493f00eeb3f01bef5a12953bf08556f0b",
+      "stage": "behavior",
+      "detail": "S=2 ResetAll=0]: Phase 6: aligned error delivery mismatch\nTB_FAIL [t=2100000 NUM_REQS=2 ResetAll=0]: Phase 6: unaligned compressed instr mismatch\nTB_FAIL [t=2120000 NUM_REQS=2 ResetAll=0]: Phase 6: aligned instr at base_pc+4 after compressed unaligned mismatch\nTB_FAIL_SUMMARY [NUM_REQS=2 ResetAll=0 seed=101 errors=56 checks=235]\n<upstream>/vault/v3/si/tasks/case_2001/tests/private/tests/tb_prefetch_fifo.sv:598: $finish(1) called at 2120000 (1ps)\n",
+      "mode": "starter",
+      "answer_sha256": "29935bb1e300b1adc37fba72fffc0d8b2f3ff22bd0586bea4c1718c30131f1df",
+      "seconds": 3.376
+    },
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "55371c6c6504dfbfc3cd00c823d86cccee240b9912bf586cdfae50119a7beba7",
+      "stage": "physical",
+      "detail": "placement, power, route or relay path coverage violation",
+      "mode": "oracle",
+      "answer_sha256": "9f4ad78d6e7aec9dd9098481c242534019d9ebdddcb96ec5c739b3964d4fc011",
+      "seconds": 33.273
+    }
+  ],
+  "seconds": 36.684
+}

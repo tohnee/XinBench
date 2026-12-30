@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "3f216b5269c90b89e5d6d163b5fd49fb3957b50c9f1f85192bd74fbeb561a269",
+  "stderr_digest": "4b8fb7ccff3de40d4609675e16248e97b6e1b233c1043fa48c0c25bcb59f1210",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16774,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 328,
+    "reasoning_output_tokens": 305
+  },
+  "answer": "[18,26,57,0,0,0,0,0]",
+  "answer_sha256": "c6aa90e74f29bb8e7a4ca329b6b8027d5194313016a63f8020cb5eecbca7aa2f",
+  "id": "CORE-JW-02",
+  "ticket": "396cbbb69a63c0b5d8f5b62cda2af8f98edc14c91122c63a377a78b3b67bdc7c",
+  "end": "2026-12-29T16:49:32.402009+00:00",
+  "seconds": 47.463,
+  "receipt_sha256": "9b49e1620b98090cbbd4c937b30f4484856e9cedcd7a9467d906ea600d2cd431"
+}

@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-12-29T16:33:41.204736+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "03-device",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "56e03b96dc3b880316e62e05f6f78a4a27e74f4b6b22c3c241fb1ac7b00c2b31",
+    "private": "8dc0b739862865d264759c33265352f54e18267643036628b3a4b3a95abcb2cb",
+    "ids": [
+      "DEV-HBM-01",
+      "DEV-HBM-02",
+      "DEV-CAL-01",
+      "DEV-CAL-02",
+      "DEV-SSD-01",
+      "DEV-SSD-02"
+    ]
+  },
+  "digest": "37bbb4e53630ddba25042cc31d9ca2736b2b4f9adad0bc0365dec00584b4c87e"
+}

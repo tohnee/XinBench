@@ -1,0 +1,46 @@
+{
+  "sem": {
+    "dataset": "晶圆缺陷数据集",
+    "id": "687cedcd195d26269b0d2630",
+    "scope": "images + label.csv",
+    "status": "not_obtained",
+    "ready_for_scoring": false,
+    "released_to_model": false,
+    "known_file_rows": [],
+    "required_count": 1151,
+    "issues": []
+  },
+  "gaa": {
+    "dataset": "8英寸GAA SRAM原型电路集成研制数据集",
+    "id": "6a15c38ef175604afc64c641",
+    "scope": "2-原始数据",
+    "status": "not_obtained",
+    "ready_for_scoring": false,
+    "released_to_model": false,
+    "known_file_rows": [],
+    "required_count": 9,
+    "issues": []
+  },
+  "nand": {
+    "dataset": "新结构的3D NAND阵列数据集",
+    "id": "694c0e15195d261fbbe14dd0",
+    "scope": "电学性能",
+    "status": "not_obtained",
+    "ready_for_scoring": false,
+    "released_to_model": false,
+    "known_file_rows": [],
+    "required_count": 6,
+    "issues": []
+  },
+  "amr": {
+    "dataset": "半导体晶圆制造与封装测试环节落地应用数据集",
+    "id": "69da701bf175606608eb24bf",
+    "scope": "AMR稼动率数据",
+    "status": "not_obtained",
+    "ready_for_scoring": false,
+    "released_to_model": false,
+    "known_file_rows": [],
+    "required_count": 10,
+    "issues": []
+  }
+}

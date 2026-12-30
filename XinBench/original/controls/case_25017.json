@@ -1,0 +1,29 @@
+{
+  "id": "case_25017",
+  "prompt_sha256": "df7dd4697d0c42ddc53d6d203d468d378c7d637800f0ecd9821e1603fa042861",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'timeout', None, 'timeout'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "3c961df6d972c6bba8bd6ad4a607933b8d87dc53a737571af83a975f2d02b7cd",
+      "stage": "timeout",
+      "detail": "5peroa/solution/case_25017_grade_9c8hx5xm/code/snitch_ro_cache_refill.sv', '/private/tmp/tmpke5peroa/solution/case_25017_grade_9c8hx5xm/code/snitch_read_only_cache.sv', '/private/tmp/tmpke5peroa/solution/case_25017_grade_9c8hx5xm/code/snitch_ro_cache_subsys.sv', '/private/tmp/tmpke5peroa/solution/case_25017_grade_9c8hx5xm/tb_ro_cache.sv', '-o', '/private/tmp/tmpke5peroa/solution/case_25017_grade_9c8hx5xm/sim_101.out']' timed out after 120 seconds",
+      "mode": "starter",
+      "answer_sha256": "0e99c0796b200bba15d2487e4d4f140a7660562925a94d076688b99dc1923bfa",
+      "seconds": 124.98
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "bc57828dc494e448da7884d7822d664755324a823b9817afb71d996336a777a2",
+      "stage": "timeout",
+      "detail": "gz1r1p/solution/case_25017_grade_wcrh934l/code/snitch_ro_cache_refill.sv', '/private/tmp/tmp7lgz1r1p/solution/case_25017_grade_wcrh934l/code/snitch_read_only_cache.sv', '/private/tmp/tmp7lgz1r1p/solution/case_25017_grade_wcrh934l/code/snitch_ro_cache_subsys.sv', '/private/tmp/tmp7lgz1r1p/solution/case_25017_grade_wcrh934l/tb_ro_cache.sv', '-o', '/private/tmp/tmp7lgz1r1p/solution/case_25017_grade_wcrh934l/sim_101.out']' timed out after 120 seconds",
+      "mode": "oracle",
+      "answer_sha256": "6df3ae83602cd47fe3d0aa1b62d49821d9a845ec4f38575ca1db208ef2f7257d",
+      "seconds": 126.201
+    }
+  ],
+  "seconds": 251.277
+}

@@ -1,0 +1,38 @@
+
+* cell sense_amp
+* pin bl
+* pin br
+* pin dout
+* pin en
+* pin gnd
+* pin vdd
+.SUBCKT sense_amp 8 7 5 3 10 9
+* net 3 en
+* net 5 dout
+* net 7 br
+* net 8 bl
+* net 9 vdd
+* net 10 gnd
+* device instance $1 r0 *1 0.63,1.17 PMOS_VTG
+M$1 9 6 2 9 PMOS_VTG L=0.05U W=0.54U AS=0.0648P AD=0.0405P PS=0.935U PD=0.69U
+* device instance $2 r0 *1 0.83,1.17 PMOS_VTG
+M$2 6 2 9 9 PMOS_VTG L=0.05U W=0.54U AS=0.0405P AD=0.0648P PS=0.69U PD=0.935U
+* device instance $3 r0 *1 0.365,1.26 PMOS_VTG
+M$3 2 3 7 9 PMOS_VTG L=0.05U W=0.72U AS=0.0792P AD=0.0648P PS=1.66U PD=0.935U
+* device instance $4 r0 *1 1.095,1.26 PMOS_VTG
+M$4 8 3 6 9 PMOS_VTG L=0.05U W=0.72U AS=0.0648P AD=0.0792P PS=0.935U PD=1.66U
+* device instance $5 r0 *1 1.445,0.99 PMOS_VTG
+M$5 4 6 9 9 PMOS_VTG L=0.05U W=0.18U AS=0.0198P AD=0.0198P PS=0.58U PD=0.58U
+* device instance $6 r0 *1 1.795,1.17 PMOS_VTG
+M$6 5 4 9 9 PMOS_VTG L=0.05U W=0.54U AS=0.0594P AD=0.0594P PS=1.3U PD=1.3U
+* device instance $7 r0 *1 1.795,0.395 NMOS_VTG
+M$7 5 4 10 10 NMOS_VTG L=0.05U W=0.27U AS=0.0297P AD=0.0297P PS=0.76U PD=0.76U
+* device instance $8 r0 *1 1.445,0.485 NMOS_VTG
+M$8 4 6 10 10 NMOS_VTG L=0.05U W=0.09U AS=0.0099P AD=0.0099P PS=0.4U PD=0.4U
+* device instance $9 r0 *1 0.26,0.255 NMOS_VTG
+M$9 1 3 10 10 NMOS_VTG L=0.05U W=0.27U AS=0.0297P AD=0.0297P PS=0.76U PD=0.76U
+* device instance $10 r0 *1 0.63,0.255 NMOS_VTG
+M$10 1 6 2 10 NMOS_VTG L=0.05U W=0.27U AS=0.0351P AD=0.02025P PS=0.8U PD=0.42U
+* device instance $11 r0 *1 0.83,0.255 NMOS_VTG
+M$11 6 2 1 10 NMOS_VTG L=0.05U W=0.27U AS=0.02025P AD=0.0351P PS=0.42U PD=0.8U
+.ENDS sense_amp

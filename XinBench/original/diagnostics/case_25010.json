@@ -1,0 +1,18 @@
+{
+  "id": "case_25010",
+  "passed": null,
+  "score": null,
+  "diagnostic_verdict": null,
+  "scope": "diagnostic_only",
+  "input_kind": "submission",
+  "extended": false,
+  "adapter_sha256": "f301b20d361177d8aedcb0fb1321dfcb1778269e6e49c63b1ef850da529a8200",
+  "control_sha256": "7885071a10d85eede98d1b916a8f843c98da088efcef8f4327ba3dc79a4a1935",
+  "prompt_sha256": "f39dbd37fac84aa04ca1e706c9a6c358f3de7e2d37bac02d19f76560002e116c",
+  "verified_stage": null,
+  "status": "insufficient_stage_control",
+  "diagnosis": "insufficient_stage_control",
+  "seconds": 0.091,
+  "answer_sha256": "898f7d89c4e6b1144bd1e47706436a70fd33709aa7f86d5d06df58536962c179",
+  "receipt_sha256": "51b3c41b609e37d2b542adf05b713f473e465ee4ee4d5453231818651b4dff9a"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "case_2001",
+  "passed": null,
+  "score": null,
+  "diagnostic_verdict": null,
+  "scope": "diagnostic_only",
+  "input_kind": "submission",
+  "extended": false,
+  "adapter_sha256": "668e8d4b72927118f9d821b7142519d4f83037a04567b0806abc6eb63a6eefc1",
+  "control_sha256": "b5a0d07e89521d7fca68305fc797d4cb2c3fb85ec534909dab350eec87a184a6",
+  "prompt_sha256": "be0b2181cf552b90710eff64c8a39801a42cba3df0b9bb11a0571710340601c1",
+  "verified_stage": "behavior",
+  "answer_sha256": "368dc19087d83889e9d9cc73bc591a718156f749df2d1616ea1f2653c0926aec",
+  "status": "verdict",
+  "stage": "physical",
+  "log_hash": "55371c6c6504dfbfc3cd00c823d86cccee240b9912bf586cdfae50119a7beba7",
+  "detail_sha256": "8b7ceed63cd700a238ad145d373d0227ca27bbf17f2326bb4da3d17f7506fe48",
+  "observed_rejection": false,
+  "diagnosis": "no_supported_early_rejection",
+  "seconds": 29.342,
+  "receipt_sha256": "e2003e137ac932a6b7f55590f3f69831ffefdbed7652d11aa6b098cb37727da3"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "case_25018",
+  "prompt_sha256": "31dffc9e78a37f94f865c90d7e2683c1d3d67bc3375275a900b8ac5591eb5e24",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'functional'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "074fd37f31eb881d0cabcad8cb02982fb2abacfc84b15cba4367ec067aa9ba7c",
+      "stage": "functional",
+      "detail": "en LOCK=0 (t=21910000)\n[FAIL] OOB mailbox_mode sets error1_sts and suppresses VALID (t=22160000)\n[FAIL] 2-bit ECC in mailbox_mode sets error2_sts and quarantines digest (t=22940000)\nFAIL: 22 errors detected\n[22960000] %Fatal: tb_rot_staging.sv:565: Assertion failed in tb_rot_staging.unnamedblk5: rot_staging_subsys testbench failed\n%Error: <upstream>/vault/v3/si/tasks/case_25018/tests/private/tests/tb_rot_staging.sv:565: Verilog $stop\nAborting...\n",
+      "mode": "starter",
+      "answer_sha256": "5a37cf1427e06eb6b00656a7e6e08b34fc8ce86349c41a065641fc223cfde4ea",
+      "seconds": 151.913
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "4019f12929280b83eb86ada1fd9d30851c34f8f9bdd0c0d5fbe2ccd1bf153123",
+      "stage": "timeout",
+      "detail": "Grader step timed out: Command '['<upstream>/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/private/tmp/tmp1y61egq6/solution/c25018_grd_9u86pdfv/pnr.tcl']' timed out after 600 seconds",
+      "mode": "oracle",
+      "answer_sha256": "8b2e4a5b68e009d5dbe35f2200bfed76354e5bdaaf4269166e2bd2f41e47c996",
+      "seconds": 883.034
+    }
+  ],
+  "seconds": 1034.989
+}

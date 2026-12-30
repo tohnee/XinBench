@@ -1,0 +1,29 @@
+{
+  "id": "case_23014",
+  "prompt_sha256": "379514fe0462c25f647e7147b74e19ddca213d21ea8f9392f34cda80c61befef",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'functional'), ('oracle', 'timeout', None, 'timeout')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "42da4dcfd37e25f4e79ae2498fe5a6b9abbd6c8793c0cdf839eab12fdf67e4df",
+      "stage": "functional",
+      "detail": "Simulation failed (seed=101): FAIL_CACHE: P1 Set 63 PLRU failed to retain all 4 ways (extra fills=4)\n[1815] %Fatal: tb.sv:271: Assertion failed in tb.unnamedblk8.unnamedblk9: p1_plru_alloc\n%Error: /private/tmp/tmpnn5koksm/solution/case_23014_grade_ufa8eyxu/tb.sv:271: Verilog $stop\nAborting...",
+      "mode": "starter",
+      "answer_sha256": "aa2a7a8a3f3cfd8b3d57a20dd8df70430f8dee3f5d07308f3af196dd2df6306b",
+      "seconds": 116.188
+    },
+    {
+      "status": "timeout",
+      "passed": null,
+      "log_hash": "ace0cdec155aa3c4b362f86a47ef7888c4ba83cbba3c7ce1a44ad34171e87496",
+      "stage": "timeout",
+      "detail": "Grader step timed out: Command '['<upstream>/vault/v20/isolated-tools/external-abc/bin/openroad', '-exit', '/private/tmp/tmpabwys0_6/solution/case_23014_grade_ttotvsyh/pnr.tcl']' timed out after 600 seconds",
+      "mode": "oracle",
+      "answer_sha256": "bd7ecab0a4647788c424982ae058883abddd65eb6d01b5fbdbeb9353b5c49c25",
+      "seconds": 901.023
+    }
+  ],
+  "seconds": 1017.329
+}

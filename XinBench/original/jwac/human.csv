@@ -1,0 +1,9 @@
+paper,title,cycles,cycles_rank,edp_J_s,edp_J_s_rank,pfp,pfp_rank,average_max_slowdown,average_max_slowdown_rank
+5,Request Density Aware Fair Memory Scheduling,5.74E+10,1,46.3929,5,5.54E+10,4,1.1829,4
+2,High Performance Memory Access Scheduling using Compute-Phase Prediction and Writeback-Refresh Overlap,5.78E+10,2,44.9269,3,5.43E+10,1,1.1684,1
+6,Thread-Fair Memory Request Reordering,5.82E+10,3,44.5294,1,5.50E+10,2,1.1797,2
+3,The Compact Memory Scheduling Maximizing Row Buffer Locality,5.83E+10,4,44.7755,2,5.52E+10,3,1.1811,3
+7,Service Value Aware Memory Scheduler by Estimating Request Weight and Using per-Thread Traffic Lights,5.85E+10,5,47.8194,7,5.81E+10,7,1.2278,7
+9,Pre-Read and Write-Leak Memory Scheduling Algorithm,5.86E+10,6,45.4068,4,5.59E+10,5,1.1896,5
+1,Priority Based Fair Scheduling: A Memory Scheduler Design for Chip-Multiprocessor Systems,5.96E+10,7,47.6942,6,5.76E+10,6,1.2082,6
+4,Stride- and Global History-based DRAM Page Management,6.14E+10,8,49.7780,8,6.18E+10,8,1.2495,8

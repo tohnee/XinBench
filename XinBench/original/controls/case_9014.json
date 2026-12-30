@@ -1,0 +1,29 @@
+{
+  "id": "case_9014",
+  "prompt_sha256": "bb99c4006f5f9dcb80ed07f7be40cacd92897099657d50b0e501c84e877afb48",
+  "ok": false,
+  "blocker": "Control mismatch. [('starter', 'verdict', False, 'behavior'), ('oracle', 'verdict', False, 'physical')]",
+  "controls": [
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "df33b9f5d32bd6e7ed3393867063785871d6d8a5f987a35cbd38832cf98da074",
+      "stage": "behavior",
+      "detail": "RTL functional verification failed: FATAL: <upstream>/vault/v3/si/tasks/case_9014/tests/private/tests/tb.sv:103: FAIL [init_parallel_read] addr=10 req=1111 we=0000 relay=0000 swap=00 be=0000 got=00000000000000008c032fa4048ba72c exp=00000000000000000000000000000000\n       Time: 30000  Scope: tb.step_and_check\n",
+      "mode": "starter",
+      "answer_sha256": "ebba177277983250c1c2a69fd7c8e4be431eca07dba45c7aa6214bbbd014abb0",
+      "seconds": 6.432
+    },
+    {
+      "status": "verdict",
+      "passed": false,
+      "log_hash": "c99cd44fe335b0fd0532d4ad177ad235001e3d0003671c2a01e840b7d5c56098",
+      "stage": "physical",
+      "detail": "placement, power, route or relay path coverage violation",
+      "mode": "oracle",
+      "answer_sha256": "44ee9ac0550104abc0472b4a61990fd51bc611e9e08311b9dfc5e4fbcc5d7b07",
+      "seconds": 23.582
+    }
+  ],
+  "seconds": 30.019
+}

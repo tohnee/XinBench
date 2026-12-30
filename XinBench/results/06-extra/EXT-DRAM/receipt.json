@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "f7748cd453988bfbaefe1378dd9bf98cac4fa0c980976e97f30dd327966c1be9",
+  "stderr_digest": "32e2a69bffab9068b0260f5246f4e34aa5eec32a9045e7a60a9f47b8158770f8",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16868,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21877,
+    "reasoning_output_tokens": 21844
+  },
+  "answer": "[3,45,45,1,3,4,7,5,8,2,10,6,9]",
+  "answer_sha256": "fce7628fe18059553d312a58d1f770c47f5028450834b42d52b42e8723f5f435",
+  "id": "EXT-DRAM",
+  "ticket": "0d9ef0f6d50c9f7e0620e4abcf685ae20e2c80d79cca0d80615e79afdb9f148c",
+  "end": "2026-12-29T17:06:56.884178+00:00",
+  "seconds": 555.432,
+  "receipt_sha256": "8e3e1fd6cb505e7ac1e5b8e3659e23ff0c56c4504d573efac179d34b3003a4c9"
+}

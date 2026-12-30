@@ -1,0 +1,32 @@
+{
+  "stdout_digest": "418047ce2e2c7c1436dc2a1bdf1659b22d437ae8b1fa0675dbe28c4b4dcaf747",
+  "stderr_digest": "d40c7f6f8b0f3f7cba569ae33e2c693f3adb6253380ad8649a766bb23ee267ed",
+  "exit": 0,
+  "events": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "echo_model": [],
+  "echo_effort": [],
+  "items": [
+    "agent_message"
+  ],
+  "tool_events": 0,
+  "status": "complete",
+  "usage": {
+    "input_tokens": 16848,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1315,
+    "reasoning_output_tokens": 1290
+  },
+  "answer": "[5,9,26,0,1,3,7,8,9]",
+  "answer_sha256": "afb311a4b1d72151f9a31dbd9e63910ab708eb784fed379c6e2856b4da0871e7",
+  "id": "EXT-SRAM",
+  "ticket": "8c8541a3d63f5d894f4de6e060dd10f19eb0489c203d133b150bbfaddcd3583d",
+  "end": "2026-12-29T16:57:40.443451+00:00",
+  "seconds": 51.702,
+  "receipt_sha256": "f9c67eb697be1d824d0b2d120841da39a89147977c282945dd38905e5eb3f835"
+}

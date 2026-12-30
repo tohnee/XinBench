@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-12-29T16:37:54.968798+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "00-commercial",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "fc0e48bfadd9dc717e4eca9e50b0aa06dd6b741d443fadf89d915f8c6442c41d",
+    "private": "b41a774671cb12caf8dd7da96cf23ff9f408b1bb0d21fe30dcd5cbf101875b54",
+    "ids": [
+      "cvdp_agentic_dram_controller_0001",
+      "cvdp_agentic_dram_controller_0004",
+      "cvdp_copilot_sram_fd_0024",
+      "cvdp_copilot_sram_fd_0026",
+      "cvdp_copilot_sram_fd_0028"
+    ]
+  },
+  "digest": "af06c5738b57de3f8f5161aed3af1ce1bfc597fe008bd001020f8dd9d4cc99e6"
+}

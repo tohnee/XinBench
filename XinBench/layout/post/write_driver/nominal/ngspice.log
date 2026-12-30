@@ -1,0 +1,111 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * write_driver nominal characterization
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                          1
+xdut.lbport_3027c91d769dbbc2_1.t0       0.0151171
+xdut.lbport_3027c91d769dbbc2_3.t0               1
+xdut.a_84_11.t0                     0.00758121
+xdut.lbport_3027c91d769dbbc2_5.t8     9.31293e-08
+xdut.lbport_3027c91d769dbbc2_5.t3      7.9945e-08
+xdut.lbport_3027c91d769dbbc2_0.t2     3.17332e-08
+xdut.a_211_11.t0                      0.786539
+xdut.lbport_3027c91d769dbbc2_5.t2     7.75724e-08
+xdut.lbport_3027c91d769dbbc2_4.t1               1
+xdut.lbport_3027c91d769dbbc2_0.t1     1.53228e-07
+xdut.a_11_11.t1                       0.999996
+xdut.lbport_3027c91d769dbbc2_4.t0        0.999998
+xdut.lbport_3027c91d769dbbc2_4.t3        0.999956
+xdut.lbport_3027c91d769dbbc2_0.t3     1.18804e-07
+xdut.a_211_149.t0                     0.994285
+xdut.lbport_3027c91d769dbbc2_4.t2        0.999998
+xdut.lbport_3027c91d769dbbc2_5.t1     5.09268e-05
+xdut.lbport_3027c91d769dbbc2_0.t0     2.95514e-08
+xdut.a_11_11.t0                       0.999996
+xdut.lbport_3027c91d769dbbc2_5.t0     1.16459e-07
+xdut.a_84_149.t0                      0.211458
+xdut.a_11_11.t3                       0.999996
+xdut.lbport_3027c91d769dbbc2_4.t7               1
+xdut.lbport_3027c91d769dbbc2_4.t6        0.999998
+xdut.a_99_108.t1                   8.74794e-06
+xdut.lbport_3027c91d769dbbc2_3.t3               1
+xdut.lbport_3027c91d769dbbc2_4.t5        0.999964
+xdut.lbport_3027c91d769dbbc2_4.t4        0.999998
+xdut.a_99_108.t0                   8.63699e-06
+xdut.lbport_3027c91d769dbbc2_3.t2               1
+xdut.lbport_3027c91d769dbbc2_5.t5     9.83617e-08
+xdut.lbport_3027c91d769dbbc2_5.t4     1.15479e-07
+xdut.a_211_149.t1                     0.994277
+xdut.a_99_108.t3                   8.88405e-06
+xdut.lbport_3027c91d769dbbc2_2.t1        0.988575
+xdut.lbport_3027c91d769dbbc2_4.t9        0.999998
+xdut.a_84_11.t1                     0.00756504
+xdut.a_11_11.t2                       0.999996
+xdut.lbport_3027c91d769dbbc2_5.t7     6.81716e-05
+xdut.lbport_3027c91d769dbbc2_5.t6     1.16073e-07
+xdut.a_211_11.t1                      0.786539
+xdut.lbport_3027c91d769dbbc2_3.t1               1
+xdut.lbport_3027c91d769dbbc2_2.t0        0.988542
+xdut.lbport_3027c91d769dbbc2_5.t9     5.48284e-08
+xdut.lbport_3027c91d769dbbc2_1.t1       0.0151799
+xdut.a_99_108.t2                   8.74584e-06
+xdut.a_84_149.t1                      0.211458
+xdut.lbport_3027c91d769dbbc2_4.t8        0.999998
+xdut.a_99_108.n0                   8.70899e-06
+xdut.a_11_11.n0                       0.999996
+din                                          0
+wen                                          1
+bl                                   0.0151799
+br                                    0.988542
+xdut.a_99_108.n1                    8.7456e-06
+xdut.a_11_11.n1                       0.999996
+xdut.lbport_3027c91d769dbbc2_5.n2     2.03021e-09
+xdut.lbport_3027c91d769dbbc2_5.n1     6.65735e-09
+xdut.lbport_3027c91d769dbbc2_5.n3     7.64003e-08
+xdut.lbport_3027c91d769dbbc2_5.n0     5.09207e-05
+xdut.lbport_3027c91d769dbbc2_4.n2        0.999998
+xdut.lbport_3027c91d769dbbc2_4.n3        0.999964
+xdut.lbport_3027c91d769dbbc2_4.n1        0.999998
+xdut.lbport_3027c91d769dbbc2_4.n0               1
+xdut.lbport_3027c91d769dbbc2_3.n1               1
+xdut.lbport_3027c91d769dbbc2_3.n0               1
+xdut.lbport_3027c91d769dbbc2_0.n1     2.57028e-08
+xdut.lbport_3027c91d769dbbc2_0.n0     2.92838e-08
+mid                                        0.5
+pa_00                              4.89933e-06
+bpa_00#branch                                0
+vdd#branch                        -4.89933e-06
+vmid#branch                        3.72203e-08
+ven#branch                        -1.37608e-09
+vdin#branch                        3.45457e-09
+
+
+No. of Data Rows : 12146
+
+  Measurements for Transient Analysis
+
+bl_low              =  1.51799e-02
+br_high             =  9.88542e-01
+bl_high             =  9.76355e-01
+br_low              =  4.30978e-02
+z_bl                =  4.96194e-01
+z_br                =  5.07089e-01
+supply              =  2.59167e-05 from=  0.00000e+00 to=  2.00010e-09
+data_delay_bl       =  7.50564e-11 targ=  5.80056e-10 trig=  5.05000e-10
+data_delay_br       =  7.35242e-11 targ=  5.78524e-10 trig=  5.05000e-10
+data_delay_fall_bl  =  8.86031e-11 targ=  1.09360e-09 trig=  1.00500e-09
+data_delay_fall_br  =  5.52713e-11 targ=  1.06027e-09 trig=  1.00500e-09
+
+binary raw file "waveform.raw"
+ngspice-47 done

@@ -1,0 +1,236 @@
+{
+  "version": "** ngspice-47 : Circuit level simulation program",
+  "measurements": [
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 95,
+      "ok": true,
+      "disturb": 0.102507,
+      "keep": 3.17311e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.6919e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 115,
+      "ok": true,
+      "disturb": 0.122295,
+      "keep": 3.42883e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.42696e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 135,
+      "ok": true,
+      "disturb": 0.140787,
+      "keep": 3.68455e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.26598e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 155,
+      "ok": true,
+      "disturb": 0.158044,
+      "keep": 3.94026e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.15618e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 175,
+      "ok": true,
+      "disturb": 0.174137,
+      "keep": 4.19597e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.07574e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 195,
+      "ok": true,
+      "disturb": 0.189142,
+      "keep": 4.45168e-06,
+      "finalq": 0.999986,
+      "write_delay": 1.01388e-11
+    },
+    {
+      "corner": "nom",
+      "vdd": 1.0,
+      "temp": 25,
+      "width_nm": 215,
+      "ok": true,
+      "disturb": 0.203139,
+      "keep": 4.70739e-06,
+      "finalq": 0.999986,
+      "write_delay": 9.64602e-12
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 95,
+      "ok": true,
+      "disturb": 0.0946722,
+      "keep": 5.5264e-06,
+      "finalq": 0.899971,
+      "write_delay": 2.70539e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 115,
+      "ok": true,
+      "disturb": 0.111429,
+      "keep": 6.16245e-06,
+      "finalq": 0.899971,
+      "write_delay": 2.31298e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 135,
+      "ok": true,
+      "disturb": 0.126643,
+      "keep": 6.79849e-06,
+      "finalq": 0.899971,
+      "write_delay": 2.06826e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 155,
+      "ok": true,
+      "disturb": 0.140484,
+      "keep": 7.43453e-06,
+      "finalq": 0.899971,
+      "write_delay": 1.89966e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 175,
+      "ok": true,
+      "disturb": 0.153104,
+      "keep": 8.07056e-06,
+      "finalq": 0.899971,
+      "write_delay": 1.77588e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 195,
+      "ok": true,
+      "disturb": 0.164642,
+      "keep": 8.70661e-06,
+      "finalq": 0.899971,
+      "write_delay": 1.68089e-11
+    },
+    {
+      "corner": "ss",
+      "vdd": 0.9,
+      "temp": 85,
+      "width_nm": 215,
+      "ok": true,
+      "disturb": 0.17522,
+      "keep": 9.34268e-06,
+      "finalq": 0.899971,
+      "write_delay": 1.60558e-11
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 95,
+      "ok": true,
+      "disturb": 0.106467,
+      "keep": 4.5556e-06,
+      "finalq": 1.04998,
+      "write_delay": 1.40845e-11
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 115,
+      "ok": true,
+      "disturb": 0.127884,
+      "keep": 4.83737e-06,
+      "finalq": 1.04998,
+      "write_delay": 1.17151e-11
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 135,
+      "ok": true,
+      "disturb": 0.148218,
+      "keep": 5.11913e-06,
+      "finalq": 1.04998,
+      "write_delay": 1.03057e-11
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 155,
+      "ok": true,
+      "disturb": 0.167484,
+      "keep": 5.4009e-06,
+      "finalq": 1.04998,
+      "write_delay": 9.35259e-12
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 175,
+      "ok": true,
+      "disturb": 0.185715,
+      "keep": 5.68266e-06,
+      "finalq": 1.04998,
+      "write_delay": 8.65618e-12
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 195,
+      "ok": true,
+      "disturb": 0.202958,
+      "keep": 5.96441e-06,
+      "finalq": 1.04998,
+      "write_delay": 8.12005e-12
+    },
+    {
+      "corner": "ff",
+      "vdd": 1.05,
+      "temp": 0,
+      "width_nm": 215,
+      "ok": true,
+      "disturb": 0.219277,
+      "keep": 6.24616e-06,
+      "finalq": 1.04998,
+      "write_delay": 7.69207e-12
+    }
+  ]
+}

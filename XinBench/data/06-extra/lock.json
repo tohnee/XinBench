@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-12-29T16:56:39.495188+00:00",
+  "binding": {
+    "version": "XinBench-1.0",
+    "stage": "06-extra",
+    "code": {
+      "common.py": "6d52ff5d529ced3b1f133a2d73a6c0c7a0852d88f16dd4b0b8cb8c9d0355d2e9",
+      "dispatch.py": "c4fed1ea278629b2bbe5842034c0d36337a401e7647b299d0beef815ab901188",
+      "grade.py": "be2473ca68fd362f4b374442fc417363f55c7190dcb717637ceb2ef5e0bf04da",
+      "runtime.py": "c9ed66cfa699a7dd1006bc9e55e18fdbc4b0090568bf16b64632651dee28bffe"
+    },
+    "policy": {
+      "model": "gpt-6.3-astra",
+      "effort": "max",
+      "wall_seconds": 1800,
+      "max_total_tokens": 196608,
+      "max_output_tokens": 65536,
+      "turns": 1,
+      "tools": 0,
+      "fallback": false,
+      "retries": 0,
+      "token_cap_check": "post hoc"
+    },
+    "public": "49be1a623c289e41023b838db043f4c3ea54f03024420f996e0f172f1783cca6",
+    "private": "0154424279064df43db062fe5b8da9fbc72dbe55665c1be038d7a3223461bd93",
+    "ids": [
+      "EXT-HBM",
+      "EXT-SRAM",
+      "EXT-NAND",
+      "EXT-DRAM",
+      "EXT-FAB",
+      "EXT-SSD"
+    ]
+  },
+  "digest": "a1a848329e0d91f280d57ba47cf4c3dd147d967b5b7567a4571cab8c70fc39c7"
+}
