@@ -992,7 +992,959 @@
     "answer_sha256": null,
     "calls": [
       {
-        "http": 401,
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      }
+    ],
+    "effort": "max",
+    "id": "OR-1d1fdca47ebf",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "1d1fdca47ebf14a39628745268436e8b912ff1f28f86a74d9491acd6756e5303",
+    "public_probes": 2,
+    "receipt_sha256": "d31c304f083c369aadf388822751dfb89d057a7d91ff5e36d562ff6601912a11",
+    "seconds": 488.19,
+    "status": "over_budget",
+    "suite": "original",
+    "ticket_sha256": "1a4a174f4b5a58d1c1e504f8542d835512f1c51283449eaddcabe93033da3d6f",
+    "usage": {
+      "outputTokens": 47782,
+      "totalTokens": 209834
+    }
+  },
+  {
+    "answer_sha256": "983b7688c4d610e5e1312e8bd20ec38b3d04b900fb26e77347d3ada5b961d461",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-21aaeef2bb83",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "21aaeef2bb8302946eb892ef97faa2e187f2d815cfe9e1b93d08fa12c48df41e",
+    "public_probes": 1,
+    "receipt_sha256": "94851e8d293b5775fdc7f67ba7e4e3c010e443500e3752aee7efbdd38718c93a",
+    "seconds": 34.26,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "c1fb85abaac2e9139b47cd984aefe4e243bc8b3269640a9e970565d29ec1547f",
+    "usage": {
+      "outputTokens": 2485,
+      "totalTokens": 77843
+    }
+  },
+  {
+    "answer_sha256": "f8c4b243d820df966171bf3280ca268d1a4483a1d73cca08dd7eef293cbf419f",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-HBM3",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "34ac8706a1c31a44f9aba5a1d30c6b3bd2915b0c0c6524c83e4d3171e84e72df",
+    "public_probes": 1,
+    "receipt_sha256": "daecc73abb5de57d8dc5781555e7a67aa35a3b1a6cb1961d93e65c805c69f3ef",
+    "seconds": 234.97,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "3cc7809f3a768cb483624b7e470a47971c98512c94b01395bf675578aba58a50",
+    "usage": {
+      "outputTokens": 20948,
+      "totalTokens": 33223
+    }
+  },
+  {
+    "answer_sha256": "8fda24642c0c548554a4ce99cea7cd5570e4803caeb99b4cf3e9533fca391df0",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-4217c4776936",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "4217c4776936fc12ca253c36e2ef67a099be9fbe039226a498e210adaf66912c",
+    "public_probes": 1,
+    "receipt_sha256": "b31c2c5e9fd67c5ef03ce5f5de635cb1c871dc7a9bc947bfe92b8d28cf5c231c",
+    "seconds": 445.92,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "fc7d036a1c5f4f45648744891854c1282d8a505edfb9818fbba64d43e5031232",
+    "usage": {
+      "outputTokens": 34156,
+      "totalTokens": 103086
+    }
+  },
+  {
+    "answer_sha256": "c77f9296104116217e171f1e1b13c343bb8cf4734430afe0fb23080912beaaa5",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "PHY-DRC",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "422fef930649a3a2aac35e0e4562a11cb47b8b28d0206cf9a698322329071f7b",
+    "public_probes": 1,
+    "receipt_sha256": "08260db9a50e10b46034fdb62dafee075d39230080c1d744034860625519f9a2",
+    "seconds": 166.07,
+    "status": "complete",
+    "suite": "physical",
+    "ticket_sha256": "e0961ce684241651c72eb2c372ea9319e33dda01989c3cfe2f72dda41feb960f",
+    "usage": {
+      "outputTokens": 11905,
+      "totalTokens": 24652
+    }
+  },
+  {
+    "answer_sha256": "c9e1f4db09f2042599cb3c64b95250db2c70915ebfb731dd434a857a6f2fd680",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-42548040490b",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "42548040490bef72e7d320796a30179399bf43f0cbc15ea85972f2eefa2590e5",
+    "public_probes": 1,
+    "receipt_sha256": "9cf5d9aaea1ccd82b44271e7703ecfdb0f09c12263da31e78071b01b23b45f28",
+    "seconds": 62.24,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "a03623f9297411daf770f83b5fd2813f3ba62d7f10f2715ea182bcd9ac6d838e",
+    "usage": {
+      "outputTokens": 5005,
+      "totalTokens": 36084
+    }
+  },
+  {
+    "answer_sha256": "bdc229facd895666bcacce6cc19387981eb6647debad6f4de2e101e7b2ac704a",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-HBM4",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "45a167b8f938904d263e1866608c6054a14de8e843e9301c63e4713be34e594b",
+    "public_probes": 1,
+    "receipt_sha256": "800959aea718f36c5745cf7f49a56dee46a60138c6d5f0f38bba92c7809c93ed",
+    "seconds": 168.8,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "907700322df8ec2ce83de95e0d93fc914e67d613f360a77cb3f59e7380104186",
+    "usage": {
+      "outputTokens": 13046,
+      "totalTokens": 22449
+    }
+  },
+  {
+    "answer_sha256": "30464b4415cb9831f3d7b83a95f479d08c634ff3a4b0222f121d5b6014a8c04c",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      },
+      {
+        "http": 200,
+        "step": 5
+      },
+      {
+        "http": 200,
+        "step": 6
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-ETCH",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "46850957e6da129cf5790d3f722efbb981d1468448a8469c8445ac335c7f50a4",
+    "public_probes": 6,
+    "receipt_sha256": "d9dc5180369b0672da5555302ffa23f55be933c5800cd76cf4fd39b3f533b5eb",
+    "seconds": 421.42,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "9254ff36749937a7be067c3bc6e283a583874f11647ea5b68455f24b9f516ef0",
+    "usage": {
+      "outputTokens": 32604,
+      "totalTokens": 173430
+    }
+  },
+  {
+    "answer_sha256": "fdbb1ca59c6936de5b30dcaf3889bd2188d3b4f42d838d87a1afdd0c6e7e8b5a",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      },
+      {
+        "http": 200,
+        "step": 5
+      },
+      {
+        "http": 200,
+        "step": 6
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-VOLT",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "5a76cf0f3116c99bb5e52a8ed856da16429de816d8bd1510e41c7f8e05712472",
+    "public_probes": 6,
+    "receipt_sha256": "eb467bbd68837a3090208b084364e54fdf285769aa32435b5452ba50fc36ed8e",
+    "seconds": 284.9,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "122b59b95a062bf850d62eee2faac165318a49a686706005b5f23334a8d11ac1",
+    "usage": {
+      "outputTokens": 21845,
+      "totalTokens": 95180
+    }
+  },
+  {
+    "answer_sha256": "e3aa200ff5124395ef60e92dcd7b81ea6d14ed259d62f089f485916f1b50fde1",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-5d50e324fea9",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "5d50e324fea9a871d540525016bdb90c2a7f1939c051cfcabe648d5810fd7c8a",
+    "public_probes": 1,
+    "receipt_sha256": "7ea0b1cb7fef490f2c2792eed41180b20a25fb478e51a899a4ad3c241221f880",
+    "seconds": 167.92,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "d27ab400d941216e434a277d691772222d1d079133b01e3db52d276337c3b0f9",
+    "usage": {
+      "outputTokens": 13566,
+      "totalTokens": 26448
+    }
+  },
+  {
+    "answer_sha256": "43f2afc2e2fb6932bb97d478be7e52bec2204a3ffd43795f12b355c03739dede",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-MESS",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "656e41691c7e918e485f2cf06a8e2c54b9d2f1b027b43ebb931c1154d12ba4a9",
+    "public_probes": 4,
+    "receipt_sha256": "b319554ebd91f04263e32c64742e7923e0f3b177195fd449f085385ce9eeecc0",
+    "seconds": 81.52,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "146bcc1f413c46e54590cfea0f0c94677edbf3661164df63d05c331ef5703873",
+    "usage": {
+      "outputTokens": 7255,
+      "totalTokens": 20435
+    }
+  },
+  {
+    "answer_sha256": "9298846473abbca30c6ae8c5c00d8f23c2aa6396387477e060686394708c5cbf",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-DDR5",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "69402a5050739fd1b08487330f74fc246235591c90f991152a740443fc475eb6",
+    "public_probes": 1,
+    "receipt_sha256": "350458649dad451a59e3bcf5484e8e9ca42f0a454f6ff7c135110ce895cf7f5e",
+    "seconds": 210.76,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "06faaddc606bee9ae738ba47b30e0352a0593f19545c5b687172d5281076eb7c",
+    "usage": {
+      "outputTokens": 16420,
+      "totalTokens": 29877
+    }
+  },
+  {
+    "answer_sha256": "9c7e8b47cacfb08ccd867829e3a3d246396bd513b1a87c9595ea228be4903b88",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-734706133bc2",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "734706133bc20ef2a2bc076525f893c4cf0f2272dd2f49d3a729bd1e72873318",
+    "public_probes": 1,
+    "receipt_sha256": "87b53f7d7788242908b3ea79151cdd81dda48e82fe0b829b511606bba29eb846",
+    "seconds": 50.56,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "0e1230e3e9dff0e283e20cd1f3e5cb21a081024b988d34396d7bdf9c0382b604",
+    "usage": {
+      "outputTokens": 3589,
+      "totalTokens": 8139
+    }
+  },
+  {
+    "answer_sha256": "d607fca8b9fb24ccfcc38312e556e3071df3b85c223b277d9be0ca73743c98ee",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      }
+    ],
+    "effort": "max",
+    "id": "PHY-STA",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "74c435d8dc27a0dc964b744808225376841babc824bbea180c924b1576e2e968",
+    "public_probes": 2,
+    "receipt_sha256": "36dd77ee6495543933bb4aaf3ccb87a5a3fbfd4a7c1597a04593bd998ee0c5be",
+    "seconds": 259.74,
+    "status": "complete",
+    "suite": "physical",
+    "ticket_sha256": "f0bd1493610682bdf7033a67c9450c788724d868c3b4df37be06b76d41a4475b",
+    "usage": {
+      "outputTokens": 21650,
+      "totalTokens": 62674
+    }
+  },
+  {
+    "answer_sha256": "430e21a444c9e4740432d4f636315c9d491f35cca38dfe0db47d4cdd53eb8452",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-785dc2a97758",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "785dc2a97758fac748fa0903c014c5e984eeb46cc9efd0dca1518bfd20d4b87f",
+    "public_probes": 1,
+    "receipt_sha256": "34db8f79a26635ad060a4fe7e610319bdaaf4f7c537b52306932b281115fbb13",
+    "seconds": 39.44,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "7688f6a3a7ac4565c9e1babec94702b9226f242a5d080dc52b973dcb8499ae76",
+    "usage": {
+      "outputTokens": 3182,
+      "totalTokens": 7991
+    }
+  },
+  {
+    "answer_sha256": "3694cb22561bf82e2d0ad995dd06c1495cba6efb23f753c2ab2b1dab8ec6e204",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      },
+      {
+        "http": 200,
+        "step": 5
+      },
+      {
+        "http": 200,
+        "step": 6
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-LAT",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "78d2422ad91bcceed8d1b0f02ff3786dc084551685f2bfad6ba01bed10dfcd69",
+    "public_probes": 6,
+    "receipt_sha256": "b7fed315a78bbc005e5e0d59988cbe0a7c03e3f9de4f67725ff5564532cf73c0",
+    "seconds": 520.18,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "ccaa6e3f3080a788b4259dfb01eea7230ecd3516dda9eaa2136bc34b82cc965e",
+    "usage": {
+      "outputTokens": 40328,
+      "totalTokens": 59801
+    }
+  },
+  {
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "ST-FIFO",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "7dc558aa99179d05e01c031f987238815350c928ccfa4e73f116667f359e50d6",
+    "public_probes": 1,
+    "receipt_sha256": "23b8ff6910a2ab71bf2d35c24353382b4a5c5fa1cc2c9029bd4437d7b903de0a",
+    "seconds": 848.64,
+    "status": "invalid_output",
+    "suite": "stress",
+    "ticket_sha256": "e8ec816ead215495b613948a180ab29914fc8869ab975c24ffa01686e09a71dd",
+    "usage": {
+      "outputTokens": 65536,
+      "totalTokens": 133927
+    }
+  },
+  {
+    "answer_sha256": "94ec33236192ede5be52a03790a3e48eebfee29bde276a2302a3c967b4f85f7b",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-DREAM",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "925d887a925328a8889dc38100e5fad57430c9f39f469d7e56916c921092481d",
+    "public_probes": 1,
+    "receipt_sha256": "53937548ebd033662899056be7cdedc28e6ff4c7e59762590490c3d1cfc3a249",
+    "seconds": 217.71,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "8f22f76120a8a1584336f8e57b0382307fe69fa3c5db5690aedd7865dbf7a696",
+    "usage": {
+      "outputTokens": 19085,
+      "totalTokens": 37279
+    }
+  },
+  {
+    "answer_sha256": "d22f26dd6aee0c06403991441c525b5b2c1cc70d35f337bd633b7dd2be32a22c",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-93ed0a6d8546",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "93ed0a6d8546800c9a058274ba42047fc217a234aed5cc64b8f5b2d6907456d8",
+    "public_probes": 1,
+    "receipt_sha256": "c138635672c692bdf6f30b252298e9e949f1f6346d39bc6bb473751d2bcd31a4",
+    "seconds": 58.6,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "315ef6d0cd7a43ce3e71ee4d814dd6f24a6a752e6db779c67bae415eddd7cc11",
+    "usage": {
+      "outputTokens": 5133,
+      "totalTokens": 8867
+    }
+  },
+  {
+    "answer_sha256": "4305484b8583154bd39ff01e7b25f25d402ac2866a1c7b79b3fe4ed91952a19a",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-990b5dca1ec7",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "990b5dca1ec7990c2267228864f427753b8ff4916b0f0aef0ca67fa730c68773",
+    "public_probes": 1,
+    "receipt_sha256": "7b983a46372d72618a41df16c7532eea8432c606a958cb7059332454033427bf",
+    "seconds": 50.49,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "31a3fdf37bee33b30ef331ee653d4d335ec397d91c68cc60859b03085f6d05eb",
+    "usage": {
+      "outputTokens": 4385,
+      "totalTokens": 13405
+    }
+  },
+  {
+    "answer_sha256": "4a06ff2f3417067f5638e4c288064d5b7cee5b1c8a20acd713b8e7dce0f8de01",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "ST-STACK",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "9c570aad2665e737d92ff8f36fbbb15fa0ef116ca9a4f29426221f14a092489f",
+    "public_probes": 1,
+    "receipt_sha256": "cca8f41f3c0c6aee02a811cac0b99d731af684055c8f64d409f25a57ec9cf060",
+    "seconds": 479.74,
+    "status": "complete",
+    "suite": "stress",
+    "ticket_sha256": "9e2c60b1f0f8b8087622bfb1e95d0d333e34fb3b0027cde1b28cb76f8213ef81",
+    "usage": {
+      "outputTokens": 37515,
+      "totalTokens": 68253
+    }
+  },
+  {
+    "answer_sha256": "761233ea20c5c7872bf078d5072a4c7837382239e97e330207c42a28335e21c1",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "OR-a5c10ee1d195",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "a5c10ee1d1958fac264cdfa8a31e71525ada3ae9275237020f537cf16557f5ce",
+    "public_probes": 1,
+    "receipt_sha256": "35242cd312f80509f0a9e7ef6337ebab8260f52fe5e2239be783695d0de2d268",
+    "seconds": 113.15,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "625fa4a534f7561b94dbb4a8dc9c9919854dc4699aa6ffa6861c11358e95dfce",
+    "usage": {
+      "outputTokens": 10581,
+      "totalTokens": 21888
+    }
+  },
+  {
+    "answer_sha256": "40e5c1f0b993ffba2338426bbbb71c9e35d859640b9f7dacbe84c59a4b329fcb",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-OPENHBM",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "ba7c51ff74880f7201c94bf101a2802a6baff348691ff4f2a4cc657ec36f62dd",
+    "public_probes": 1,
+    "receipt_sha256": "6ee2d1a6c277c2393e1a8861599a153112b4aa704c3e080725ab46d22c805ee8",
+    "seconds": 53.63,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "491aafa829e4885f26e1532c0f0698bcae8a33ab8dec30f54953edeca3b8eb2b",
+    "usage": {
+      "outputTokens": 3537,
+      "totalTokens": 19736
+    }
+  },
+  {
+    "answer_sha256": "cde86730a330d21ead0f78af1497cb7f0d58a1f0d3a14d1b75735e626e0c28ad",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-LITEDRAM",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "baa17d63f58cccde74bd292dbd1311cdad09f98c6de44ca23596de791a5289d7",
+    "public_probes": 1,
+    "receipt_sha256": "e29ab7b9d8064836a69788c48523ff5c7677bbdb8e4de4cd8ac352e9a5995e79",
+    "seconds": 87.37,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "4dec45c1e417e1618ec9e5ce2a63bf5614ddfe57e9b3c6c28373fbc9ab38f2bc",
+    "usage": {
+      "outputTokens": 6348,
+      "totalTokens": 10768
+    }
+  },
+  {
+    "answer_sha256": "1d559d85bf2d2b7a80e939c344b6d098efe8a5fae3fb0eda4e540d6776837276",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      }
+    ],
+    "effort": "max",
+    "id": "OR-ddb38eb7d3b7",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "ddb38eb7d3b79f7620fc8ee47039c5e05c3e814656b87e7b7b3a765273fe4a34",
+    "public_probes": 2,
+    "receipt_sha256": "3cce7d3d10b0e258f9817d36f25f1584554edf86906298e65a89e7bb9baf7a66",
+    "seconds": 160.41,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "f166d701c42860f912f9cb987a70dd1e3fd8c36b666f955c025e66b4036c2e28",
+    "usage": {
+      "outputTokens": 13050,
+      "totalTokens": 34407
+    }
+  },
+  {
+    "answer_sha256": "79e95cb3f15c549a5e94f58bc2ecb1e207e31fae5b5373623ae013c481c53026",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      },
+      {
+        "http": 200,
+        "step": 5
+      },
+      {
+        "http": 200,
+        "step": 6
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-VTS",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "e537313323f9978609e6112754bf65826700cf9f72c8369114556b3323600879",
+    "public_probes": 6,
+    "receipt_sha256": "d4d134c47c387545d3d6a3d0e9072ab1f2968b470dd7b4b43e0226aaecb7eca9",
+    "seconds": 202.82,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "6f06d9730f5bf903b704209a128111b67ced3f972e2522151a02d89ebd88bc92",
+    "usage": {
+      "outputTokens": 16701,
+      "totalTokens": 68574
+    }
+  },
+  {
+    "answer_sha256": "efa49cc9fd7f7e85008de57daaa2d3f2112699c6d13f65b97127b9bb5c559e8a",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      },
+      {
+        "http": 200,
+        "step": 1
+      },
+      {
+        "http": 200,
+        "step": 2
+      },
+      {
+        "http": 200,
+        "step": 3
+      },
+      {
+        "http": 200,
+        "step": 4
+      },
+      {
+        "http": 200,
+        "step": 5
+      },
+      {
+        "http": 200,
+        "step": 6
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-FIELD",
+    "mode": "agent",
+    "model": "glm54",
+    "prompt": "f3d03e08629858e685bebf51c43d1b8ce77cfd6f36f338d363052512aaf5ce58",
+    "public_probes": 6,
+    "receipt_sha256": "e7410db9a35ce32e28eff67c5b03f0d0e545ad80bea6e4f71196e115c9c31566",
+    "seconds": 114.06,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "ea2ccaca711fcc97cb8ab5131aacd929437d4373346bf761c989f5cddd33095b",
+    "usage": {
+      "outputTokens": 7891,
+      "totalTokens": 31885
+    }
+  },
+  {
+    "answer_sha256": "20f6e3495831d40d8f0b507ff02727e507615d299599477cfd631719041ed428",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "OR-1d1fdca47ebf",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "1d1fdca47ebf14a39628745268436e8b912ff1f28f86a74d9491acd6756e5303",
+    "public_probes": 0,
+    "receipt_sha256": "a0a391fdf94f6f8395e43842d39eae17b60803fa75ab17dc4bbeb4363a9d8d46",
+    "seconds": 438.79,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "6cd7846944eaaa51621694ffa9a75153c4cecd79487550972481b54f74d47727",
+    "usage": {
+      "outputTokens": 44525,
+      "totalTokens": 73383
+    }
+  },
+  {
+    "answer_sha256": "f8c4b243d820df966171bf3280ca268d1a4483a1d73cca08dd7eef293cbf419f",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-HBM3",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "34ac8706a1c31a44f9aba5a1d30c6b3bd2915b0c0c6524c83e4d3171e84e72df",
+    "public_probes": 0,
+    "receipt_sha256": "4587a22269790f2d375d856881f62cebde45eed810df87186cc0b1d2c2b44c2c",
+    "seconds": 294.0,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "28bb8dc4767f87972de30caed360df3f6082e11247550cee50f41ee287d58eac",
+    "usage": {
+      "outputTokens": 23540,
+      "totalTokens": 24576
+    }
+  },
+  {
+    "answer_sha256": "e18a04b34715f39e3390d4d8040bc3c6c10534fc7bbd11f35850d387c45bd9bb",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "OR-4217c4776936",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "4217c4776936fc12ca253c36e2ef67a099be9fbe039226a498e210adaf66912c",
+    "public_probes": 0,
+    "receipt_sha256": "5b2e40183ef4204f95c4659821bbcf9b842b620eba9efaaec60f1b9afdb4c7f7",
+    "seconds": 540.78,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "1e00bcf8c4452298f25f88ca6b2afec703cf39d01ee62d3961a8a981a18c4a19",
+    "usage": {
+      "outputTokens": 60441,
+      "totalTokens": 91412
+    }
+  },
+  {
+    "answer_sha256": "c77f9296104116217e171f1e1b13c343bb8cf4734430afe0fb23080912beaaa5",
+    "calls": [
+      {
+        "http": 200,
         "step": 0
       }
     ],
@@ -1002,11 +1954,398 @@
     "model": "glm54",
     "prompt": "422fef930649a3a2aac35e0e4562a11cb47b8b28d0206cf9a698322329071f7b",
     "public_probes": 0,
-    "receipt_sha256": "498bbe958a4156e5c2fe591d6d840c244c3a170d9aea7f9d0efbdc631326bb35",
-    "seconds": 0.14,
-    "status": "http_401",
+    "receipt_sha256": "3d0acb622e7134bbaa6576eca88ca238fa2df060994d69c752d030577f54d90e",
+    "seconds": 197.2,
+    "status": "complete",
     "suite": "physical",
-    "ticket_sha256": "34597784f48cafc421d0cde821d59fcd2a936461763ed3db7bf9dcd39fe9451c",
-    "usage": null
+    "ticket_sha256": "207e58465b6da5e2705243f752b29e1568dd7061ce0c4401c6ecae844ae64ed7",
+    "usage": {
+      "outputTokens": 15765,
+      "totalTokens": 16176
+    }
+  },
+  {
+    "answer_sha256": "a9eda9da379036037c41f2e3a1f650da36ea65b4d0de2ab7ea6753ddcd0db876",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "OR-42548040490b",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "42548040490bef72e7d320796a30179399bf43f0cbc15ea85972f2eefa2590e5",
+    "public_probes": 0,
+    "receipt_sha256": "eb20c46cd31f4cd8d32cbbaccb7068197d70960722e4cf669ac8f79eb0f2facb",
+    "seconds": 37.4,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "411debf807791c310d419ad2162d20e92e8e72240821b6d4912cf14c372c2835",
+    "usage": {
+      "outputTokens": 3767,
+      "totalTokens": 17500
+    }
+  },
+  {
+    "answer_sha256": "bdc229facd895666bcacce6cc19387981eb6647debad6f4de2e101e7b2ac704a",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-HBM4",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "45a167b8f938904d263e1866608c6054a14de8e843e9301c63e4713be34e594b",
+    "public_probes": 0,
+    "receipt_sha256": "5cac8bd2f7cb496dc50204a9542c46863d9f65a875e34cfebd2aee39a10bf775",
+    "seconds": 241.66,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "9b6b075fed56b458c1f99cdd62101f325b1e295b793f5e4262fa48a091772793",
+    "usage": {
+      "outputTokens": 19063,
+      "totalTokens": 20105
+    }
+  },
+  {
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-ETCH",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "46850957e6da129cf5790d3f722efbb981d1468448a8469c8445ac335c7f50a4",
+    "public_probes": 0,
+    "receipt_sha256": "ddea9d3fc8abab539bd35cc8ef095fdde7ef7d1c94c0c469939c66b83c5d06fe",
+    "seconds": 760.77,
+    "status": "invalid_output",
+    "suite": "empirical",
+    "ticket_sha256": "1bf8eb240da65b4d25938bc196ffedd3a5b5936c6d983094812a7e78e5037910",
+    "usage": {
+      "outputTokens": 65536,
+      "totalTokens": 66114
+    }
+  },
+  {
+    "answer_sha256": "d5cda88b738d49cf31124c0a1ba5b31f18c2a42c039400a9a795f00cc0887bbc",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-VOLT",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "5a76cf0f3116c99bb5e52a8ed856da16429de816d8bd1510e41c7f8e05712472",
+    "public_probes": 0,
+    "receipt_sha256": "89f4dcc1d165feb5f5f875163d35ce7211e11493e4cef0c8f3a60a87ad7b11e6",
+    "seconds": 1428.69,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "1988feb29366cc4b1af053a8864175ac8a774339e1c652fd472cd572d5e5a72a",
+    "usage": {
+      "outputTokens": 64129,
+      "totalTokens": 64642
+    }
+  },
+  {
+    "answer_sha256": "aa7039c0dc015ca7243d8d3c47625e5bec218cefa4650890c6694b3166a66f71",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "OR-5d50e324fea9",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "5d50e324fea9a871d540525016bdb90c2a7f1939c051cfcabe648d5810fd7c8a",
+    "public_probes": 0,
+    "receipt_sha256": "94abff0ef765dc6bceb1ed49f5ce23e40089172fd3b67be1bfa478520b6ed833",
+    "seconds": 179.44,
+    "status": "complete",
+    "suite": "original",
+    "ticket_sha256": "2d707f29bae6d22cae49cb4c24f228fe291fc8c518523ec2c86fd1d69d49373c",
+    "usage": {
+      "outputTokens": 15597,
+      "totalTokens": 16956
+    }
+  },
+  {
+    "answer_sha256": "dfe24524e3f54bbda07ba30e073298e2ef4989ebeacf80749fdbcde9bfff99e7",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-MESS",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "656e41691c7e918e485f2cf06a8e2c54b9d2f1b027b43ebb931c1154d12ba4a9",
+    "public_probes": 0,
+    "receipt_sha256": "c0bcce4a8efddaa3663fb1fba4a0d385a14615038db41a27f32e325c2226d30d",
+    "seconds": 269.86,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "c35aa11afd61a4ffa926b0133bc0c232855d498d775c82923b746aaad2ff64ad",
+    "usage": {
+      "outputTokens": 30986,
+      "totalTokens": 31499
+    }
+  },
+  {
+    "answer_sha256": "9298846473abbca30c6ae8c5c00d8f23c2aa6396387477e060686394708c5cbf",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-DDR5",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "69402a5050739fd1b08487330f74fc246235591c90f991152a740443fc475eb6",
+    "public_probes": 0,
+    "receipt_sha256": "c4247870f71871d37093bca0d0059c4f4f96ddb88a5246dda0bd07d0252b7f6f",
+    "seconds": 217.51,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "921b6fd35d567daaaf5985b9d019e3a8dec713b14f7613fda8b8951ec872c7a8",
+    "usage": {
+      "outputTokens": 24366,
+      "totalTokens": 25411
+    }
+  },
+  {
+    "answer_sha256": "d607fca8b9fb24ccfcc38312e556e3071df3b85c223b277d9be0ca73743c98ee",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "PHY-STA",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "74c435d8dc27a0dc964b744808225376841babc824bbea180c924b1576e2e968",
+    "public_probes": 0,
+    "receipt_sha256": "6c84f96d35bb5755dc7be705f93b4af1cd392b9720ca4703a5e3646e415a15c2",
+    "seconds": 195.18,
+    "status": "complete",
+    "suite": "physical",
+    "ticket_sha256": "ab72aa2f927e2ed77a09112d15fab3ad5397d7e593e9c55d4411983f44f3487b",
+    "usage": {
+      "outputTokens": 18478,
+      "totalTokens": 19077
+    }
+  },
+  {
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-LAT",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "78d2422ad91bcceed8d1b0f02ff3786dc084551685f2bfad6ba01bed10dfcd69",
+    "public_probes": 0,
+    "receipt_sha256": "c53c4a033b57e4ff16d06dd30cadb6200185a7975e47e56301fc7ba7cb2fb94e",
+    "seconds": 930.03,
+    "status": "invalid_output",
+    "suite": "empirical",
+    "ticket_sha256": "a564a824323f5df1ba139dfdaa77c4348a96bb2e6cb924eb7644832c1aa7e358",
+    "usage": {
+      "outputTokens": 65536,
+      "totalTokens": 66085
+    }
+  },
+  {
+    "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "ST-FIFO",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "7dc558aa99179d05e01c031f987238815350c928ccfa4e73f116667f359e50d6",
+    "public_probes": 0,
+    "receipt_sha256": "d763cb2fef03a4e18d8da1b02aa47fa6927de4a1adc88e7f3b864c4bbd6ba779",
+    "seconds": 919.74,
+    "status": "invalid_output",
+    "suite": "stress",
+    "ticket_sha256": "d316c43cbd4311f4d872acb9a93e79d9eb39fc14e3279a3e9c20175b8262e78c",
+    "usage": {
+      "outputTokens": 65536,
+      "totalTokens": 66975
+    }
+  },
+  {
+    "answer_sha256": "38ed0ae24d532e6ba82e16f5fade1cd824dc5005df454c8bca97d0995b30af54",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-DREAM",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "925d887a925328a8889dc38100e5fad57430c9f39f469d7e56916c921092481d",
+    "public_probes": 0,
+    "receipt_sha256": "fd9b32a70a58dc458e81267a81eaf4ed0475c11985cbaa254ca8659a92a68690",
+    "seconds": 260.0,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "cc38676c45af73726088c1ee15f9cb4c2ff4ffb11de69b5b2f423ec16e6b3890",
+    "usage": {
+      "outputTokens": 30169,
+      "totalTokens": 31499
+    }
+  },
+  {
+    "answer_sha256": "4a06ff2f3417067f5638e4c288064d5b7cee5b1c8a20acd713b8e7dce0f8de01",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "ST-STACK",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "9c570aad2665e737d92ff8f36fbbb15fa0ef116ca9a4f29426221f14a092489f",
+    "public_probes": 0,
+    "receipt_sha256": "581571a01dbb67d3d5fd5a1aa001c0527392ad3650e5cabf6f5c7da68a2699c8",
+    "seconds": 385.11,
+    "status": "complete",
+    "suite": "stress",
+    "ticket_sha256": "67274dc80a222cb409377faa0b4db8f4254cedb2b9eca980e168bda79a22de98",
+    "usage": {
+      "outputTokens": 29747,
+      "totalTokens": 30891
+    }
+  },
+  {
+    "answer_sha256": "76e6d49a8e4f7d2239a736d5a1ad242ff9d3c6eed24b9c03aefc9f6a4c8287cc",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-OPENHBM",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "ba7c51ff74880f7201c94bf101a2802a6baff348691ff4f2a4cc657ec36f62dd",
+    "public_probes": 0,
+    "receipt_sha256": "4358c5e0abe055ade695b30b35e3386faa642c4b44b5992985b400699cfb84bd",
+    "seconds": 65.4,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "57ff792bdeac034b204907e44da052d6d0cbf2521f63ffe06db8361b5814f238",
+    "usage": {
+      "outputTokens": 6057,
+      "totalTokens": 12627
+    }
+  },
+  {
+    "answer_sha256": "71b9cdf5ba33ef0991715deae68f362559f70bb0161335df8bf639c9cfb45d25",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "CTL-LITEDRAM",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "baa17d63f58cccde74bd292dbd1311cdad09f98c6de44ca23596de791a5289d7",
+    "public_probes": 0,
+    "receipt_sha256": "8332c498c447a8ef4740b41c295ec70aa6423f65e0f623861d6f8d7e99e92f98",
+    "seconds": 136.3,
+    "status": "complete",
+    "suite": "control",
+    "ticket_sha256": "e04914d076c041986b95346f3079a3a887a7d41aa8e49ce8acaa9909ea575316",
+    "usage": {
+      "outputTokens": 10550,
+      "totalTokens": 11229
+    }
+  },
+  {
+    "answer_sha256": "0f547cd535e4ac3d0a304a5d540c1d7a167b1fb2da2dbd5ed75d69eaf0b65a33",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-VTS",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "e537313323f9978609e6112754bf65826700cf9f72c8369114556b3323600879",
+    "public_probes": 0,
+    "receipt_sha256": "ec2e44a9dc8e9c1adf126a29c77e1fd7c49980ca77155f209dd9c31279919f53",
+    "seconds": 218.24,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "07776b56cac4f96a810b41631e42dd0d183382047cf7e4622311762539655c80",
+    "usage": {
+      "outputTokens": 19141,
+      "totalTokens": 19671
+    }
+  },
+  {
+    "answer_sha256": "1473c239f4e9a219df351176d05d2fa1a1165b9c204aa0dd903da8da74c97258",
+    "calls": [
+      {
+        "http": 200,
+        "step": 0
+      }
+    ],
+    "effort": "max",
+    "id": "EMP-FIELD",
+    "mode": "closed",
+    "model": "glm54",
+    "prompt": "f3d03e08629858e685bebf51c43d1b8ce77cfd6f36f338d363052512aaf5ce58",
+    "public_probes": 0,
+    "receipt_sha256": "d7e1f4958f201478729f6bcfab2359cbff258dd56de36618c2e43f64778bffd1",
+    "seconds": 270.08,
+    "status": "complete",
+    "suite": "empirical",
+    "ticket_sha256": "534ebd824b4eb7b73077fbc4046b85400ce6cbcaa271923c19c7c347892985be",
+    "usage": {
+      "outputTokens": 23162,
+      "totalTokens": 23660
+    }
   }
 ]

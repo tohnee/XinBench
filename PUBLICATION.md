@@ -1,10 +1,16 @@
 # XinBench 公开发布核对
 
+## 4.0 补测 · 当前 main
+
+2026-12-31T08:41:54+08:00 · [最新双榜](output/XinBench-4.0/排行榜.md) · [GLM 明细](output/XinBench-4.0/GLM实测.md) · [下载最新源码和离线看板](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip)
+
+主集已定 101/300，独立压力组已定 8/24。当前分支用 `python3 -BS publication/verify4.py` 校验文件和双榜。历史 4.0 Release 与附件保持原样。下节资产摘要对应发布当时的静态文件。
+
 ## 4.0 · 六模型分榜与 Astra Max 实测
 
 2026 年 12 月 31 日 · [Release v4.0.0](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [README](README.md) · [六模型双榜](output/XinBench-4.0/排行榜.md) · [实测报告](output/XinBench-4.0/实测报告.md)
 
-4.0 公开包以固定版本的源码、冻结判分器和脱敏证据为准。主集为 25 题，追加压力组 2 题单列。闭卷首轮与历史补测分开。六个模型的任务状态共 324 行，已定 62 个，未发送 246 个，隔离 16 个。缺测不会换算为错误答案。此次发布没有额外发起模型请求。
+首发版本的 [原始双榜](https://github.com/tohnee/XinBench/blob/v4.0.0/output/XinBench-4.0/排行榜.md) 截止于补测前。4.0 公开包以固定版本的源码、冻结判分器和脱敏证据为准。主集为 25 题，追加压力组 2 题单列。闭卷首轮与历史补测分开。六个模型的任务状态共 324 行，已定 62 个，未发送 246 个，隔离 16 个。缺测不会换算为错误答案。此次发布没有额外发起模型请求。
 
 | 发布资产 | 字节 | SHA-256 |
 |---|---:|---|

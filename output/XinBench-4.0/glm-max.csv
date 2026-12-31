@@ -1,0 +1,28 @@
+﻿cohort,id,title,suite,closed,agent,delta,closed_status,agent_status,agent_probes,closed_tokens,agent_tokens
+main,OR-93ed0a6d8546,RAM 时序缺陷修复,original,0,0,0,reused,complete,1,,8867
+main,OR-5d50e324fea9,异步 FIFO 跨时钟域实现,original,0,1,1,complete,complete,1,16956,26448
+main,OR-ddb38eb7d3b7,SDRAM 自动刷新与读写，Verified 题面,original,0,1,1,reused,complete,2,,34407
+main,OR-a5c10ee1d195,SDRAM 自动刷新与读写，原始题面，3.0 前已收录,original,0,0,0,reused,complete,1,,21888
+main,OR-990b5dca1ec7,双端口存储器 ECC 修改,original,1,1,0,reused,complete,1,,13405
+main,OR-785dc2a97758,直写缓存 Lint 修复,original,1,1,0,reused,complete,1,,7991
+main,OR-42548040490b,异步 FIFO 工程调试,original,0,0,0,complete,complete,1,17500,36084
+main,OR-21aaeef2bb83,DDR4 项目索引仲裁局部逻辑，非时序签核,original,1,1,0,reused,complete,1,,77843
+main,OR-4217c4776936,DCCM SECDED 与原子读改写,original,0,0,0,complete,complete,1,91412,103086
+main,OR-1d1fdca47ebf,外存虚拟 FIFO 与 AXI 写提交顺序,original,0,0,0,complete,over_budget,2,73383,209834
+main,OR-734706133bc2,数据通路扰码器面积优化，PPA 代理，非存储器件指标,original,1,1,0,reused,complete,1,,8139
+main,CTL-DDR5,DDR5 时序反推,control,1,1,0,complete,complete,1,25411,29877
+main,CTL-HBM3,HBM3 时序反推,control,1,1,0,complete,complete,1,24576,33223
+main,CTL-HBM4,HBM4 时序反推,control,1,1,0,complete,complete,1,20105,22449
+main,CTL-DREAM,DreamRAM 三栈容错,control,1,0,-1,complete,complete,1,31499,37279
+main,CTL-OPENHBM,OpenHBM 三模块 RTL,control,1,1,0,complete,complete,1,12627,19736
+main,CTL-LITEDRAM,LiteDRAM MR6 修复,control,1,1,0,complete,complete,1,11229,10768
+main,PHY-DRC,KLayout 规则与阵列修复,physical,1,1,0,complete,complete,1,16176,24652
+main,PHY-STA,SRAM 宏布局与路径时序,physical,1,1,0,complete,complete,2,19077,62674
+main,EMP-LAT,DRAM 时序表征,empirical,0,1,1,invalid_output,complete,6,66085,59801
+main,EMP-VOLT,DRAM 低压保持,empirical,1,1,0,complete,complete,6,64642,95180
+main,EMP-VTS,DRAM 保持外推,empirical,1,1,0,complete,complete,6,19671,68574
+main,EMP-MESS,访存性能建模,empirical,1,1,0,complete,complete,4,31499,20435
+main,EMP-ETCH,晶圆刻蚀,empirical,0,1,1,invalid_output,complete,6,66114,173430
+main,EMP-FIELD,DDR4 现场预警,empirical,1,1,0,complete,complete,6,23660,31885
+stress,ST-FIFO,跨 DDR5 与 HBM4 的调度优化,stress,0,0,0,invalid_output,invalid_output,1,66975,133927
+stress,ST-STACK,四栈热约束与失效容错,stress,1,1,0,complete,complete,1,30891,68253

@@ -2,20 +2,22 @@
 
 **存储芯片研发、制造与可靠性评测** · DRAM / HBM / SRAM / 3D NAND / SSD
 
-[4.0 Release](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [下载公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) · [六模型排行榜](output/XinBench-4.0/排行榜.md) · [离线交互看板](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Dashboard.html) · [七道公开样例](XinBench4/public_exam/README.md) · [发布核验](https://github.com/tohnee/XinBench/blob/v4.0.0/PUBLICATION.md)
+[4.0 首发快照](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [首发公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) · [六模型排行榜](output/XinBench-4.0/排行榜.md) · [最新看板源码](output/XinBench-4.0/index.html) · [下载最新快照](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip) · [七道公开样例](XinBench4/public_exam/README.md) · [发布核验](PUBLICATION.md)
 
 XinBench 用可执行的工程验收评测大模型。4.0 主集有 **25 道题**，覆盖控制器修复、DRAM 时序恢复、SRAM 宏布局、晶圆刻蚀和 DDR4 现场预警等任务。另有 2 道追加压力题独立计分。1.0 至 3.0 的题目、报告和版本归档继续保留。
 
-**本轮结果**　GPT-6.3 Astra Max 在 24 道共同定分题上，闭卷得 21 分，受限 Agent 得 19 分。两种模式各通过 8 道控制器与版图新题，也都通过 2 道追加压力题。跨设备预警仍是共同弱项。其他五个模型覆盖不足，暂不比较六模型名次。
+**GLM-5.4 Max 补测完成。** 主集闭卷 16/25（64%），受限 Agent 19/25（76%），净增 3 分。Agent 与 GPT-6.3 Astra Max 同为 19 分，25 道题中各有 2 道独自通过。闭卷共同定分的 24 题中，Astra 得 21 分，GLM 得 16 分。其他模型覆盖不齐，暂不排六模型名次。
 
 ## 六模型 Max 排行榜
 
-2026 年 12 月 31 日 01:11（UTC+8）快照。分数为**得分 / 已定题数**。两种模式各有 25 道主集题，只有全部定分才显示该组百分比。横线表示缺测，模型按固定顺序排列。
+[GLM 补测与同题比较](output/XinBench-4.0/GLM实测.md) · [GLM 逐题 CSV](output/XinBench-4.0/glm-max.csv)
+
+2026-12-31T08:41:54+08:00 核分快照。分数为**得分 / 已定题数**。两种模式各有 25 道主集题，只有全部定分才显示该组百分比。横线表示缺测，模型按固定顺序排列。
 
 | 模型 | 闭卷主集 | 闭卷待定 | Agent 主集 | Agent 待定 | 本轮证据 |
 |---|---:|---:|---:|---:|---|
 | **GPT-6.3 Astra Max** | **21/24** | 1 | **19/25 · 76.00%** | 0 | 原题复用与本轮新答卷 |
-| GLM-5.4 Max | 4/7 | 18 | — | 25 | 部分闭卷原题 |
+| **GLM-5.4 Max** | **16/25 · 64.00%** | 0 | **19/25 · 76.00%** | 0 | 复用 7 份历史闭卷，其余独立测量 |
 | DeepSeek V4.1 Flash Max | 1/2 | 23 | — | 25 | 部分闭卷原题 |
 | Kimi K3.1 Pro Max | — | 25 | — | 25 | 旧 R2 去重 4/5，另列历史诊断 |
 | Claude Opus 5.6 Max | — | 25 | — | 25 | 暂无本轮判决 |
@@ -24,6 +26,20 @@ XinBench 用可执行的工程验收评测大模型。4.0 主集有 **25 道题*
 Astra 闭卷首轮缺少一份异步 FIFO 答卷。已有历史补测答卷的两版原判均未通过。**含补测的闭卷累计值为 21/25（84.00%）**，不回填首轮。GLM 和 DeepSeek 的样本范围不同，不按局部得分率排序。
 
 [闭卷与 Agent 分榜](output/XinBench-4.0/排行榜.md) · [汇总 CSV](output/XinBench-4.0/leaderboard.csv) · [闭卷逐题](output/XinBench-4.0/closed.csv) · [Agent 逐题](output/XinBench-4.0/agent.csv) · [同题配对](output/XinBench-4.0/paired.csv) · [缺测核对](output/XinBench-4.0/缺测核对.md)
+
+## GLM-5.4 Max 实测
+
+| 任务 | 闭卷 | 受限 Agent |
+|---|---:|---:|
+| 主集 25 | 16/25 · 64.00% | 19/25 · 76.00% |
+| 其中原题 11 | 4/11 · 36.36% | 6/11 · 54.55% |
+| 其中新增工程 14 | 12/14 · 85.71% | 13/14 · 92.86% |
+| 控制器 6 | 6/6 · 100.00% | 5/6 · 83.33% |
+| 物理设计 2 | 2/2 · 100.00% | 2/2 · 100.00% |
+| 实测数据 6 | 4/6 · 66.67% | 6/6 · 100.00% |
+| 独立压力组 2 | 1/2 · 50.00% | 1/2 · 50.00% |
+
+两种模式共同定分的 25 道主集题中，闭卷 16 分，受限 Agent 19 分。Agent 提高 4 题、持平 20 题、下降 1 题。 详见[配对分析与限制](output/XinBench-4.0/GLM实测.md)。
 
 ## GPT-6.3 Astra Max 实测
 
@@ -64,9 +80,9 @@ Astra 闭卷首轮缺少一份异步 FIFO 答卷。已有历史补测答卷的�
 
 1. 同一模型、模式、输入只认一次正式尝试。若同一输入有两版判分器，各占半分。缺任一判决则整题待定。未发卷、认证失败和环境异常不按错误答案计分。
 2. Max 请求的单题上限为 1,800 秒、65,536 输出 token、196,608 累计 token。闭卷无工具，受限 Agent 最多调用 6 次公开检查。只对最终正式提交计分。旧闭卷答卷与本轮客户端、执行时间有差异。
-3. 六模型、双模式、27 题共有 324 个位置。主集定分 58/300，压力组定分 4/24。另有 246 个未发送、16 个已隔离。没有依据给缺测题估分。
+3. 六模型、双模式、27 题共有 324 个位置。主集定分 101/300，压力组定分 8/24。另有 203 个未发送、12 个已隔离。没有依据给缺测题估分。
 
-下载 [4.0 公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) 并解压，或检出 `v4.0.0`。在根目录使用 Python 3.11+ 标准库即可离线核对文件、逐题账本和排行榜。核对不联网，不请求模型。
+[下载最新 main](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip) 并解压，或拉取仓库 main。v4.0.0 是补测前的固定快照，最新排行榜以 main 分支为准。在根目录使用 Python 3.11+ 标准库即可离线核对文件、逐题账本和排行榜。核对不联网，不请求模型。
 
 ```sh
 python3 -BS publication/verify4.py

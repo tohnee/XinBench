@@ -45,7 +45,7 @@ def main():
     ]
     for mode in MODES:
         text += [
-            "## " + MD[mode] + "核心原判",
+            "## " + MD[mode] + (" 核心原判" if mode == "agent" else "核心原判"),
             "",
             "| 来源 | 位置 | " + " | ".join(NAMES.values()) + " |",
             "|---|---:|" + "---:|" * 6,
@@ -73,7 +73,7 @@ def main():
             ]
         text += [""]
     text += [
-        "受限 Agent 的 SiliconBench 外存 AXI FIFO 正式计为预算失败，表中只计入预算内实际运行的版本判决。该题终稿的[离线功能原判](overbudget_diagnostic.json)独立保存。",
+        "Astra 受限 Agent 的 SiliconBench 外存 AXI FIFO 正式计为预算失败，表中只计入预算内实际运行的版本判决。该题终稿的[离线功能原判](overbudget_diagnostic.json)独立保存。GLM 在同一题的工具交互中超预算，没有正式终稿，两者的预算失败都只在主榜计零。",
         "",
         "## 历史 Max 全库闭卷快照",
         "",
@@ -107,7 +107,7 @@ def main():
     refs = read(OUT / "original_replay_glm_ds.json")["results"]
     text += [
         "",
-        "## 已有答卷离线回放",
+        "## 历史闭卷答卷离线回放",
         "",
         "| 记录 | 输入 | 版本化判决 | 通过判决 | 去重得分 |",
         "|---|---:|---:|---:|---:|",
@@ -140,7 +140,7 @@ def main():
     need(all(x["matched"] for x in ast + refs))
     text += [
         "",
-        "复算没有调用任何被评模型。Astra、GLM 和 DeepSeek 的逐版本回答与原判记录一致，Kimi 旧版结果只作附加诊断。",
+        "本节只核对历史闭卷存档，不含 4.0 新增作答。离线复算没有调用任何被评模型。Astra、GLM 和 DeepSeek 的逐版本回答与原判记录一致，Kimi 旧版结果只作附加诊断。",
         "",
         "[GLM 与 DeepSeek 逐题复算摘要](original_replay_glm_ds.json)",
     ]

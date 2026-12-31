@@ -33,15 +33,20 @@ TITLES = {
     "PHY-DRC": "KLayout 规则与阵列修复",
     "PHY-STA": "SRAM 宏布局与路径时序",
 }
-STATUS = dict(
-    ready="可用",
-    prior_key_401="官方认证失败 401",
-    no_balance="余额不可用",
-    no_official_key="缺官方凭据",
-    quota="订阅额度用尽",
-    credential_present="已配置凭据",
-    preflight_failed="预检异常",
-)
+STATUS = dict(ready="可用", unavailable="不可用", unverified="未确认")
+
+
+def glm_scope(rows):
+    closed = {r["id"]: r for r in rows if r["model"] == "glm54" and r["mode"] == "closed"}
+    note = ["GLM-5.4 闭卷的 PHY-DRC 首次请求在认证阶段被拒绝，未生成答卷。"]
+    if closed["PHY-DRC"]["receipt"] != "498bbe958a4156e5c2fe591d6d840c244c3a170d9aea7f9d0efbdc631326bb35":
+        note.append("该题另获一次正式 Max 请求，旧拒绝记录单独留档。")
+    legacy = [i for i in ('OR-1d1fdca47ebf', 'OR-4217c4776936', 'OR-5d50e324fea9') if closed[i]["source"] == "xin4"]
+    if legacy:
+        note.append(f"另有 {len(legacy)} 道旧协议题各获一次独立 Max 请求（{'、'.join(legacy)}）。")
+    note.append("每题每种模式只保留一条本榜记录，旧协议尝试不计入本榜。"
+                "[原发布版记录](https://github.com/tohnee/XinBench/blob/v4.0.0/output/XinBench-4.0/receipts.json)")
+    return "".join(note)
 
 
 def need(ok, msg="proof mismatch"):
@@ -290,9 +295,9 @@ def outstanding(allrows, availability):
     text = [
         "# 六模型 Max 缺测核对",
         "",
-        "主集为 25 题，追加压力组为 2 题，闭卷和受限 Agent 分列。未发送只表示没有找到该模式的申请记录。未定分的旧答卷、旧请求和本轮认证失败的票据均不允许自动重发。此表不会触发网络请求。",
+        "主集为 25 题，追加压力组为 2 题，闭卷和受限 Agent 分列。未发送只表示没有找到该模式的申请记录。未定分的旧答卷、旧请求和本轮尚未定分的票据均不允许自动重发。此表不会触发网络请求。",
         "",
-        "| 模型 | 模式 | 主集已判 / 25 | 压力已判 / 2 | 未发送 | 隔离 | 入口状态 |",
+        "| 模型 | 模式 | 主集已判 / 25 | 压力已判 / 2 | 未发送 | 隔离 | 预检快照 |",
         "|---|---|---:|---:|---:|---:|---|",
     ]
     for model in MODELS:
@@ -316,9 +321,9 @@ def outstanding(allrows, availability):
             text.append(f"| {NAMES[model]} | {MD[mode]} | {counts['main']} | {counts['stress']} | {counts['unclaimed']} | {counts['hold']} | {STATUS.get(service, service)} |")
     text += [
         "",
-        "GLM 的一次 401 已保留独立票据。Astra 缺卷有历史补测，Kimi 闭卷原题有旧协议记录。额度或凭据恢复只会解除服务端限制，无法解除这些逐题隔离。未经明示不使用代理模型、不重发隔离请求。",
+        "预检状态只反映记录时的入口情况。Astra 缺卷有独立历史补测，Kimi 的闭卷原题有旧协议记录。入口恢复后仍保留逐题隔离。", "", glm_scope(allrows), "",
         "",
-        "每一道未定分题可在[逐项清单](outstanding.csv)追查。hold 表示隔离，unclaimed 表示未找到同模式申请。实际运行还要检查官方服务、档位、余额及本机账本，不能直接把此表作为派发命令。",
+        "每一道未定分题可在[逐项清单](outstanding.csv)追查。hold 表示隔离，unclaimed 表示未找到同模式申请。派发前仍需核对评测端完整账本。",
         "",
         "[实测报告](实测报告.md) · [收据摘要](receipts.json) · [入口预检时间与状态](availability.json)",
     ]
@@ -339,7 +344,7 @@ def build():
     text = [
         "# XinBench 4.0 · Max 实测",
         "",
-        f"本机核验时间 {dt}。首轮按独立输入计分，双判取两版均值，任一版本未定则整题保留。分数列为得分 / 已定分数，只有覆盖整组时显示百分比。缺测用 — 表示。",
+        f"本机核验时间 {dt}。首轮按独立输入计分，双判取两版均值，任一版本未定则整题保留。分数列为得分 / 已定题数，只有覆盖整组时显示百分比。缺测用 — 表示。",
         "",
         "主集 25 题由 11 道原题和 14 道新增工程题构成。追加压力组单列。六个模型的目标协议使用相同档位请求与预算，各厂商实际推理量未必相等。模型按预设顺序列出。",
         "",
@@ -348,7 +353,7 @@ def build():
         selected = [r for r in allrows if r["mode"] == mode]
         save_csv(OUT / (mode + ".csv"), selected)
         text += [
-            "## " + MD[mode] + "榜",
+            "## " + MD[mode] + (" 榜" if mode == "agent" else "榜"),
             "",
             "| 模型 | 原题 11 | 控制器 6 | 版图 2 | 实测数据 6 | 新增 14 | 主集 25 | 待定 | 追加压力 |",
             "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
@@ -419,7 +424,7 @@ def build():
             text.append(
                 f"| {TRACK[t['suite']]} | {t['title']} | {fmt(t['closed'])} | {fmt(t['agent'])} | {fmt(t['probes'])} |"
             )
-    text += ["", "## 复用与限制", ""]
+    text += ["", "## 复用与限制", "", glm_scope(allrows), "", "入口预检为时间快照，实际覆盖以逐题判决为准。各模型的异常计数包含追加压力组。", ""]
     for v in MODELS:
         a = [
             r
@@ -440,7 +445,7 @@ def build():
             if r["model"] == v and r["source"] == "xin4" and r["status"] != "complete"
         )
         text.append(
-            f"- {NAMES[v]}　{STATUS.get(availability[v]['status'], availability[v]['status'])}。"
+            f"- {NAMES[v]}　预检{STATUS.get(availability[v]['status'], '未确认')}。"
             + (" ".join(f"{k} × {n}" for k, n in issues.items()) if issues else "")
         )
     text += [
@@ -449,9 +454,9 @@ def build():
         "",
         "异步 FIFO 题面提及顶层 rtl/async_fifo.v，但原判仅允许改动三个支持模块。Astra 的 Agent 终稿同时修改了顶层，两版都在提交检查阶段拒绝。这一判决不能说明该电路功能是否正确。",
         "",
-        "[新增题分析与验收维度](新增工程题分析.md) · [七套原判分项](原判分项.md) · [首案离线诊断](diagnostics.csv)",
+        "[GLM 补测与同题比较](GLM实测.md) · [Astra 新增题分析](新增工程题分析.md) · [七套原判分项](原判分项.md) · [首案离线诊断](diagnostics.csv)",
         "",
-        "受限 Agent 最多进行 6 次公开试验，终验只看最后一次正式提交。原题反馈仅为公开片段的格式和编译信息。两种模式保持题面、判分器和资源上限一致。SmartMem 是样本内登记告警预测，版图时序是 12 条派生路径的 OpenSTA 验收。单次结果不能外推到全体器件、生产良率或完整芯片签核。",
+        "受限 Agent 最多进行 6 次公开试验，终验只看最后一次正式提交。原题反馈仅为公开片段的格式和编译信息。两种模式使用相同题面和终验程序。原题闭卷复用历史 Max 记录，客户端与运行时间有差异。SmartMem 是样本内登记告警预测，版图时序是 12 条派生路径的 OpenSTA 验收。单次结果不能外推到全体器件、生产良率或完整芯片签核。",
         "",
         "[逐题台账](ledger.csv) · [模式配对](paired.csv) · [闭卷](closed.csv) · [Agent](agent.csv) · [核验摘要](summary.json) · [服务预检](availability.json) · [缺测核对](缺测核对.md)",
     ]
@@ -464,7 +469,7 @@ def build():
             need(r["status"] == "over_budget" and r["score"] == 0 and r["answer"] == item["answer"])
             status = {True:"通过",False:"未通过",None:"待定"}.get(item["result"]["pass"], "版本分歧")
             text.append(f"- {NAMES[r['model']]} {MD[r['mode']]} · {r['title']}使用 {r['tokens']:,} token，主榜计 0 分。终稿离线原判{status}。")
-        text += ["", "[预算外原判记录](overbudget_diagnostic.json)"]
+        text += ["", "GLM 的外存 AXI FIFO 在第三次模型返回时累计 209,834 token，超出上限，模型请求继续调用工具，未提交终稿。该题计零，没有可复验的 GLM 终稿。 [Astra 预算外原判记录](overbudget_diagnostic.json)"]
     (OUT / "实测报告.md").write_text("\n".join(text) + "\n")
     put(
         OUT / "summary.json",
