@@ -1,22 +1,31 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>XinBench 4.0 · 存储芯片工程实测</title>
+<title>XinBench 4.0.1 · 存储芯片工程实测</title>
 <style>
 *{box-sizing:border-box}body{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#172c3d;background:#f3f6f8;margin:0;font-variant-numeric:tabular-nums}
 header{background:#10283b;color:white;border-top:5px solid #48d4ba;padding:28px 0 22px}main,header>div{max-width:1280px;margin:auto;padding:0 26px}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(25px,3.4vw,40px);letter-spacing:-.8px}h2{font-size:21px}small,header p{color:#bbd1e2}strong{color:#26775f}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}section{background:white;margin:22px 0 0;padding:22px;border:1px solid #dbe5ea;border-radius:14px}button,input,select{font:inherit;color:#163749;border:1px solid #cbd7df;background:white;border-radius:7px;padding:6px 14px;max-width:100%}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#116958;border-color:#116958}.scroll{overflow:auto;margin-top:10px;max-height:620px}table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-size:14px}th{text-align:right;position:sticky;top:0;z-index:1;background:#eaf1f5;color:#405769;font-weight:600}th,td{padding:10px 11px;border-bottom:1px solid #e5ecf0;text-align:right}td:first-child,th:first-child{text-align:left}td.long{text-align:left;min-width:174px;max-width:440px;white-space:normal;overflow-wrap:anywhere}td.dim,.note{color:#60778a}.note{font-size:13px;margin-top:10px}.yes{color:#0b725a;font-weight:600}.no{color:#b3432d;font-weight:600}.split{color:#a6650d}.pill{background:#daf5eb;padding:4px 8px;border-radius:6px}a{color:#036258;text-decoration:none}footer{padding:22px 0 50px}code{font-size:12px}tr:hover td{background:#f5faff}.state{font-size:12px;color:#526d7e}.top{color:#6ee0c3;letter-spacing:2px;font-weight:650}
 #raw td.long{min-width:270px}
 @media(max-width:650px){#detail th:nth-child(2),#detail td:nth-child(2){display:none}#board td.long,#detail td.long{min-width:155px}#board td:first-child,#board th:first-child{position:sticky;left:0;background:#f1f7f9;z-index:2}#board th:first-child{z-index:3}main,header>div{padding:0 12px}section{padding:14px}th,td{padding:9px}body{font-size:14px}}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}.metrics div{border-top:3px solid #0a806a;background:white;padding:12px 18px;border-radius:4px 4px 10px 10px}.metrics span{display:block;font-size:13px;color:#4c6477}.metrics b{font-size:25px;color:#103547}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}#compareText{margin:10px 0 4px}.bar{display:flex;overflow:hidden;border-radius:5px;height:13px;margin:14px 0 10px}.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px}.key i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px}.key span{white-space:nowrap}summary{cursor:pointer;color:#036258;margin:9px 0}
+@media(max-width:700px){.metrics{gap:6px}.metrics div{padding:8px}.metrics span{font-size:12px}.metrics b{font-size:18px}.metrics .desc{display:none}h2{font-size:18px}}
 </style>
-<header><div><div class="top">XINBENCH  /  4.0　·　MAX</div><h1>存储芯片工程实测</h1><p>七套原题全量接入　·　核心原题 11　·　新增工程题 14　·　追加压力题 2</p><p id="coverage"></p><small id="stamp"></small></div></header>
+<header><div><div class="top">XINBENCH  /  4.0.1　·　MAX</div><h1>存储芯片工程实测</h1><p>七套原题全量接入　·　核心原题 11　·　新增工程题 14　·　追加压力题 2</p><p id="coverage"></p><small id="stamp"></small></div></header>
 <main>
+<div class="metrics"><div><span>主榜题目</span><b id="mainCount"></b><span class="desc">压力组 2 题单列</span></div><div><span>GLM 已定分</span><b id="glmCount"></b><span class="desc">闭卷与 Agent 含压力组</span></div><div><span>六模型已定分</span><b id="totalCount"></b><span class="desc">含复用答卷，按题和模式计</span></div></div>
 <section><div class="row"><h2>01　分模式成绩</h2><div><button id="closed">闭卷</button> <button id="agent">受限 Agent</button></div></div>
 <p class="note">得分 / 已定题数。仅全覆盖时计算百分比。每份输入等权，双版本均判后取平均。缺测保留为空，模型按固定顺序展示，覆盖不全时不排位。</p>
 <div class="scroll" id="board"></div><div id="hint" class="note"></div></section>
-<section><div class="row"><h2>02　同题对照</h2><select id="model" aria-label="选择模型"></select></div>
+<section><div class="row"><h2>02　Astra 与 GLM 同题比较</h2><div class="tabs"><button id="pairClosed">闭卷</button><button id="pairAgent">受限 Agent</button></div></div>
+<p id="compareText" aria-live="polite"></p><div class="bar" id="bar" aria-hidden="true"></div><div class="key" id="legend"></div>
+<details open><summary>查看得分不同的题目</summary><div class="scroll" id="diff"></div></details>
+<p class="note">只取两者首轮共同定分的主集题。压力组、缺卷补测不参与。色条按题目数量绘制，同题比较仅描述本次样本。</p></section>
+<section><div class="row"><h2>03　单模型两种模式对照</h2><select id="model" aria-label="选择模型"></select></div>
 <div id="paired"></div><div class="scroll" id="detail"></div><p class="note">一次公开试验指调用一次 test_candidate。试验结果不计分。追加压力题为观察到早期饱和后另行冻结的任务，独立展示。</p></section>
-<section><div class="row"><h2>03　七套原题与历史闭卷判分</h2><input type="search" id="query" placeholder="查找任务名、来源、题号" aria-label="搜索原题"></div>
+<section><div class="row"><h2>04　七套原题与历史闭卷判分</h2><input type="search" id="query" placeholder="查找任务名、来源、题号" aria-label="搜索原题"></div>
+<div class="tabs"><select id="pool" aria-label="原题范围"><option value="all">全部原题</option><option value="core">主集原题</option><option value="prior">历版重叠</option><option value="unused">未入历版选集</option><option value="shared">双版本判分</option></select></div>
 <div class="note" id="arch"></div><div class="scroll" id="raw"></div>
 <p class="note">原始 1,212 个位置对应 932 份不同输入，与旧版重叠 9 份。此处为历史闭卷快照。原版与修订版分项并列，版本间的判分分歧各保留 0.5 分。</p></section>
-<footer><a href="GLM实测.md">GLM 同题分析</a>　<a href="glm-max.csv">GLM 逐题 CSV</a>　<a href="排行榜.md">六模型双榜</a>　<a href="leaderboard.csv">汇总 CSV</a>　<a href="新增工程题分析.md">新增工程题分析</a>　<a href="原判分项.md">原判分项</a>　<a href="实测报告.md">实测说明</a>　<a href="closed.csv">闭卷明细</a>　<a href="agent.csv">Agent 明细</a>　<a href="paired.csv">配对记录</a>　<a href="evidence.json">摘要证据</a></footer>
+<footer><a href="inventory.csv">题库计数</a>　<a href="GLM实测.md">GLM 同题分析</a>　<a href="glm-max.csv">GLM 逐题 CSV</a>　<a href="排行榜.md">六模型双榜</a>　<a href="leaderboard.csv">汇总 CSV</a>　<a href="新增工程题分析.md">新增工程题分析</a>　<a href="原判分项.md">原判分项</a>　<a href="实测报告.md">实测说明</a>　<a href="closed.csv">闭卷明细</a>　<a href="agent.csv">Agent 明细</a>　<a href="paired.csv">配对记录</a>　<a href="evidence.json">摘要证据</a><br><a href="https://github.com/tohnee/XinBench/blob/v4.0.1/XinBench4/NOTICE.md">来源与许可</a>　<a href="https://github.com/tohnee/XinBench/blob/v4.0.1/XinBench4/extensions/control_data/licenses/DRAM-Bench.txt">DRAM-Bench 条款</a></footer>
 </main><script>
 const data=/*DATA*/, el=i=>document.getElementById(i);
 const esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
@@ -29,7 +38,26 @@ const pending=data.results.filter(r=>r.score==null),unsent=pending.filter(r=>r.s
 el('coverage').textContent='主集已判 '+counts(main)+'　·　压力组已判 '+counts(stress)+'　·　未发送 '+unsent+'　·　隔离 '+(pending.length-unsent);
 el('stamp').textContent='核验时间　'+data.at+'　　每题 1,800 秒 · 65,536 输出 token · 受限 Agent 最多 6 次公开试验　·　宽表可横向滚动';
 for(let [k,n] of Object.entries(data.names)) el('model').add(new Option(n,k));
+el('mainCount').textContent=new Set(main.map(r=>r.id)).size+' 题';
+el('glmCount').textContent=counts(data.results.filter(r=>r.model==='glm54'));
+el('totalCount').textContent=counts(data.results);
+function cross(m){
+ el('pairClosed').setAttribute('aria-pressed',String(m==='closed'));
+ el('pairAgent').setAttribute('aria-pressed',String(m==='agent'));
+ const rows=main.filter(r=>r.mode===m&&r.score!=null);
+ const other=new Map(rows.filter(r=>r.model==='glm54').map(r=>[r.id,Number(r.score)]));
+ const pairs=rows.filter(r=>r.model==='astra'&&other.has(r.id)).map(r=>[r.title,Number(r.score),other.get(r.id)]);
+ const groups=[['均通过','#0d735e'],['Astra 较高','#3166a1'],['GLM 较高','#a66303'],['均为零分','#8798a5'],['同为部分分','#7d5aad']];
+ const nums=groups.map(()=>0);
+ let x=0,y=0;
+ for(const [,a,b] of pairs){x+=a;y+=b;nums[a>b?1:b>a?2:a===1?0:a===0?3:4]++}
+ el('compareText').textContent=(m==='closed'?'闭卷':'受限 Agent')+'共同定分 '+pairs.length+' 题　·　Astra '+x+' 分　·　GLM '+y+' 分';
+ el('bar').innerHTML=groups.map(([,color],i)=>'<div style="flex:'+nums[i]+';background:'+color+'"></div>').join('');
+ el('legend').innerHTML=groups.map(([label,color],i)=>nums[i]?'<span><i style="background:'+color+'"></i>'+label+' '+nums[i]+' 题</span>':'').join('');
+ el('diff').innerHTML=tbl(['任务','Astra','GLM'],pairs.filter(([,a,b])=>a!==b).map(([n,a,b])=>[esc(n),val(a),val(b)]));
+}
 function board(m){
+ cross(m);
  for(let k of ['closed','agent'])el(k).setAttribute('aria-pressed',String(k===m));
  let a=data.table.filter(r=>r.mode===m);
  el('board').innerHTML=tbl(['模型','主集 25','原题 11','新增 14','控制器 6','版图 2','实测 6','未定','压力 2','预检快照'],a.map(r=>[esc(data.names[r.model]),score(r.main,true),score(r.groups.original),score(r.new,true),score(r.groups.control),score(r.groups.physical),score(r.groups.empirical),r.main.n-r.main.decided,score(r.groups.stress),'<span class="state">'+esc(data.states[r.availability]||r.availability)+'</span>']));
@@ -52,9 +80,12 @@ function compare(){
 }
 function archive(){
  const m=el('model').value,a=data.archive[m],term=el('query').value.toLowerCase();
- let list=data.items.filter(t=>[...t.n,...t.l,t.i].join(' ').toLowerCase().includes(term));
+ const inPool={all:t=>true,core:t=>t.c,prior:t=>!!t.p,unused:t=>!t.p&&!t.c,shared:t=>t.n.length>1};
+ let list=data.items.filter(inPool[el('pool').value]).filter(t=>[...t.n,...t.l,t.i].join(' ').toLowerCase().includes(term));
  el('arch').textContent=data.names[m]+' 历史已定 '+a.decided_inputs+'/932，累计 '+(a.decided_inputs?a.pass_points+' 分':'无分数')+'。当前匹配 '+list.length+' 份输入。';
  el('raw').innerHTML=tbl(['原题 ID','来源','原判','存储核心','旧版重叠'],list.map(t=>[t.n.map(esc).join('<br>'),t.l.map(esc).join('<br>'),t.v[m].map(val).join('<br>'),t.c?'是':'',t.p?'是':'']));
 }
+el('model').value='glm54';el('pool').onchange=archive;
+el('pairClosed').onclick=()=>board('closed');el('pairAgent').onclick=()=>board('agent');
 el('closed').onclick=()=>board('closed');el('agent').onclick=()=>board('agent');el('model').onchange=compare;el('query').oninput=archive;board('closed');compare();
 </script></html>

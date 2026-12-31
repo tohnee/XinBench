@@ -1,12 +1,14 @@
-# XinBench 4.0
+# XinBench 4.0.1
 
 **存储芯片研发、制造与可靠性评测** · DRAM / HBM / SRAM / 3D NAND / SSD
 
-[4.0 首发快照](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) · [首发公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.0/XinBench-4.0-Public.zip) · [六模型排行榜](output/XinBench-4.0/排行榜.md) · [最新看板源码](output/XinBench-4.0/index.html) · [下载最新快照](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip) · [七道公开样例](XinBench4/public_exam/README.md) · [发布核验](PUBLICATION.md)
+[4.0.1 Release](https://github.com/tohnee/XinBench/releases/tag/v4.0.1) · [公开完整包](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Public.zip) · [下载交互式看板](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Dashboard.html) · [GLM 实测包](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-GLM54-Max.zip) · [六模型排行榜](output/XinBench-4.0/排行榜.md) · [题库盘点](output/XinBench-4.0/题库盘点.md) · [七道公开样例](XinBench4/public_exam/README.md) · [发布核验](https://github.com/tohnee/XinBench/blob/v4.0.1/PUBLICATION.md)
 
 XinBench 用可执行的工程验收评测大模型。4.0 主集有 **25 道题**，覆盖控制器修复、DRAM 时序恢复、SRAM 宏布局、晶圆刻蚀和 DDR4 现场预警等任务。另有 2 道追加压力题独立计分。1.0 至 3.0 的题目、报告和版本归档继续保留。
 
 **GLM-5.4 Max 补测完成。** 主集闭卷 16/25（64%），受限 Agent 19/25（76%），净增 3 分。Agent 与 GPT-6.3 Astra Max 同为 19 分，25 道题中各有 2 道独自通过。闭卷共同定分的 24 题中，Astra 得 21 分，GLM 得 16 分。其他模型覆盖不齐，暂不排六模型名次。
+
+4.0.1 沿用 4.0 的冻结题面、判分器和预算。本版归档补测成绩，增加同题比较和题库筛选。历代正式选入的任务含独立组按题面精确去重有 **156 道**。把上游候选也算入的 **1,069 份输入** 中，913 份未进入任何一版选集。只有 7 道自编题在本版单独提供公开题面。
 
 ## 六模型 Max 排行榜
 
@@ -82,15 +84,16 @@ Astra 闭卷首轮缺少一份异步 FIFO 答卷。已有历史补测答卷的�
 2. Max 请求的单题上限为 1,800 秒、65,536 输出 token、196,608 累计 token。闭卷无工具，受限 Agent 最多调用 6 次公开检查。只对最终正式提交计分。旧闭卷答卷与本轮客户端、执行时间有差异。
 3. 六模型、双模式、27 题共有 324 个位置。主集定分 101/300，压力组定分 8/24。另有 203 个未发送、12 个已隔离。没有依据给缺测题估分。
 
-[下载最新 main](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip) 并解压，或拉取仓库 main。v4.0.0 是补测前的固定快照，最新排行榜以 main 分支为准。在根目录使用 Python 3.11+ 标准库即可离线核对文件、逐题账本和排行榜。核对不联网，不请求模型。
+解压 [4.0.1 公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Public.zip)，或检出仓库的 v4.0.1 标签。[v4.0.0](https://github.com/tohnee/XinBench/releases/tag/v4.0.0) 保留补测前的固定快照。在根目录使用 Python 3.11+ 标准库即可离线核对文件、逐题账本和排行榜。核对不联网，不请求模型。
 
 ```sh
 python3 -BS publication/verify4.py
+python3 -BS publication/inventory4.py
 python3 -BS XinBench4/recount.py
 python3 -BS XinBench4/original/recount.py
 ```
 
-在浏览器中打开 `output/XinBench-4.0/index.html` 可切换模式、选择模型和检索 932 份原题。GitHub 文件页只显示 HTML 源码。
+在浏览器中打开 `output/XinBench-4.0/index.html` 可切换模式、查看两模型分歧、选择模型和检索 932 份原题的索引。GitHub 文件页只显示 HTML 源码。
 
 > [!IMPORTANT]
 > 公开包包含评测代码、部分开发参考构造、7 道可独立阅读的自编题、版本摘要和脱敏成绩。评测时只向模型提供单题及获准的公开反馈。第三方原题、受限原件、设备级记录、私有样本及划分规则、种子、私有阈值、原始答卷和认证信息不随 4.0 分发。重跑原始仿真和留出终验需要相应授权、工具和评测端材料。各来源沿用原条款，详见[许可与范围](XinBench4/NOTICE.md)。

@@ -19,6 +19,15 @@ with sync_playwright() as p:
     assert page.locator("#raw tbody tr").count() == 932
     assert page.locator("#detail tbody tr").count() == 27
     assert page.locator("#board tbody tr").count() == 6
+    assert page.locator("#glmCount").inner_text() == "54/54"
+    assert page.locator("#totalCount").inner_text() == "109/324"
+    assert page.locator("#diff tbody tr").count() == 7
+    for value, count in [("prior", 9), ("core", 11), ("shared", 280), ("unused", 913), ("all", 932)]:
+        page.locator("#pool").select_option(value)
+        assert page.locator("#raw tbody tr").count() == count
+    page.locator("#pairAgent").click()
+    assert page.locator("#diff tbody tr").count() == 4
+    page.locator("#closed").click()
     page.locator("#agent").click()
     assert page.locator("#agent").get_attribute("aria-pressed") == "true"
     page.locator("#model").select_option("kimi")

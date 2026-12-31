@@ -1,10 +1,26 @@
 # XinBench 公开发布核对
 
-## 4.0 补测 · 当前 main
+## 4.0.1 · GLM-5.4 Max 双模式实测与六模型看板
 
-2026-12-31T08:41:54+08:00 · [最新双榜](output/XinBench-4.0/排行榜.md) · [GLM 明细](output/XinBench-4.0/GLM实测.md) · [下载最新源码和离线看板](https://github.com/tohnee/XinBench/archive/refs/heads/main.zip)
+[Release v4.0.1](https://github.com/tohnee/XinBench/releases/tag/v4.0.1) · [版本双榜](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/排行榜.md) · [GLM 明细](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/GLM实测.md) · [题库盘点](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/题库盘点.md)
 
-主集已定 101/300，独立压力组已定 8/24。当前分支用 `python3 -BS publication/verify4.py` 校验文件和双榜。历史 4.0 Release 与附件保持原样。下节资产摘要对应发布当时的静态文件。
+核分时间 2026-12-31T08:41:54+08:00。GLM 主榜闭卷 16/25，受限 Agent 19/25，独立压力组均为 1/2。54 个位置含 7 份复用闭卷和 47 份新测记录。六模型主榜已定 101/300，压力组已定 8/24，另有 203 个未发送、12 个隔离。未在发布过程中请求模型，未调整题面、冻结判分器或主榜预算。
+
+| 发布资产 | 字节 | SHA-256 |
+|---|---:|---|
+| [XinBench-4.0.1-Public.zip](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Public.zip) | 916,047 | `7b057805d003cbd35e4acf9f0e14ef55cf1cce3fc5d67e86b522732cafb7c3f2` |
+| [XinBench-4.0.1-Dashboard.html](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Dashboard.html) | 338,385 | `0820e6a73810d9aa381bd16b42dfb6d3d139ea568b5e0f6ff38b03221b227b83` |
+| [XinBench-4.0.1-Leaderboard.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Leaderboard.csv) | 1,556 | `1d5febf913dfbe4edc4780934328b63fd7c76a5bca00f8261b95ff3790d452f7` |
+| [XinBench-4.0.1-GLM54-Max.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-GLM54-Max.csv) | 2,634 | `81e7cbb8faa4efd37330dbc07f7f49d88afa5acb8457944269a549ca531037eb` |
+| [XinBench-4.0.1-Astra63-Max.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Astra63-Max.csv) | 2,712 | `ddbd1b877eba22d9909e7d5c723d642fb224ce9fbfd18fa1cdc580fce972a77b` |
+| [XinBench-4.0.1-Inventory.csv](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Inventory.csv) | 727 | `a2af2ee75ddf69cb8e09a59e2c2165d96e3102c57d4e7d0233936cbe4a0bda52` |
+| [XinBench-4.0.1-Samples7.zip](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Samples7.zip) | 21,860 | `4b438f1fad93709ea0a451cbc039c5c9e3d012ad48e87a1c1e6ed662ae46d2db` |
+| [XinBench-4.0.1-GLM54-Max.zip](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-GLM54-Max.zip) | 42,079 | `37067e515a48fc9e8206eee436a0887a85083494f0dd9ffecafb1fe17c578ae8` |
+| [SHA256SUMS](https://github.com/tohnee/XinBench/releases/download/v4.0.1/SHA256SUMS) | 761 | `9a2e0da099fcf19f8e63b6ddc91c8b7be1e0d6eb47cb9e43c38108c69cba395a` |
+
+下载资产与 `SHA256SUMS` 到同一目录后，用 `shasum -a 256 -c SHA256SUMS` 检查整套文件。公开包在根目录解压后可运行 `python3 -BS publication/verify4.py` 及 `python3 -BS publication/inventory4.py`。清单沿用 4.0 系列文件名。完整包内看板使用相对文件链接，单文件看板内嵌图表与数据，页脚材料链接指向固定版本。单独的 GLM 包有 27 组配对、两张逐题表和 47 条脱敏收据。
+
+4.0.1 专用资产不含受限原始数据、私有留出样本及划分、原始模型答卷和认证信息。公开仓库含历代材料，GitHub 自动生成的仓库源码存档与本版专用 Public.zip 范围不同。评测代码含部分开发参考和求解器。请遵循[各来源许可](https://github.com/tohnee/XinBench/blob/v4.0.1/XinBench4/NOTICE.md)，特别是 [DRAM-Bench 的派生使用条款](https://github.com/tohnee/XinBench/blob/v4.0.1/XinBench4/extensions/control_data/licenses/DRAM-Bench.txt)。公开版支持离线复算，复跑全部工程终验还需授权材料和工具链。
 
 ## 4.0 · 六模型分榜与 Astra Max 实测
 

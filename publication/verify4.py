@@ -37,6 +37,9 @@ def main():
     report = read(OUT / "recount.json")
     require(json.loads(result) == report and report["verified"], "recount")
     subprocess.run(env + ["publication/leaderboard4.py"], check=True, cwd=ROOT)
+    subprocess.run(env + ["publication/inventory4.py"], check=True, cwd=ROOT,
+                   stdout=subprocess.DEVNULL)
+    print("Inventory, historical overlap and common-item counts verified.")
     for suite, name, n in [("control", "main5", 5), ("stress", "stress2", 2)]:
         cards = read(X / "public_exam" / (name + ".json"))
         freeze = read(X / "freeze" / (suite + ".json"))["contract"]

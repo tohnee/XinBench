@@ -1,10 +1,10 @@
-# XinBench 4.0
+# XinBench 4.0.1
 
 > **评测组织说明。** 仓库包含开发用参考构造、判分程序和公开校准上限。被测模型只能接收单题的 prompt 和规定的公开反馈，不得挂载本包。
 
 存储芯片控制器、工艺和实测数据工程评测。版本日期为 2026 年 12 月 31 日。该工作区独立于 [XinBench 3.0](https://github.com/tohnee/XinBench/releases/tag/v3.0.0)，保留历代冻结成绩。
 
-[实测看板](../output/XinBench-4.0/index.html)　·　[闭卷与 Agent 成绩](../output/XinBench-4.0/实测报告.md)　·　[新增工程题分析](../output/XinBench-4.0/新增工程题分析.md)　·　[原判分项](../output/XinBench-4.0/原判分项.md)　·　[逐题收据摘要](../output/XinBench-4.0/ledger.csv)
+[4.0.1 公开包](https://github.com/tohnee/XinBench/releases/download/v4.0.1/XinBench-4.0.1-Public.zip)　·　[题库盘点](../output/XinBench-4.0/题库盘点.md)　·　[实测看板](../output/XinBench-4.0/index.html)　·　[闭卷与 Agent 成绩](../output/XinBench-4.0/实测报告.md)　·　[新增工程题分析](../output/XinBench-4.0/新增工程题分析.md)　·　[原判分项](../output/XinBench-4.0/原判分项.md)　·　[逐题收据摘要](../output/XinBench-4.0/ledger.csv)
 
 **本轮状态**　[GLM-5.4 Max](../output/XinBench-4.0/GLM实测.md) 双模式均已完成，主集闭卷 16/25，受限 Agent 19/25。Astra 主集的闭卷首轮有 24 题定分，得 21 分。计入历史缺卷补测的累计口径为 21/25。受限 Agent 得 19/25，其中一份终稿累计 439,112 token，按规则计零，[离线原判](../output/XinBench-4.0/overbudget_diagnostic.json)通过。六模型共 324 个位置，已定 109 个，未发送 203 个，隔离 12 个。覆盖不齐时不排六模型名次。详见[缺测核对](../output/XinBench-4.0/缺测核对.md)。
 
