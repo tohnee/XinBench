@@ -1,0 +1,5 @@
+﻿arm,decided,full,partial,judge_zero,budget_zero,format_zero,call_zero,tool_used,tool_unused,tool_unknown
+astra_closed,99,91,0,8,0,0,0,0,0,0
+astra_agent,100,85,1,8,6,0,0,100,0,0
+glm54_closed,100,64,1,18,0,17,0,0,0,0
+glm54_agent,100,73,0,12,9,6,0,97,3,0

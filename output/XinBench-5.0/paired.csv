@@ -1,0 +1,101 @@
+﻿id,title,group,astra_closed,astra_agent,glm54_closed,glm54_agent,astra_closed_status,astra_agent_status,glm54_closed_status,glm54_agent_status
+OR-93ed0a6d8546,RAM 时序缺陷修复,4.0 主集,1.0,1.0,0.0,0.0,reused,complete,reused,complete
+OR-5d50e324fea9,异步 FIFO 跨时钟域实现,4.0 主集,1.0,1.0,0.0,1.0,reused,complete,complete,complete
+OR-ddb38eb7d3b7,SDRAM 自动刷新与读写，Verified 题面,4.0 主集,1.0,1.0,0.0,1.0,reused,complete,reused,complete
+OR-a5c10ee1d195,SDRAM 自动刷新与读写，原始题面，3.0 前已收录,4.0 主集,0.0,0.0,0.0,0.0,reused,complete,reused,complete
+OR-990b5dca1ec7,双端口存储器 ECC 修改,4.0 主集,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-785dc2a97758,直写缓存 Lint 修复,4.0 主集,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-42548040490b,异步 FIFO 工程调试,4.0 主集,,0.0,0.0,0.0,hold,complete,complete,complete
+OR-21aaeef2bb83,DDR4 项目索引仲裁局部逻辑，非时序签核,4.0 主集,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-4217c4776936,DCCM SECDED 与原子读改写,4.0 主集,0.0,0.0,0.0,0.0,reused,complete,complete,complete
+OR-1d1fdca47ebf,外存虚拟 FIFO 与 AXI 写提交顺序,4.0 主集,1.0,0.0,0.0,0.0,reused,over_budget,complete,over_budget
+OR-734706133bc2,数据通路扰码器面积优化，PPA 代理，非存储器件指标,4.0 主集,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+CTL-DDR5,DDR5 时序反推,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CTL-HBM3,HBM3 时序反推,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CTL-HBM4,HBM4 时序反推,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CTL-DREAM,DreamRAM 三栈容错,4.0 主集,1.0,1.0,1.0,0.0,complete,complete,complete,complete
+CTL-OPENHBM,OpenHBM 三模块 RTL,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CTL-LITEDRAM,LiteDRAM MR6 修复,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+PHY-DRC,KLayout 规则与阵列修复,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+PHY-STA,SRAM 宏布局与路径时序,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EMP-LAT,DRAM 时序表征,4.0 主集,1.0,0.0,0.0,1.0,complete,complete,invalid_output,complete
+EMP-VOLT,DRAM 低压保持,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EMP-VTS,DRAM 保持外推,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EMP-MESS,访存性能建模,4.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EMP-ETCH,晶圆刻蚀,4.0 主集,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+EMP-FIELD,DDR4 现场预警,4.0 主集,0.0,0.0,1.0,1.0,complete,complete,complete,complete
+OR-7122013f97c7,字节使能 RAM,新增历史原题,1.0,1.0,1.0,0.0,reused,complete,complete,complete
+OR-ae476a3ff078,写缓冲合并,新增历史原题,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-29c441589413,组内 LRU 替换,新增历史原题,0.0,0.5,0.5,0.0,reused,complete,reused,complete
+OR-3487c9c66cac,TLB 虚实地址转换,新增历史原题,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-b9cdd68cb49c,加载与存储单元,新增历史原题,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-381c618b7c5e,硬件存储分配器,新增历史原题,1.0,1.0,0.0,1.0,reused,complete,reused,complete
+OR-c16c1fa4a772,乒乓缓冲切换,新增历史原题,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-963a4b6ae8ba,eDMA 工程修复,新增历史原题,1.0,1.0,1.0,1.0,reused,complete,reused,complete
+OR-6e00ec472689,AXI 读写工程修复,新增历史原题,1.0,0.0,0.0,1.0,reused,over_budget,reused,complete
+OR-e2dc9464a0fa,存储访存与 FIFO 的宏布局工程,新增历史原题,1.0,1.0,0.0,0.0,reused,complete,complete,complete
+OR-6e66c89f6167,SRAM 访问仲裁与宏布局,新增历史原题,1.0,0.0,0.0,0.0,reused,over_budget,complete,over_budget
+OR-d00d53cb700d,寄存器文件 ECC 工程,新增历史原题,0.0,0.0,0.0,0.0,reused,over_budget,complete,over_budget
+LD-475,LiteDRAM 部分突发写与跨宽度数据保持,RTL 与时序诊断,1.0,1.0,0.0,1.0,complete,complete,complete,complete
+LD-491,LiteDRAM 写转读与刷新边界,RTL 与时序诊断,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+LD-446,LiteDRAM 刷新与校准待办同步,RTL 与时序诊断,1.0,1.0,0.0,0.0,complete,complete,complete,complete
+AXI-DIAG,PULP AXI 最小测试与单故障定位,RTL 与时序诊断,1.0,1.0,0.0,0.0,complete,complete,invalid_output,invalid_output
+HBM-SDC,OpenHBM 双时钟多环境时序约束修复,RTL 与时序诊断,1.0,1.0,1.0,0.0,complete,complete,complete,complete
+DEV-IV,NMOS 跨宽度双扫描与体偏压外推,器件和制造,1.0,0.0,0.0,0.0,complete,over_budget,invalid_output,over_budget
+DEV-VT,高阈值 PMOS 恒流阈值与漏致势垒降低,器件和制造,0.0,1.0,1.0,0.0,complete,complete,complete,over_budget
+DEV-SCAN,低阈值 NMOS 八点栅压扫描设计,器件和制造,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+DEV-PAIR,PMOS 双扫描偏压标签错接诊断,器件和制造,1.0,1.0,0.0,0.0,complete,complete,invalid_output,over_budget
+FAB-REVIEW,低失效率产线的限额复核与概率校准,器件和制造,1.0,1.0,1.0,0.0,complete,complete,complete,complete
+FAB-PANEL,双信号离线重建与四通道共用采集,器件和制造,1.0,1.0,1.0,0.0,complete,complete,complete,invalid_output
+XB5-CKT-01,列读出前置放大器的差模增益与带宽,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-02,两级全差分放大器的串联调零与米勒补偿,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-03,三支路参考电流的输出顺从性校准,电路设计,1.0,1.0,0.0,1.0,complete,complete,complete,complete
+XB5-CKT-04,分时唤醒的双段电源开关,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-05,动态行匹配线的抗泄漏保持与失配翻转,电路设计,0.0,0.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-06,低压控制域到阵列域的差分电平转换,电路设计,1.0,1.0,0.0,1.0,complete,complete,complete,complete
+XB5-CKT-07,跨分区时钟树的双沿偏斜修复,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-08,耦合总线的静态受扰与反向切换,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-09,封装与片上双谐振供电网络的阻尼设计,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB5-CKT-10,层次化双通道电流转向单元的参数提取与反标,电路设计,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-RTL-DRAM,双银行刷新与方向切换仲裁,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-RTL-FIFO,双入单出交错 SRAM FIFO,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-RTL-ECC,掩码写与 SECDED 擦洗,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-RTL-NAND,NAND 编程握手与限次恢复,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-ANA-6T,6T 读扰与写入窗口,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-ANA-8T,8T 独立读端与保持器,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-ANA-BL,双级位线驱动与回转,3.0 主集,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+XB3-ANA-1T1C,1T1C 电荷共享与恢复,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-FAB-BIRA,BRAM 共享备行备列规划,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-FAB-PAIR,BRAM 双端口码组配对,3.0 主集,1.0,0.0,1.0,0.0,complete,over_budget,complete,over_budget
+XB3-FAB-CODE,TLC 分段纠错资源编排,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-FAB-SPARE,SLC 双向备用通路,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-FAB-RAIL,HBM 四工位错峰排程,3.0 主集,1.0,1.0,0.0,1.0,complete,complete,complete,complete
+XB3-FAB-TRIM,HBM 双电流轨快速校准,3.0 主集,0.0,0.0,0.0,1.0,complete,complete,invalid_output,complete
+XB3-DFM-WD,写驱动 M2 低密度补偿,3.0 主集,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+XB3-DFM-SA,读放大器 M1 密度梯度控制,3.0 主集,1.0,1.0,0.0,0.0,complete,complete,invalid_output,over_budget
+D-BIN,双模组 tRCD 受限分档,DRAM、NAND 和测试,1.0,1.0,1.0,0.0,complete,complete,complete,complete
+D-PAT,扫描失效时的双轴诊断图样压缩,DRAM、NAND 和测试,1.0,1.0,0.0,0.0,complete,complete,invalid_output,over_budget
+D-VDD,低压保持与共轨供电选择,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+D-RET,弱行聚类与分段刷新表,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+D-ACT,带刷新禁发窗的多组 ACT 排程,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+D-SENSE,1T1C 电荷共享、偏移与读出补偿,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+N-LAYER,TLC 垂直分层与校准窗口,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+N-STRIPE,数据条带与纠错交织,DRAM、NAND 和测试,1.0,1.0,0.0,0.0,complete,complete,invalid_output,invalid_output
+SSD-GC,垃圾回收选择与并行迁移,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CP-SEQ,多工位早停测试排序,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+FT-RISK,成测复检预算与漏检分层,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+CP-REPAIR,折叠失效阵列的冗余与修复验收,DRAM、NAND 和测试,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+PKG-THERMAL,HBM 六栈摆放与电热反馈,HBM 封装与电测,1.0,1.0,0.0,0.0,complete,complete,invalid_output,invalid_output
+PKG-BUMP,微凸点双轨供电冗余与单开路,HBM 封装与电测,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+PKG-TSV,信号 TSV 备用通路与通道时延偏斜,HBM 封装与电测,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+PKG-BURN,双工位热耦合电测与冷却插槽,HBM 封装与电测,1.0,1.0,0.0,0.0,complete,complete,invalid_output,invalid_output
+PKG-KELVIN,互连串联电阻增量与异常读数定位,HBM 封装与电测,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+PKG-DECAP,中介层去耦电容分配与周期压降,HBM 封装与电测,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+WFR-MASK,残余氧化层最薄点与探针行程,晶圆厂与生产,1.0,1.0,0.0,1.0,complete,complete,complete,complete
+WFR-ALIGN,单点失效下的晶圆方位辨识,晶圆厂与生产,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+WFR-BIN,棋盘格抽测与五级失效概率表,晶圆厂与生产,1.0,0.0,1.0,1.0,complete,complete,complete,complete
+WFR-LOT,整批复核的序贯停测策略,晶圆厂与生产,1.0,1.0,0.0,0.0,complete,complete,invalid_output,invalid_output
+EDA-GR08,双层全局布线与多网容量变更,EDA 竞赛衍生,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EDA-CTS10,七负载树的局部偏斜和延时平衡,EDA 竞赛衍生,1.0,1.0,1.0,1.0,complete,complete,complete,complete
+EDA-PL15,带专属围栏及边类型间距的行合法化,EDA 竞赛衍生,1.0,1.0,0.0,1.0,complete,complete,invalid_output,complete
+EDA-DR18,十一网导引约束下的轨道分配,EDA 竞赛衍生,1.0,1.0,1.0,1.0,complete,complete,complete,complete

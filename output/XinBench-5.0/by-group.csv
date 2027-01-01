@@ -1,0 +1,41 @@
+﻿model,mode,group,title,n,decided,points,reused,new,waiting,active,held
+GPT-6.3 Astra Max,closed,anchor,4.0 主集,25,24,21.0,24,0,0,0,1
+GPT-6.3 Astra Max,closed,original,新增历史原题,12,12,10.0,12,0,0,0,0
+GPT-6.3 Astra Max,closed,legacy,3.0 主集,16,16,15.0,16,0,0,0,0
+GPT-6.3 Astra Max,closed,engineering,RTL 与时序诊断,5,5,5.0,0,5,0,0,0
+GPT-6.3 Astra Max,closed,manufacturing,器件和制造,6,6,5.0,0,6,0,0,0
+GPT-6.3 Astra Max,closed,circuits,电路设计,10,10,9.0,0,10,0,0,0
+GPT-6.3 Astra Max,closed,memory,DRAM、NAND 和测试,12,12,12.0,0,12,0,0,0
+GPT-6.3 Astra Max,closed,package,HBM 封装与电测,6,6,6.0,0,6,0,0,0
+GPT-6.3 Astra Max,closed,wafer,晶圆厂与生产,4,4,4.0,0,4,0,0,0
+GPT-6.3 Astra Max,closed,contest,EDA 竞赛衍生,4,4,4.0,0,4,0,0,0
+GPT-6.3 Astra Max,agent,anchor,4.0 主集,25,25,19.0,25,0,0,0,0
+GPT-6.3 Astra Max,agent,original,新增历史原题,12,12,8.5,0,12,0,0,0
+GPT-6.3 Astra Max,agent,legacy,3.0 主集,16,16,14.0,16,0,0,0,0
+GPT-6.3 Astra Max,agent,engineering,RTL 与时序诊断,5,5,5.0,0,5,0,0,0
+GPT-6.3 Astra Max,agent,manufacturing,器件和制造,6,6,5.0,0,6,0,0,0
+GPT-6.3 Astra Max,agent,circuits,电路设计,10,10,9.0,0,10,0,0,0
+GPT-6.3 Astra Max,agent,memory,DRAM、NAND 和测试,12,12,12.0,0,12,0,0,0
+GPT-6.3 Astra Max,agent,package,HBM 封装与电测,6,6,6.0,0,6,0,0,0
+GPT-6.3 Astra Max,agent,wafer,晶圆厂与生产,4,4,3.0,0,4,0,0,0
+GPT-6.3 Astra Max,agent,contest,EDA 竞赛衍生,4,4,4.0,0,4,0,0,0
+GLM-5.4 Max,closed,anchor,4.0 主集,25,25,16.0,25,0,0,0,0
+GLM-5.4 Max,closed,original,新增历史原题,12,12,6.5,8,4,0,0,0
+GLM-5.4 Max,closed,legacy,3.0 主集,16,16,12.0,0,16,0,0,0
+GLM-5.4 Max,closed,engineering,RTL 与时序诊断,5,5,2.0,0,5,0,0,0
+GLM-5.4 Max,closed,manufacturing,器件和制造,6,6,3.0,0,6,0,0,0
+GLM-5.4 Max,closed,circuits,电路设计,10,10,8.0,0,10,0,0,0
+GLM-5.4 Max,closed,memory,DRAM、NAND 和测试,12,12,10.0,0,12,0,0,0
+GLM-5.4 Max,closed,package,HBM 封装与电测,6,6,3.0,0,6,0,0,0
+GLM-5.4 Max,closed,wafer,晶圆厂与生产,4,4,1.0,0,4,0,0,0
+GLM-5.4 Max,closed,contest,EDA 竞赛衍生,4,4,3.0,0,4,0,0,0
+GLM-5.4 Max,agent,anchor,4.0 主集,25,25,19.0,25,0,0,0,0
+GLM-5.4 Max,agent,original,新增历史原题,12,12,7.0,0,12,0,0,0
+GLM-5.4 Max,agent,legacy,3.0 主集,16,16,14.0,0,16,0,0,0
+GLM-5.4 Max,agent,engineering,RTL 与时序诊断,5,5,2.0,0,5,0,0,0
+GLM-5.4 Max,agent,manufacturing,器件和制造,6,6,1.0,0,6,0,0,0
+GLM-5.4 Max,agent,circuits,电路设计,10,10,10.0,0,10,0,0,0
+GLM-5.4 Max,agent,memory,DRAM、NAND 和测试,12,12,9.0,0,12,0,0,0
+GLM-5.4 Max,agent,package,HBM 封装与电测,6,6,4.0,0,6,0,0,0
+GLM-5.4 Max,agent,wafer,晶圆厂与生产,4,4,3.0,0,4,0,0,0
+GLM-5.4 Max,agent,contest,EDA 竞赛衍生,4,4,4.0,0,4,0,0,0

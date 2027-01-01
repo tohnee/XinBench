@@ -1,0 +1,52 @@
+{
+  "method": "exact on frozen tasks; no model results",
+  "circuits_cartesian": {
+    "1": 173745,
+    "2": 73160100,
+    "3": 551936,
+    "4": 385000,
+    "5": 254016,
+    "6": 383040,
+    "7": 20849400,
+    "8": 86100,
+    "9": 11276460
+  },
+  "package_feasible": {
+    "THERMAL": 720,
+    "BUMP": 24787,
+    "TSV": 6595,
+    "BURN": 8604,
+    "KELVIN": 61740,
+    "DECAP": 3048
+  },
+  "WFR-MASK": {
+    "pass_train": 56,
+    "distinct_input_sets_train": 4,
+    "search_space": 17160,
+    "pass_public": 56,
+    "pass_final": 56,
+    "pass_both": 56
+  },
+  "WFR-ALIGN": {
+    "pass_train": 4,
+    "distinct_input_sets_train": 4,
+    "search_space": 1001,
+    "pass_public": 3,
+    "pass_final": 4,
+    "pass_both": 3
+  },
+  "WFR-LOT": {
+    "pass_train": 114,
+    "distinct_input_sets_train": 114,
+    "search_space": 3060,
+    "pass_public": 114,
+    "pass_final": 109,
+    "pass_both": 109
+  },
+  "DEV-PAIR_weight_vectors_given_exact_audit": {
+    "search_space": 246,
+    "pass_public": 194,
+    "pass_final": 241,
+    "pass_both": 194
+  }
+}

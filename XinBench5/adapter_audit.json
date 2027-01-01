@@ -1,0 +1,26 @@
+{
+  "evidence": "2026-12-31, pre-dispatch adapter correction",
+  "before": "1cce18ef1d4bbbff9ee376dbf37c1f150b9ff76564027c4057769e03e8f91f21",
+  "after": "b9d2bbd3c1b524ce651cd6550f8425c78c3d512e4d826b9d942b0354fe4926c6",
+  "affected": [
+    "DEV-IV",
+    "DEV-SCAN",
+    "DEV-VT",
+    "FAB-REVIEW",
+    "WFR-ALIGN",
+    "WFR-BIN",
+    "WFR-LOT",
+    "WFR-MASK"
+  ],
+  "latest_check_before_restart": "2026-12-31T22:59:45+08:00",
+  "claimed_before_check": 28,
+  "affected_claimed_before_check": 0,
+  "frozen_grader_changes": 0,
+  "resubmissions": 0,
+  "selftest": {
+    "final": 47,
+    "final_invalid_rejected": 376,
+    "public": 47,
+    "public_invalid_rejected": 376
+  }
+}

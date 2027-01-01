@@ -1,0 +1,41 @@
+﻿cohort,left,right,n,left_points,right_points,improved,same,worse
+主集,astra_closed,astra_agent,99,91.0,85.5,2,90,7
+主集,glm54_closed,glm54_agent,100,64.5,73.0,17,74,9
+主集,astra_closed,glm54_closed,99,91.0,64.5,4,65,30
+主集,astra_agent,glm54_agent,100,85.5,73.0,6,75,19
+旧版锚题,astra_closed,astra_agent,40,36.0,33.0,0,37,3
+旧版锚题,glm54_closed,glm54_agent,41,28.0,33.0,7,32,2
+旧版锚题,astra_closed,glm54_closed,40,36.0,28.0,1,30,9
+旧版锚题,astra_agent,glm54_agent,41,33.0,33.0,3,35,3
+新增历史原题,astra_closed,astra_agent,12,10.0,8.5,1,9,2
+新增历史原题,glm54_closed,glm54_agent,12,6.5,7.0,2,8,2
+新增历史原题,astra_closed,glm54_closed,12,10.0,6.5,1,7,4
+新增历史原题,astra_agent,glm54_agent,12,8.5,7.0,1,8,3
+新编工程题,astra_closed,astra_agent,47,45.0,44.0,1,44,2
+新编工程题,glm54_closed,glm54_agent,47,30.0,33.0,8,34,5
+新编工程题,astra_closed,glm54_closed,47,45.0,30.0,2,28,17
+新编工程题,astra_agent,glm54_agent,47,44.0,33.0,2,32,13
+P0 已准入,astra_closed,astra_agent,6,6.0,5.0,0,5,1
+P0 已准入,glm54_closed,glm54_agent,6,2.0,2.0,1,4,1
+P0 已准入,astra_closed,glm54_closed,6,6.0,2.0,0,2,4
+P0 已准入,astra_agent,glm54_agent,6,5.0,2.0,0,3,3
+DRAM 器件和调度,astra_closed,astra_agent,6,6.0,6.0,0,6,0
+DRAM 器件和调度,glm54_closed,glm54_agent,6,5.0,4.0,0,5,1
+DRAM 器件和调度,astra_closed,glm54_closed,6,6.0,5.0,0,5,1
+DRAM 器件和调度,astra_agent,glm54_agent,6,6.0,4.0,0,4,2
+量产测试代理,astra_closed,astra_agent,3,3.0,3.0,0,3,0
+量产测试代理,glm54_closed,glm54_agent,3,3.0,3.0,0,3,0
+量产测试代理,astra_closed,glm54_closed,3,3.0,3.0,0,3,0
+量产测试代理,astra_agent,glm54_agent,3,3.0,3.0,0,3,0
+晶圆及工厂决策,astra_closed,astra_agent,6,6.0,5.0,0,5,1
+晶圆及工厂决策,glm54_closed,glm54_agent,6,3.0,3.0,2,2,2
+晶圆及工厂决策,astra_closed,glm54_closed,6,6.0,3.0,0,3,3
+晶圆及工厂决策,astra_agent,glm54_agent,6,5.0,3.0,1,2,3
+HBM 封装代理,astra_closed,astra_agent,6,6.0,6.0,0,6,0
+HBM 封装代理,glm54_closed,glm54_agent,6,3.0,4.0,1,5,0
+HBM 封装代理,astra_closed,glm54_closed,6,6.0,3.0,0,3,3
+HBM 封装代理,astra_agent,glm54_agent,6,6.0,4.0,0,4,2
+电路与竞赛衍生,astra_closed,astra_agent,14,13.0,13.0,0,14,0
+电路与竞赛衍生,glm54_closed,glm54_agent,14,11.0,14.0,3,11,0
+电路与竞赛衍生,astra_closed,glm54_closed,14,13.0,11.0,1,10,3
+电路与竞赛衍生,astra_agent,glm54_agent,14,13.0,14.0,1,13,0

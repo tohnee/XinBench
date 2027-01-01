@@ -1,0 +1,11 @@
+{
+  "version": "WFR-diagnostic-1",
+  "frozen_utc": "2026-12-31T16:25:49+00:00",
+  "contract_sha256": "331ee7d3500201d17bcde88e94b43b6781555486893e5500abdb0c561fc324f0",
+  "inputs": {
+    "train.json": "1837052e233bc0c1a728f59d1087d0090c18b887f97608f88e8408e485afd834",
+    "public.json": "3eff8f827acccd7a7aa793e9f04916d477c2a568efef6a4ef8e1425c8c4b776c",
+    "held.json": "ae1c35266f69e9940b08b7460e3fff06547d8ed0c2c4cb09e83361c07e851eac",
+    "ledger.json": "09031cbeb7d7186db1a7aa3450e191d3df6c8521adac40817d4dce9225e6422a"
+  }
+}

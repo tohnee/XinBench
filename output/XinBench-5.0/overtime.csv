@@ -1,0 +1,13 @@
+﻿id,model,mode,tokens,output,probes,official,receipt,diagnostic,unscored_verdict
+DEV-IV,astra,agent,208259,26065,6,0,1c2b2a7a922f7b50419c51c759194f2859fe7e7068303ea716793a10386adca5,offline_only,1.0
+OR-6e00ec472689,astra,agent,292872,20226,4,0,7620cd045e26dbb5700f5db236ce2d77a67f6847f8fa72fda46f868dbcf9b4d6,offline_only,0.0
+OR-6e66c89f6167,astra,agent,286239,43839,3,0,410f1858b8edf2a77ea91772d494c2a3e24b270f7407cee4ec55a3fa196a2efb,offline_only,1.0
+OR-d00d53cb700d,astra,agent,457059,50926,6,0,d63bfd9748d8708f822915e5569d47248fc9b55e7c18993085da73eec1777f3d,offline_only,0.0
+D-PAT,glm54,agent,256210,65536,5,0,31febc2e29212ed6de4d6ed036c1e9eb841f255a17956c25b190abc7df1320e5,no_retained_final,
+DEV-IV,glm54,agent,244747,57459,4,0,db45611f71c0e8c53c313fff5b481c621dc450bdd6d3edcd3947ac5c1e206f6c,no_retained_final,
+XB3-DFM-SA,glm54,agent,201933,53982,4,0,677c463e749df57ad5e07a4ed4ed66c09076bd020e6ce090ae5fdf6b458ce230,no_retained_final,
+OR-6e66c89f6167,glm54,agent,211020,31782,3,0,c8503705e130aef05dea4bdc4b9e2de81d8d119c8d03beb34ac8343bc45dbec6,no_retained_final,
+XB3-FAB-PAIR,glm54,agent,256839,65347,5,0,67bb191498be1b8bb411996c6bcc5a6762b527cda7e297e113fa6d3f4278f2b8,no_retained_final,
+OR-d00d53cb700d,glm54,agent,248583,30090,5,0,57903d1af8fdd6cbd9e88f914648c0f1f3462c5c1b7b0f9785a36019498de92c,no_retained_final,
+DEV-VT,glm54,agent,208164,48523,5,0,ad5cc8d2364a5ef71ce801e2b4cd19b8084cd7d7ece5c8f6a6ce19605b8121fd,no_retained_final,
+DEV-PAIR,glm54,agent,236216,65516,4,0,f596db0e75cc8759052a404e174d59233e4ca57d7198345cde887dc78984aa35,no_retained_final,

@@ -1,5 +1,29 @@
 # XinBench 公开发布核对
 
+## 5.0.0 · 存储芯片工程实测与压力诊断
+
+[Release](https://github.com/tohnee/XinBench/releases/tag/v5.0.0) · [核分说明](output/XinBench-5.0/README.md) · [压力诊断](output/XinBench-5.0/压力诊断.md) · [校验表](https://github.com/tohnee/XinBench/releases/download/v5.0.0/SHA256SUMS)
+
+5.0 主集冻结 100 个不同题面，两模型两种模式共 400 个位置。复用 151 个已有判决，新增 248 个正式判决，保留 1 个历史缺卷。公开 58 个完整输入。受限原件、剩余题面、私有留出、控制答卷、原始响应及凭据未打包。
+
+下载 Release 全部附件后，可在同一目录执行 `shasum -a 256 -c SHA256SUMS`。在公开工程包内执行 `python3 -BS publication/verify5.py`，或在核分包内依次运行 `python3 -BS verify.py` 和 `python3 -BS verify_extended.py`。全部命令只做离线检查。执行 `python3 -BS publication/package5.py ../dist-v5` 可用清单中的文件重新生成附件，输出目录须为空。不同压缩库可能产生不同的 ZIP 字节，文件级核验用包内清单。
+
+4.0.1 标签及其发布附件不变。当前分支的 4.0 校验表只同步了根 README 与 .gitignore 的新摘要。5.0 的独立工程包按 v5 清单打包，含两份已公开的 HBM-Power 历史聚合表，历史版本的完整归档请从对应标签下载。
+
+| 资产 | 字节 | SHA-256 |
+|---|---:|---|
+| [XinBench-5.0-Astra63-Max.csv](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Astra63-Max.csv) | 58,439 | `99a6d1930dd7c7aa64f1c20e7a882a5f3ccc9d3cf5eca0f4f42eeb9be8306833` |
+| [XinBench-5.0-Catalog100.csv](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Catalog100.csv) | 20,758 | `6d40f36e2be2a4cf3b9e867d369dca92abf923d36968058936b3503e7b305cdc` |
+| [XinBench-5.0-Dashboard.html](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Dashboard.html) | 52,269 | `fb8a1e61505de6b76f724c5ae1d841005363cb2277078fd92641a2849e80069c` |
+| [XinBench-5.0-GLM54-Max.csv](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-GLM54-Max.csv) | 58,513 | `9e8253980f3ae3545947c98fe1a7c85f8be39789f3af07370993cffe21beac5b` |
+| [XinBench-5.0-Leaderboard.csv](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Leaderboard.csv) | 247 | `ca8d2858e7a0d56309a5a118b24484bc673c0bcf8df2879f856bdab94060135a` |
+| [XinBench-5.0-Public.zip](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Public.zip) | 796,912 | `3f08218340358463037030efd80295b67e479d2974768ca06b49e3878d4ea7e0` |
+| [XinBench-5.0-Questions58.html](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Questions58.html) | 150,163 | `3488071cfd14218ee2a8c92a6476e44caa96a4a4d91c280f2b73f7c0a03d06ba` |
+| [XinBench-5.0-Questions58.jsonl](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Questions58.jsonl) | 138,734 | `2983bc9130123122bf518ea694bf9926621eee0829ac39ad85097585a9aaad50` |
+| [XinBench-5.0-Report.md](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Report.md) | 6,135 | `4b5acd87f1c5c41b2fcc327da7ca1537ff467fb1417552d8982199593226c30f` |
+| [XinBench-5.0-Results.zip](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Results.zip) | 329,224 | `82c7bd1bf3f21ad80c6141ccb15697841d128417dcc1110f740bf43c4ac04a0a` |
+| [XinBench-5.0-Stress.md](https://github.com/tohnee/XinBench/releases/download/v5.0.0/XinBench-5.0-Stress.md) | 4,206 | `4f4fe988d4ad1f0af6135d3e9014eb02f694245cef58628527d0c90046de20e8` |
+
 ## 4.0.1 · GLM-5.4 Max 双模式实测与六模型看板
 
 [Release v4.0.1](https://github.com/tohnee/XinBench/releases/tag/v4.0.1) · [版本双榜](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/排行榜.md) · [GLM 明细](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/GLM实测.md) · [题库盘点](https://github.com/tohnee/XinBench/blob/v4.0.1/output/XinBench-4.0/题库盘点.md)

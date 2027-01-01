@@ -35,3 +35,17 @@ credentials.json
 **/seed
 *.pem
 *.key
+
+# Operator material and non-public test inputs
+**/.operator/
+/XinBench5/**/held.json
+/XinBench5/**/oracle.json
+/XinBench5/**/events.json
+/XinBench5/**/opt.json
+/XinBench5/**/raw/
+/XinBench5/**/runs/
+/XinBench5/**/private/
+/XinBench5/**/receipt.json
+/XinBench5/**/state.json
+/XinBench5/**/ticket.json
+/XinBench5/**/main100.jsonl

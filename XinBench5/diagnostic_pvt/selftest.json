@@ -1,0 +1,70 @@
+{
+  "error_injection": [
+    "missing_binary",
+    "truncated_wave",
+    "nonfinite_wave",
+    "timeout",
+    "tool",
+    "measurement"
+  ],
+  "groups": {
+    "baseline": 63,
+    "edge": 62,
+    "mix": 520
+  },
+  "implementation_sha256": "c43f76b179c5d4a0269f6e1f1e639db0605ba96c281139174f80cfdf0d32de0d",
+  "isolation_preserved": true,
+  "malformed_rejected": 20,
+  "manifest_sha256": "33d685d15e868afd59b584eba629615d9f21337b61684fd15fb455f50091bf8f",
+  "original_replay_identical": 63,
+  "source": "public calibration row 0 of each circuit; no model submissions",
+  "unsupported_ids": 4,
+  "verified_sha256": "3b16a1c79af986690f6a09b7be2eb69c9d94a877e45c56a6c4031eac22425ae7",
+  "within_controls": {
+    "XB5-CKT-01": [
+      2,
+      30,
+      0
+    ],
+    "XB5-CKT-02": [
+      4,
+      39,
+      4
+    ],
+    "XB5-CKT-03": [
+      4,
+      20,
+      2
+    ],
+    "XB5-CKT-04": [
+      5,
+      39,
+      4
+    ],
+    "XB5-CKT-05": [
+      5,
+      67,
+      4
+    ],
+    "XB5-CKT-06": [
+      1,
+      10,
+      0
+    ],
+    "XB5-CKT-07": [
+      2,
+      34,
+      4
+    ],
+    "XB5-CKT-08": [
+      0,
+      29,
+      0
+    ],
+    "XB5-CKT-09": [
+      0,
+      0,
+      0
+    ]
+  }
+}

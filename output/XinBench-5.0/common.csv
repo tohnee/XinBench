@@ -1,0 +1,5 @@
+﻿label,left,right,n,left_points,right_points,left_higher,same,right_higher
+闭卷,astra_closed,glm54_closed,99,91.0,64.5,30,65,4
+Agent,astra_agent,glm54_agent,100,85.5,73.0,19,75,6
+Astra,astra_closed,astra_agent,99,91.0,85.5,7,90,2
+GLM,glm54_closed,glm54_agent,100,64.5,73.0,9,74,17

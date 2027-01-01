@@ -1,0 +1,39 @@
+{
+  "sha256": {
+    "train": "231b78c3b6b5589f73f1c1b4629a2b491f582cc1c62c1ee1d60a16f7bb216b34",
+    "public": "53bf71087162b3aaeff7f0120b6ac9b5e47a0a82ca584b4dea2106b80310f5b1",
+    "held": "9b04248820003de9dc3589d18bac41760d935dc68f4e03f8a8b2f6fc1d2c95c0"
+  },
+  "n_train_public_held": {
+    "DEV-IV": [
+      12,
+      2,
+      5
+    ],
+    "DEV-SCAN": [
+      23,
+      5,
+      8
+    ],
+    "DEV-PAIR": [
+      13,
+      10,
+      18
+    ],
+    "DEV-VT": [
+      18,
+      7,
+      7
+    ],
+    "FAB-REVIEW": [
+      618,
+      590,
+      359
+    ],
+    "FAB-PANEL": [
+      618,
+      590,
+      359
+    ]
+  }
+}

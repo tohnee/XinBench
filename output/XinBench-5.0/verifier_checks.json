@@ -1,0 +1,352 @@
+{
+  "at": "2026-12-31T23:01:03+08:00",
+  "core": "b9d2bbd3c1b524ce651cd6550f8425c78c3d512e4d826b9d942b0354fe4926c6",
+  "freezes": {
+    "circuits": "38ee2d4ca097df6cfef55a7ef599deaff725b7024b7eadf8e0d040fd80b01b49",
+    "engineering": "d4c214eb46d59d57f4d14f51468da7e0831d02c37cb2b6940e2a84054406ddb6",
+    "manufacturing": "522deb8cfb383ec07b4c918ab3bdd74b6e451e4a45c90c352f4c790f145daab3",
+    "silicon": "1ad114f15497c98e787f96871b05231be66e45d6d2ccc5ed34cf3e1414254f1a"
+  },
+  "items": {
+    "AXI-DIAG": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "CP-REPAIR": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "CP-SEQ": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-ACT": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-BIN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-PAT": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-RET": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-SENSE": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "D-VDD": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "DEV-IV": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "DEV-PAIR": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "DEV-SCAN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "DEV-VT": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "EDA-CTS10": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "EDA-DR18": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "EDA-GR08": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "EDA-PL15": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "FAB-PANEL": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "FAB-REVIEW": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "FT-RISK": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "HBM-SDC": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "LD-446": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "LD-475": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "LD-491": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "N-LAYER": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "N-STRIPE": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-BUMP": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-BURN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-DECAP": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-KELVIN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-THERMAL": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "PKG-TSV": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "SSD-GC": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "WFR-ALIGN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "WFR-BIN": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "WFR-LOT": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "WFR-MASK": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "array"
+    },
+    "XB5-CKT-01": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-02": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-03": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-04": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-05": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-06": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-07": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-08": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-09": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    },
+    "XB5-CKT-10": {
+      "final": true,
+      "final_invalid_rejected": 8,
+      "public": true,
+      "public_invalid_rejected": 8,
+      "shape": "object"
+    }
+  },
+  "malformed_per_task_per_mode": 8,
+  "method": "Offline verifier self-tests, no model results",
+  "ok": true,
+  "passed": {
+    "final": 47,
+    "final_invalid_rejected": 376,
+    "public": 47,
+    "public_invalid_rejected": 376
+  },
+  "tasks": 47,
+  "verifier": "6529c7c8a3f4fb0ee061ddbb0ac41defa7fdcf81ce04729706805fb58f19f3dd"
+}
